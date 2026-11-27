@@ -1,0 +1,2046 @@
+{
+ "episode": "cn02",
+ "title": "Why Most Canadians Live Close to the US Border",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "cn02_map",
+   "p": {
+    "view": [
+     -141.0,
+     41.0,
+     -52.0,
+     83.5
+    ],
+    "fit": true,
+    "cities": true,
+    "citiesAt": 0.08,
+    "draw": [
+     0.55,
+     0.9
+    ],
+    "labels": [
+     "Toronto",
+     "Montréal",
+     "Vancouver",
+     "Calgary",
+     "Edmonton",
+     "Iqaluit"
+    ],
+    "labelsAt": 0.3,
+    "labelLeft": [
+     "Vancouver"
+    ],
+    "border": true
+   },
+   "text": "This is Canada. By the outline in Natural Earth, the free public map data I use on this channel, it covers about 9.9 million square kilometres, lakes included. These are its 255 towns and cities in that data, sized by population. Now look at the bottom edge. That gold line is the border with the United States.",
+   "visual": "Canada outline; city dots appear; the southern border draws in"
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "cn02_map",
+   "p": {
+    "view": [
+     -141.0,
+     41.0,
+     -52.0,
+     83.5
+    ],
+    "fit": true,
+    "cities": true,
+    "citiesAt": 0,
+    "band": 160,
+    "bandAt": 0.1,
+    "colourNear": true,
+    "nearKm": 160,
+    "note": [
+     "8.7% of the land",
+     "80% of the city population"
+    ],
+    "noteAt": 0.45,
+    "noteW": 600
+   },
+   "text": "Draw a band 160 kilometres deep along that border. That is the famous hundred miles. It covers 8.7 percent of Canada, and it holds 80 percent of the people in those cities. You have probably heard the number is ninety percent. On this map it is not, and the official figure is lower still.",
+   "visual": "the 160 km band in green; cities inside in gold, outside in red; note card"
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "title": [
+     "Why most Canadians live",
+     "close to the US border"
+    ],
+    "sub": "measured from Natural Earth's map data, cell by cell"
+   },
+   "text": "So how close to the border do Canadians really live? And why there, in a country that reaches almost to the North Pole?",
+   "visual": "title card"
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "We will find out",
+    "items": [
+     "What the official figure really says",
+     "How close the cities really are",
+     "Why the south, and not the north",
+     "Whether another cold giant does the same"
+    ]
+   },
+   "text": "We will check the famous claim against the official figure, measure how close the cities really are, look at why people live in the south and not the north, and try the same measurement on another cold giant.",
+   "visual": "four bullets"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · The claim",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "Most Canadians live relatively near the US border.",
+     "90% of Canadians live within 100 miles (160 km)",
+     "of the US border."
+    ],
+    "hl": [
+     1
+    ],
+    "src": "Geography Realm, “Interesting Geography Facts About the US-Canada Border”, read 16 November 2026",
+    "src_short": "a popular claim",
+    "foot": "no source is given for the 90%"
+   },
+   "text": "Here is the claim as it usually appears, on a popular geography site: ninety percent of Canadians live within a hundred miles, or 160 kilometres, of the US border. The same line turns up on countless pages and videos. That page gives no source for it, and I could not find it anywhere in Statistics Canada's publications.",
+   "visual": "quote card: the popular claim"
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · The claim",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "In 2016, two out of three people (66%) lived",
+     "within 100 kilometres of the southern",
+     "Canada–United States border, an area that",
+     "represents about 4% of Canada's territory."
+    ],
+    "hl": [
+     0
+    ],
+    "src": "Statistics Canada, The Daily, 8 February 2017: key results from the 2016 Census",
+    "src_short": "Statistics Canada",
+    "foot": "census count, May 2016: 35,151,728 people"
+   },
+   "text": "What Statistics Canada does publish comes from the 2016 Census. Two out of three people, 66 percent, lived within 100 kilometres of the southern border, an area that represents about 4 percent of Canada's territory. The census counted just over 35 million people that year.",
+   "visual": "quote card: Statistics Canada"
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · The claim",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "The popular claim: 90% within 160 km.",
+     "The census: 66% within 100 km.",
+     "So what happens in between?"
+    ],
+    "accent": [
+     1
+    ]
+   },
+   "text": "So the popular claim says ninety percent within 160 kilometres, and the census says 66 percent within 100. Those are different distances, so they do not flatly contradict each other. To see how the share grows as you move away from the border, I measured it myself, with one method, at every distance.",
+   "visual": "statement"
+  },
+  {
+   "id": "b08",
+   "chapter": "2 · Measuring the band",
+   "scene": "card",
+   "p": {
+    "label": "the method",
+    "big": "674,788 squares",
+    "where": [
+     "each 0.05 degrees, a few kilometres across",
+     "each with its true area on the curved Earth",
+     "inside Canada? how far from the border?"
+    ],
+    "foot": "then 255 places, by their population estimates"
+   },
+   "text": "Here is how. I took Natural Earth's outlines of Canada and the United States and kept the edge they share. That is the border line, and it runs through the Great Lakes and the St Lawrence, where the real boundary does. Then I covered Canada with 674,788 small squares, each a few kilometres across, gave each one its true area on the curved Earth, and measured how far it is from that line. For people, I used Natural Earth's list of 255 Canadian places with their metropolitan population estimates, which add up to about 23 million.",
+   "visual": "method card"
+  },
+  {
+   "id": "b09",
+   "chapter": "2 · Measuring the band",
+   "scene": "cn02_map",
+   "p": {
+    "view": [
+     -128.0,
+     40.5,
+     -60.0,
+     56.0
+    ],
+    "draw": [
+     0.05,
+     0.55
+    ],
+    "alaska": false,
+    "lats": [
+     {
+      "lat": 49,
+      "label": "49° N",
+      "at": 0.45,
+      "col": "#a9b3c7",
+      "labelLon": -127.5
+     }
+    ],
+    "scaleKm": 500,
+    "note": [
+     "5,574 km",
+     "2,016 km of it along 49° N"
+    ],
+    "noteAt": 0.55,
+    "noteXY": [
+     420,
+     740
+    ],
+    "noteW": 560
+   },
+   "text": "In this data the southern border runs 5,574 kilometres from the Pacific to the Atlantic, and 2,016 of them are dead straight, along the 49th parallel, from Lake of the Woods to the Pacific coast. Further east it follows lakes and rivers, and dips to 41.7 degrees north in Lake Erie. Another 2,181 kilometres separate Yukon and British Columbia from Alaska. I measure from the southern border, because that is where the people are. Counting Alaska too changes the city shares by less than half a point.",
+   "visual": "the southern border draws from west to east; the 49th parallel dashed"
+  },
+  {
+   "id": "b10",
+   "chapter": "2 · Measuring the band",
+   "scene": "hbars",
+   "p": {
+    "head": "share of Canada's area this close to the southern border · computed from Natural Earth (lakes included)",
+    "rows": [
+     {
+      "label": "50 km",
+      "value": 2.79,
+      "txt": "2.8%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "100 km",
+      "value": 5.47,
+      "txt": "5.5%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "160 km",
+      "value": 8.7,
+      "txt": "8.7%",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "200 km",
+      "value": 10.82,
+      "txt": "10.8%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "300 km",
+      "value": 16.02,
+      "txt": "16.0%",
+      "col": "#e8c170"
+     }
+    ],
+    "max": 20,
+    "foot": "160 km band: 858,869 km² · Statistics Canada, 100 km: about 4%"
+   },
+   "text": "First the land. Within 50 kilometres of the border lies 2.8 percent of Canada's area. Within 100, 5.5. Within 160 kilometres, the famous hundred miles, 8.7 percent. Even a band 300 kilometres deep is only 16 percent of the country. My 100 kilometre figure is a little above Statistics Canada's 4 percent. The two use different outlines and methods; mine, for one, counts the Canadian half of the Great Lakes, which sits right on the border.",
+   "visual": "bars: share of land by distance"
+  },
+  {
+   "id": "b11",
+   "chapter": "2 · Measuring the band",
+   "scene": "hbars",
+   "p": {
+    "head": "share of the population in Natural Earth's list of Canadian places · computed",
+    "rows": [
+     {
+      "label": "50 km",
+      "value": 39.47,
+      "txt": "39.5%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "100 km",
+      "value": 74.91,
+      "txt": "74.9%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "160 km",
+      "value": 79.78,
+      "txt": "79.8%",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "200 km",
+      "value": 82.48,
+      "txt": "82.5%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "300 km",
+      "value": 90.0,
+      "txt": "90.0%",
+      "col": "#e8c170"
+     }
+    ],
+    "max": 100,
+    "foot": "pop_max: metropolitan estimates, not a census"
+   },
+   "text": "Now the people. Within 50 kilometres of the border: 39 percent of the city-list population. Within 100: 75 percent. Within 160: 80. Within 200: 82. You have to go out to 300 kilometres before the list reaches 90 percent.",
+   "visual": "bars: share of city population by distance"
+  },
+  {
+   "id": "b12",
+   "chapter": "2 · Measuring the band",
+   "scene": "splitbar",
+   "p": {
+    "head": "Canada, 160 km from the southern border: share of the land against share of the city-list population",
+    "bars": [
+     {
+      "label": "land",
+      "parts": [
+       {
+        "share": 0.087,
+        "col": "#8fd19e",
+        "txt": "8.7%"
+       },
+       {
+        "share": 0.913,
+        "col": "#2c4068",
+        "txt": ""
+       }
+      ]
+     },
+     {
+      "label": "people in the city list",
+      "parts": [
+       {
+        "share": 0.7978,
+        "col": "#8fd19e",
+        "txt": "80%"
+       },
+       {
+        "share": 0.20220000000000005,
+        "col": "#e8775a",
+        "txt": "20%"
+       }
+      ]
+     }
+    ],
+    "legend": [
+     {
+      "col": "#8fd19e",
+      "txt": "within 160 km of the border"
+     },
+     {
+      "col": "#e8775a",
+      "txt": "further north"
+     }
+    ]
+   },
+   "text": "Side by side, at the famous distance: under a tenth of the land holds four in five of the people in the list. That is a remarkable pattern. But it is eighty, not ninety.",
+   "visual": "two 100% bars: land and people"
+  },
+  {
+   "id": "b13",
+   "chapter": "2 · Measuring the band",
+   "scene": "stepcurve",
+   "p": {
+    "head": "Canada: share of the city-list population living within this distance of the southern border",
+    "points": [
+     [
+      0.4,
+      0.0138
+     ],
+     [
+      1.7,
+      0.0159
+     ],
+     [
+      1.9,
+      0.017
+     ],
+     [
+      2.4,
+      0.0233
+     ],
+     [
+      3.2,
+      0.024
+     ],
+     [
+      6.4,
+      0.0306
+     ],
+     [
+      11.9,
+      0.0308
+     ],
+     [
+      14.8,
+      0.0357
+     ],
+     [
+      15.7,
+      0.0358
+     ],
+     [
+      19.3,
+      0.038
+     ],
+     [
+      28.2,
+      0.2632
+     ],
+     [
+      28.7,
+      0.2643
+     ],
+     [
+      30.2,
+      0.2838
+     ],
+     [
+      39.7,
+      0.3837
+     ],
+     [
+      41.8,
+      0.388
+     ],
+     [
+      43.7,
+      0.394
+     ],
+     [
+      46.6,
+      0.3947
+     ],
+     [
+      54.6,
+      0.3952
+     ],
+     [
+      55.2,
+      0.554
+     ],
+     [
+      56.4,
+      0.5557
+     ],
+     [
+      57.5,
+      0.5558
+     ],
+     [
+      57.6,
+      0.5563
+     ],
+     [
+      58.2,
+      0.5571
+     ],
+     [
+      58.3,
+      0.5575
+     ],
+     [
+      58.4,
+      0.5887
+     ],
+     [
+      59.9,
+      0.5906
+     ],
+     [
+      70.8,
+      0.64
+     ],
+     [
+      73.0,
+      0.6423
+     ],
+     [
+      74.4,
+      0.6459
+     ],
+     [
+      74.6,
+      0.6584
+     ],
+     [
+      74.9,
+      0.6588
+     ],
+     [
+      78.7,
+      0.6618
+     ],
+     [
+      79.9,
+      0.6619
+     ],
+     [
+      82.4,
+      0.6769
+     ],
+     [
+      82.8,
+      0.6807
+     ],
+     [
+      84.0,
+      0.6807
+     ],
+     [
+      84.7,
+      0.6841
+     ],
+     [
+      85.2,
+      0.6878
+     ],
+     [
+      88.8,
+      0.6892
+     ],
+     [
+      93.4,
+      0.6904
+     ],
+     [
+      95.4,
+      0.7174
+     ],
+     [
+      97.5,
+      0.7199
+     ],
+     [
+      98.1,
+      0.7217
+     ],
+     [
+      98.9,
+      0.749
+     ],
+     [
+      99.3,
+      0.7491
+     ],
+     [
+      100.8,
+      0.7545
+     ],
+     [
+      107.2,
+      0.7725
+     ],
+     [
+      108.0,
+      0.7726
+     ],
+     [
+      110.2,
+      0.7805
+     ],
+     [
+      111.3,
+      0.7815
+     ],
+     [
+      114.3,
+      0.7834
+     ],
+     [
+      115.7,
+      0.7862
+     ],
+     [
+      118.0,
+      0.7864
+     ],
+     [
+      118.8,
+      0.7879
+     ],
+     [
+      121.7,
+      0.7895
+     ],
+     [
+      123.5,
+      0.7897
+     ],
+     [
+      128.6,
+      0.7901
+     ],
+     [
+      130.3,
+      0.7905
+     ],
+     [
+      143.5,
+      0.7911
+     ],
+     [
+      149.4,
+      0.7963
+     ],
+     [
+      152.1,
+      0.7964
+     ],
+     [
+      156.4,
+      0.7978
+     ],
+     [
+      161.3,
+      0.7983
+     ],
+     [
+      162.0,
+      0.8059
+     ],
+     [
+      169.1,
+      0.8063
+     ],
+     [
+      171.7,
+      0.8084
+     ],
+     [
+      172.4,
+      0.8086
+     ],
+     [
+      173.5,
+      0.811
+     ],
+     [
+      175.0,
+      0.8116
+     ],
+     [
+      177.3,
+      0.8184
+     ],
+     [
+      177.6,
+      0.8198
+     ],
+     [
+      179.1,
+      0.8203
+     ],
+     [
+      179.7,
+      0.821
+     ],
+     [
+      182.4,
+      0.8211
+     ],
+     [
+      186.1,
+      0.8241
+     ],
+     [
+      188.0,
+      0.8242
+     ],
+     [
+      188.7,
+      0.8243
+     ],
+     [
+      194.1,
+      0.8246
+     ],
+     [
+      199.5,
+      0.8248
+     ],
+     [
+      203.2,
+      0.8248
+     ],
+     [
+      208.0,
+      0.8253
+     ],
+     [
+      209.6,
+      0.8292
+     ],
+     [
+      211.1,
+      0.8306
+     ],
+     [
+      211.9,
+      0.8308
+     ],
+     [
+      215.7,
+      0.831
+     ],
+     [
+      223.2,
+      0.8313
+     ],
+     [
+      224.3,
+      0.8314
+     ],
+     [
+      226.4,
+      0.8314
+     ],
+     [
+      228.1,
+      0.8316
+     ],
+     [
+      232.6,
+      0.8796
+     ],
+     [
+      236.2,
+      0.8797
+     ],
+     [
+      237.8,
+      0.8801
+     ],
+     [
+      239.8,
+      0.8805
+     ],
+     [
+      243.0,
+      0.8808
+     ],
+     [
+      247.3,
+      0.8815
+     ],
+     [
+      262.6,
+      0.8837
+     ],
+     [
+      271.2,
+      0.8842
+     ],
+     [
+      271.4,
+      0.8843
+     ],
+     [
+      275.1,
+      0.8845
+     ],
+     [
+      283.5,
+      0.9
+     ],
+     [
+      300.8,
+      0.9015
+     ],
+     [
+      311.4,
+      0.9017
+     ],
+     [
+      314.5,
+      0.9019
+     ],
+     [
+      315.7,
+      0.9019
+     ],
+     [
+      325.8,
+      0.9022
+     ],
+     [
+      332.5,
+      0.904
+     ],
+     [
+      333.3,
+      0.9044
+     ],
+     [
+      340.0,
+      0.9045
+     ],
+     [
+      344.0,
+      0.9045
+     ],
+     [
+      347.3,
+      0.9051
+     ],
+     [
+      353.3,
+      0.9137
+     ],
+     [
+      353.8,
+      0.9146
+     ],
+     [
+      357.6,
+      0.9157
+     ],
+     [
+      358.3,
+      0.9157
+     ],
+     [
+      364.0,
+      0.919
+     ],
+     [
+      365.4,
+      0.9192
+     ],
+     [
+      368.4,
+      0.9193
+     ],
+     [
+      371.4,
+      0.9196
+     ],
+     [
+      388.3,
+      0.9197
+     ],
+     [
+      395.4,
+      0.9197
+     ],
+     [
+      403.4,
+      0.92
+     ],
+     [
+      408.8,
+      0.9208
+     ],
+     [
+      417.5,
+      0.9219
+     ],
+     [
+      419.6,
+      0.9227
+     ],
+     [
+      428.9,
+      0.9228
+     ],
+     [
+      432.6,
+      0.923
+     ],
+     [
+      436.6,
+      0.923
+     ],
+     [
+      441.8,
+      0.9235
+     ],
+     [
+      443.7,
+      0.9241
+     ],
+     [
+      445.7,
+      0.9244
+     ],
+     [
+      447.4,
+      0.9251
+     ],
+     [
+      450.0,
+      0.9251
+     ],
+     [
+      465.0,
+      0.9256
+     ],
+     [
+      467.8,
+      0.9271
+     ],
+     [
+      470.9,
+      0.9272
+     ],
+     [
+      490.0,
+      0.9276
+     ],
+     [
+      501.1,
+      0.9279
+     ],
+     [
+      505.9,
+      0.9279
+     ],
+     [
+      506.9,
+      0.9736
+     ],
+     [
+      511.9,
+      0.9736
+     ],
+     [
+      514.3,
+      0.9737
+     ],
+     [
+      527.5,
+      0.9737
+     ],
+     [
+      536.4,
+      0.9739
+     ],
+     [
+      543.4,
+      0.9742
+     ],
+     [
+      547.5,
+      0.977
+     ],
+     [
+      549.1,
+      0.9787
+     ],
+     [
+      559.7,
+      0.9787
+     ],
+     [
+      567.3,
+      0.9788
+     ],
+     [
+      571.2,
+      0.979
+     ],
+     [
+      575.6,
+      0.9791
+     ],
+     [
+      616.1,
+      0.9792
+     ],
+     [
+      620.6,
+      0.9792
+     ],
+     [
+      629.1,
+      0.9797
+     ],
+     [
+      636.5,
+      0.9798
+     ],
+     [
+      642.0,
+      0.9801
+     ],
+     [
+      642.6,
+      0.9802
+     ],
+     [
+      654.4,
+      0.9804
+     ],
+     [
+      656.9,
+      0.9804
+     ],
+     [
+      679.1,
+      0.9806
+     ],
+     [
+      686.5,
+      0.9824
+     ],
+     [
+      708.5,
+      0.9827
+     ],
+     [
+      708.5,
+      0.983
+     ],
+     [
+      709.0,
+      0.983
+     ],
+     [
+      730.3,
+      0.9838
+     ],
+     [
+      732.6,
+      0.9844
+     ],
+     [
+      748.0,
+      0.9845
+     ],
+     [
+      749.1,
+      0.9845
+     ],
+     [
+      749.5,
+      0.9845
+     ],
+     [
+      750.1,
+      0.9845
+     ],
+     [
+      753.2,
+      0.985
+     ],
+     [
+      756.9,
+      0.9851
+     ],
+     [
+      762.5,
+      0.986
+     ],
+     [
+      764.4,
+      0.986
+     ],
+     [
+      776.8,
+      0.986
+     ],
+     [
+      787.2,
+      0.9867
+     ],
+     [
+      787.5,
+      0.9867
+     ],
+     [
+      804.0,
+      0.9869
+     ],
+     [
+      805.1,
+      0.9871
+     ],
+     [
+      806.9,
+      0.9879
+     ],
+     [
+      809.9,
+      0.9881
+     ],
+     [
+      833.1,
+      0.9881
+     ],
+     [
+      836.5,
+      0.9881
+     ],
+     [
+      855.4,
+      0.9881
+     ],
+     [
+      860.7,
+      0.9891
+     ],
+     [
+      868.2,
+      0.9894
+     ],
+     [
+      873.7,
+      0.9894
+     ],
+     [
+      916.8,
+      0.9895
+     ],
+     [
+      924.0,
+      0.9895
+     ],
+     [
+      954.3,
+      0.9895
+     ],
+     [
+      988.5,
+      0.9895
+     ],
+     [
+      1005.3,
+      0.9895
+     ],
+     [
+      1006.3,
+      0.9897
+     ],
+     [
+      1022.3,
+      0.9897
+     ],
+     [
+      1023.0,
+      0.9897
+     ],
+     [
+      1036.3,
+      0.9897
+     ],
+     [
+      1046.8,
+      0.9898
+     ],
+     [
+      1048.0,
+      0.9898
+     ],
+     [
+      1057.5,
+      0.9898
+     ],
+     [
+      1058.8,
+      0.9899
+     ],
+     [
+      1076.6,
+      0.9899
+     ],
+     [
+      1081.3,
+      0.99
+     ],
+     [
+      1090.9,
+      0.9903
+     ],
+     [
+      1116.1,
+      0.9903
+     ],
+     [
+      1116.4,
+      0.9904
+     ],
+     [
+      1138.3,
+      0.996
+     ],
+     [
+      1142.4,
+      0.996
+     ],
+     [
+      1153.0,
+      0.9961
+     ],
+     [
+      1175.7,
+      0.9961
+     ],
+     [
+      1184.1,
+      0.9961
+     ],
+     [
+      1223.9,
+      0.9961
+     ],
+     [
+      1287.6,
+      0.9962
+     ],
+     [
+      1307.1,
+      0.9962
+     ],
+     [
+      1314.5,
+      0.9964
+     ],
+     [
+      1315.6,
+      0.9965
+     ],
+     [
+      1349.9,
+      0.9965
+     ],
+     [
+      1353.6,
+      0.9965
+     ],
+     [
+      1397.7,
+      0.9965
+     ],
+     [
+      1429.6,
+      0.9965
+     ],
+     [
+      1453.1,
+      0.9967
+     ],
+     [
+      1490.8,
+      0.9967
+     ],
+     [
+      1495.5,
+      0.9975
+     ],
+     [
+      1506.8,
+      0.9976
+     ],
+     [
+      1516.1,
+      0.9986
+     ],
+     [
+      1576.4,
+      0.9986
+     ],
+     [
+      1662.9,
+      0.9987
+     ],
+     [
+      1685.6,
+      0.9987
+     ],
+     [
+      1698.4,
+      0.9987
+     ],
+     [
+      1706.9,
+      0.9987
+     ],
+     [
+      1711.4,
+      0.9987
+     ],
+     [
+      1788.8,
+      0.9988
+     ],
+     [
+      1800.7,
+      0.9988
+     ],
+     [
+      1811.7,
+      0.999
+     ],
+     [
+      1827.0,
+      0.9991
+     ],
+     [
+      1916.8,
+      0.9991
+     ],
+     [
+      1948.5,
+      0.9992
+     ],
+     [
+      1950.0,
+      0.9992
+     ],
+     [
+      1973.1,
+      0.9993
+     ],
+     [
+      2086.1,
+      0.9993
+     ],
+     [
+      2091.1,
+      0.9994
+     ],
+     [
+      2141.1,
+      0.9994
+     ],
+     [
+      2142.4,
+      0.9994
+     ],
+     [
+      2166.3,
+      0.9995
+     ],
+     [
+      2235.0,
+      0.9996
+     ],
+     [
+      2237.7,
+      0.9997
+     ],
+     [
+      2243.8,
+      0.9997
+     ],
+     [
+      2268.2,
+      0.9997
+     ],
+     [
+      2284.4,
+      0.9998
+     ],
+     [
+      2324.1,
+      0.9998
+     ],
+     [
+      2341.4,
+      0.9999
+     ],
+     [
+      2417.4,
+      0.9999
+     ],
+     [
+      2676.6,
+      0.9999
+     ],
+     [
+      2726.9,
+      1.0
+     ],
+     [
+      2814.8,
+      1.0
+     ],
+     [
+      3058.2,
+      1.0
+     ],
+     [
+      3838.5,
+      1.0
+     ]
+    ],
+    "xmax": 600,
+    "xstep": 100,
+    "marks": [
+     [
+      28.2,
+      "Toronto"
+     ],
+     [
+      55.2,
+      "Montréal: half"
+     ],
+     [
+      98.9,
+      "Winnipeg"
+     ],
+     [
+      232.6,
+      "Calgary"
+     ],
+     [
+      283.5,
+      "Halifax: 90%"
+     ],
+     [
+      506.9,
+      "Edmonton"
+     ]
+    ],
+    "foot": "Natural Earth populated places, pop_max"
+   },
+   "text": "Here is the whole curve. Start at the border and walk north, adding people as you pass their city. Windsor is less than a kilometre from the line, across the river from Detroit. Toronto is 28 kilometres away, across Lake Ontario. Vancouver, 40. Montréal, 55, and with Montréal you already have half the list. Ottawa, 71. Winnipeg, 99. Then the curve flattens out. Regina at 162, Calgary at 233, and Halifax at 284, where the list finally passes ninety percent. Edmonton is out at 507.",
+   "visual": "step curve: cumulative city population against distance from the border",
+   "say": "Here is the whole curve. Start at the border and walk north, adding people as you pass their city. Windsor is less than a kilometre from the line, across the river from Detroit. Toronto is 28 kilometres away, across Lake Ontario. Vancouver, 40. Montreal, 55, and with Montreal you already have half the list. Ottawa, 71. Winnipeg, 99. Then the curve flattens out. Re-jyna at 162, Calgary at 233, and Halifax at 284, where the list finally passes ninety percent. Edmonton is out at 507."
+  },
+  {
+   "id": "b14",
+   "chapter": "2 · Measuring the band",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "The city list: 75% within 100 km.",
+     "The census: 66%.",
+     "The list leans towards big cities."
+    ],
+    "accent": [
+     1
+    ],
+    "sub": "255 places worth about 23 million, of Natural Earth's 37.6 million"
+   },
+   "text": "Notice that my list puts 75 percent within 100 kilometres, against the census's 66. That gap is a warning about my data. Natural Earth lists the big metropolitan areas in full, but only 255 places in all, worth about 23 million people out of the 37.6 million in its own national estimate. The people it leaves out live in small towns and on farms, spread more widely. So the real curve is probably lower than mine. If the census gives 66 percent at 100 kilometres, and even my generous list gives 80 at 160, ninety percent within 160 kilometres looks too high by either measure.",
+   "visual": "statement"
+  },
+  {
+   "id": "b15",
+   "chapter": "3 · Where they actually live",
+   "scene": "table",
+   "p": {
+    "head": "largest places in Natural Earth's list for Canada · population estimate · distance from the US border",
+    "hdr": [
+     "place",
+     "population",
+     "from the border"
+    ],
+    "cols": [
+     0,
+     820,
+     1380
+    ],
+    "lh": 54,
+    "y0": 215,
+    "rows": [
+     [
+      "Toronto",
+      "5,213,000",
+      "28 km"
+     ],
+     [
+      "Montréal",
+      "3,678,000",
+      "55 km"
+     ],
+     [
+      "Vancouver",
+      "2,313,328",
+      "40 km"
+     ],
+     [
+      "Ottawa",
+      "1,145,000",
+      "71 km"
+     ],
+     [
+      "Calgary",
+      "1,110,000",
+      "233 km"
+     ],
+     [
+      "Edmonton",
+      "1,058,000",
+      "507 km"
+     ],
+     [
+      "Hamilton",
+      "721,053",
+      "58 km"
+     ],
+     [
+      "Winnipeg",
+      "632,063",
+      "99 km"
+     ],
+     [
+      "Québec City",
+      "624,177",
+      "95 km"
+     ],
+     [
+      "Oshawa",
+      "450,963",
+      "30 km"
+     ],
+     [
+      "Kitchener",
+      "417,001",
+      "107 km"
+     ],
+     [
+      "Halifax",
+      "359,111",
+      "284 km"
+     ]
+    ],
+    "hl": [
+     4,
+     5,
+     11
+    ],
+    "step": 0.035,
+    "foot": "Natural Earth populated places, pop_max: metropolitan estimates, not a census"
+   },
+   "text": "Here are the twelve largest places in the list. 8 of them are within 100 kilometres of the border, from Toronto and Montréal to Ottawa, Winnipeg and Québec City. Only three are further away than 160: Calgary, Edmonton, and Halifax on the Atlantic coast.",
+   "visual": "table of the largest places, far ones highlighted",
+   "say": "Here are the twelve largest places in the list. 8 of them are within 100 kilometres of the border, from Toronto and Montreal to Ottawa, Winnipeg and Kebeck City. Only three are further away than 160: Calgary, Edmonton, and Halifax on the Atlantic coast."
+  },
+  {
+   "id": "b16",
+   "chapter": "3 · Where they actually live",
+   "scene": "cn02_map",
+   "p": {
+    "view": [
+     -84.5,
+     41.2,
+     -69.5,
+     48.6
+    ],
+    "band": 100,
+    "bandAt": 0.05,
+    "cities": true,
+    "citiesAt": 0.05,
+    "rk": 0.006,
+    "scaleKm": 100,
+    "nearKm": 100,
+    "colourNear": true,
+    "labels": [
+     "Windsor",
+     "London",
+     "Toronto",
+     "Ottawa",
+     "Montréal",
+     "Québec",
+     "Kingston",
+     "Sudbury"
+    ],
+    "labelsAt": 0.25,
+    "labelLeft": [
+     "Windsor"
+    ],
+    "labelUp": [
+     "Toronto"
+    ],
+    "note": [
+     "57% of the whole list",
+     "Windsor to Québec City, within 100 km"
+    ],
+    "noteAt": 0.6,
+    "notePos": "tl",
+    "noteW": 620
+   },
+   "text": "Zoom in on the east, and the cities form a single line. It starts at Windsor, whose dot in this data actually sits a little south of Detroit's, runs through London, Hamilton and Toronto, along Lake Ontario, and up the St Lawrence through Kingston and Montréal to Québec City. Within 100 kilometres of the border, between Windsor and Québec City, live 57 percent of everyone in the list.",
+   "visual": "zoom on the Windsor to Québec City corridor, 100 km band",
+   "say": "Zoom in on the east, and the cities form a single line. It starts at Windsor, whose dot in this data actually sits a little south of Detroit's, runs through London, Hamilton and Toronto, along Lake Ontario, and up the St Lawrence through Kingston and Montreal to Kebeck City. Within 100 kilometres of the border, between Windsor and Kebeck City, live 57 percent of everyone in the list."
+  },
+  {
+   "id": "b17",
+   "chapter": "3 · Where they actually live",
+   "scene": "cn02_map",
+   "p": {
+    "view": [
+     -126.5,
+     47.0,
+     -94.0,
+     56.5
+    ],
+    "band": 160,
+    "bandAt": 0.05,
+    "cities": true,
+    "citiesAt": 0.05,
+    "rk": 0.008,
+    "scaleKm": 200,
+    "colourNear": true,
+    "labelKm": true,
+    "labels": [
+     "Vancouver",
+     "Calgary",
+     "Edmonton",
+     "Saskatoon",
+     "Regina",
+     "Winnipeg"
+    ],
+    "labelsAt": 0.25,
+    "labelLeft": [
+     "Winnipeg"
+    ],
+    "labelUp": [
+     "Vancouver"
+    ],
+    "legend": [
+     {
+      "col": "#e8c170",
+      "txt": "within 160 km"
+     },
+     {
+      "col": "#e8775a",
+      "txt": "further"
+     }
+    ]
+   },
+   "text": "The West is different. Vancouver hugs the border, but the prairie cities sit further back: Regina at 162 kilometres, Calgary at 233, Saskatoon at 353, and Edmonton at 507. At 53.6 degrees north, Edmonton is the most northerly of the 9 places in the list with half a million people or more. Even so, it is a long way from the north of the country.",
+   "visual": "zoom on the West; cities labelled with their distance",
+   "say": "The West is different. Vancouver hugs the border, but the prairie cities sit further back: Re-jyna at 162 kilometres, Calgary at 233, Saska-toon at 353, and Edmonton at 507. At 53.6 degrees north, Edmonton is the most northerly of the 9 places in the list with half a million people or more. Even so, it is a long way from the north of the country."
+  },
+  {
+   "id": "b18",
+   "chapter": "3 · Where they actually live",
+   "scene": "cn02_map",
+   "p": {
+    "view": [
+     -141.0,
+     41.0,
+     -52.0,
+     83.5
+    ],
+    "fit": true,
+    "cities": true,
+    "citiesAt": 0.05,
+    "colourNear": true,
+    "nearKm": 160,
+    "lats": [
+     {
+      "lat": 60,
+      "label": "60° N",
+      "at": 0.1,
+      "col": "#a9b3c7",
+      "labelLon": -138
+     }
+    ],
+    "labels": [
+     "Whitehorse",
+     "Yellowknife",
+     "Iqaluit",
+     "Inuvik",
+     "Rankin Inlet"
+    ],
+    "labelsAt": 0.3,
+    "labelLeft": [
+     "Iqaluit"
+    ],
+    "note": [
+     "north of 60°: 40% of the land",
+     "45 places, 0.4% of the city population"
+    ],
+    "noteAt": 0.5,
+    "noteXY": [
+     170,
+     150
+    ],
+    "noteW": 700
+   },
+   "text": "And then the north. Everything above the 60th parallel, mostly Yukon, the Northwest Territories and Nunavut, is 40 percent of Canada's area in this outline. Natural Earth lists 45 places up there, from Whitehorse and Yellowknife to Inuvik and Iqaluit. Together they hold 0.4 percent of the city-list population.",
+   "visual": "the whole country with the 60th parallel; the northern places labelled",
+   "say": "And then the north. Everything above the 60th parallel, mostly Yukon, the Northwest Territories and Noona-voot, is 40 percent of Canada's area in this outline. Natural Earth lists 45 places up there, from Whitehorse and Yellowknife to Inuvik and Ee-kaloo-it. Together they hold 0.4 percent of the city-list population."
+  },
+  {
+   "id": "b19",
+   "chapter": "4 · Why the south",
+   "scene": "cn02_map",
+   "p": {
+    "view": [
+     -141.0,
+     41.0,
+     -52.0,
+     83.5
+    ],
+    "fit": true,
+    "cities": true,
+    "citiesAt": 0,
+    "lats": [
+     {
+      "lat": 49,
+      "label": "49° N",
+      "at": 0.1,
+      "col": "#a9b3c7",
+      "fill": "#8fd19e",
+      "labelLon": -138
+     }
+    ],
+    "labels": [
+     "Toronto",
+     "Montréal",
+     "Halifax"
+    ],
+    "labelsAt": 0.4,
+    "labelDown": [
+     "Halifax"
+    ],
+    "note": [
+     "south of 49° N: 9.3% of the land",
+     "69% of the city population"
+    ],
+    "noteAt": 0.45,
+    "noteW": 700
+   },
+   "text": "Here is a simpler way to see it. Draw the 49th parallel, the line the western border follows. Only 9.3 percent of Canada lies south of it: southern Ontario, southern Québec and the Maritimes. That 9.3 percent holds 69 percent of the city-list population. About two thirds of the people in the list live further south than Seattle.",
+   "visual": "the 49th parallel; the land south of it shaded",
+   "say": "Here is a simpler way to see it. Draw the 49th parallel, the line the western border follows. Only 9.3 percent of Canada lies south of it: southern Ontario, southern Kebeck and the Maritimes. That 9.3 percent holds 69 percent of the city-list population. About two thirds of the people in the list live further south than Seattle."
+  },
+  {
+   "id": "b20",
+   "chapter": "4 · Why the south",
+   "scene": "cn02_temps",
+   "p": {
+    "cities": [
+     "Vancouver",
+     "Toronto",
+     "Winnipeg",
+     "Yellowknife",
+     "Iqaluit"
+    ],
+    "cols": {
+     "Vancouver": "#6fb7d6",
+     "Toronto": "#8fd19e",
+     "Winnipeg": "#e8c170",
+     "Yellowknife": "#d9a0c8",
+     "Iqaluit": "#e8775a"
+    },
+    "step": 0.12,
+    "head": "average temperature by month, 1971–2000 (mean of the daily high and low)",
+    "foot": "data: Meteorological Service of Canada, via the WMO World Weather Information Service"
+   },
+   "text": "The first reason is warmth. These are average temperatures month by month, from the Meteorological Service of Canada's 1971 to 2000 averages, published by the World Meteorological Organization. In January, an average night in Toronto falls to about minus 7 degrees. In Winnipeg, minus 23. In Yellowknife and Iqaluit, about minus 31.",
+   "visual": "monthly temperature lines for five cities",
+   "say": "The first reason is warmth. These are average temperatures month by month, from the Meteorological Service of Canada's 1971 to 2000 averages, published by the World Meteorological Organization. In January, an average night in Toronto falls to about minus 7 degrees. In Winnipeg, minus 23. In Yellowknife and Ee-kaloo-it, about minus 31."
+  },
+  {
+   "id": "b21",
+   "chapter": "4 · Why the south",
+   "scene": "hbars",
+   "p": {
+    "head": "months averaging 10°C or more · city, distance from the US border · WMO normals 1971–2000",
+    "x0": 720,
+    "max": 7,
+    "lh": 86,
+    "y0": 250,
+    "step": 0.08,
+    "rows": [
+     {
+      "label": "Vancouver, 40 km",
+      "value": 6,
+      "txt": "6",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Toronto, 28 km",
+      "value": 6,
+      "txt": "6",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Montréal, 55 km",
+      "value": 5,
+      "txt": "5",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Winnipeg, 99 km",
+      "value": 5,
+      "txt": "5",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Edmonton, 507 km",
+      "value": 5,
+      "txt": "5",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Yellowknife, 1,496 km",
+      "value": 3,
+      "txt": "3",
+      "col": "#e8c170"
+     },
+     {
+      "label": "Iqaluit, 1,812 km",
+      "value": 0,
+      "txt": "0",
+      "col": "#e8775a"
+     }
+    ]
+   },
+   "text": "Count the months that average ten degrees or more. Vancouver and Toronto have 6. Montréal, Winnipeg and Edmonton have 5. Yellowknife has 3, and Iqaluit none at all. Ten degrees is just a convenient mark, but the pattern holds whichever mark you pick: the warm months run out as you go north.",
+   "visual": "bars: warm months by city, from the border northwards",
+   "say": "Count the months that average ten degrees or more. Vancouver and Toronto have 6. Montreal, Winnipeg and Edmonton have 5. Yellowknife has 3, and Ee-kaloo-it none at all. Ten degrees is just a convenient mark, but the pattern holds whichever mark you pick: the warm months run out as you go north."
+  },
+  {
+   "id": "b22",
+   "chapter": "4 · Why the south",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "The warm edge is the south.",
+     "So is the farmland, and the water route.",
+     "And across the line is the United States."
+    ],
+    "accent": [
+     0
+    ]
+   },
+   "text": "Warmth brings the rest with it. The farmland of the prairies and of southern Ontario and Québec is in the south. North of it lies the Canadian Shield, old hard rock with thin soils, and further north still, permafrost and tundra. In the east, the Great Lakes and the St Lawrence gave the old towns a water route to the Atlantic. The railways that tied the country together were built across the south. And just across the line is the United States, Canada's biggest trading partner. So Canadians are not drawn to the border itself. The border simply runs along Canada's warm southern edge, the part of the country where people could farm, build and trade.",
+   "visual": "statement",
+   "say": "Warmth brings the rest with it. The farmland of the prairies and of southern Ontario and Kebeck is in the south. North of it lies the Canadian Shield, old hard rock with thin soils, and further north still, permafrost and tundra. In the east, the Great Lakes and the St Lawrence gave the old towns a water route to the Atlantic. The railways that tied the country together were built across the south. And just across the line is the United States, Canada's biggest trading partner. So Canadians are not drawn to the border itself. The border simply runs along Canada's warm southern edge, the part of the country where people could farm, build and trade."
+  },
+  {
+   "id": "c01",
+   "chapter": "5 · Another cold giant",
+   "scene": "cn02_map",
+   "p": {
+    "set": "ru",
+    "view": [
+     58.0,
+     41.0,
+     180.0,
+     78.0
+    ],
+    "fitPts": [
+     [
+      57.0,
+      56.0
+     ],
+     [
+      60.0,
+      50.0
+     ],
+     [
+      131.0,
+      42.0
+     ],
+     [
+      179.0,
+      65.0
+     ],
+     [
+      100.0,
+      77.0
+     ],
+     [
+      140.0,
+      73.0
+     ],
+     [
+      80.0,
+      73.5
+     ]
+    ],
+    "band": 300,
+    "bandAt": 0.35,
+    "cities": true,
+    "citiesAt": 0.1,
+    "colourNear": true,
+    "nearKm": 300,
+    "rk": 0.009,
+    "scaleKm": 500,
+    "labels": [
+     "Yekaterinburg",
+     "Omsk",
+     "Novosibirsk",
+     "Krasnoyarsk",
+     "Irkutsk",
+     "Khabarovsk",
+     "Vladivostok"
+    ],
+    "labelsAt": 0.45,
+    "labelUp": [
+     "Krasnoyarsk"
+    ],
+    "labelDown": [
+     "Novosibirsk"
+    ],
+    "labelLeft": [
+     "Vladivostok"
+    ],
+    "legend": [
+     {
+      "col": "#8fd19e",
+      "txt": "within 300 km of the southern border"
+     },
+     {
+      "col": "#e8775a",
+      "txt": "places further away"
+     }
+    ]
+   },
+   "text": "If warmth is the reason, another cold country should show the same pull. Try Russia east of the Urals, cut here at 60 degrees east, with exactly the same method: distance from Russia's southern land border with Kazakhstan, Mongolia, China and North Korea. Natural Earth lists 302 places there, worth about 22 million people. Yekaterinburg, Omsk, Novosibirsk, Krasnoyarsk, Irkutsk and Khabarovsk all lie in the south, strung along the line of the Trans-Siberian railway.",
+   "visual": "Russia east of 60 E, its southern border, a 300 km band, cities near and far",
+   "say": "If warmth is the reason, another cold country should show the same pull. Try Russia east of the Urals, cut here at 60 degrees east, with exactly the same method: distance from Russia's southern land border with Kazakhstan, Mongolia, China and North Korea. Natural Earth lists 302 places there, worth about 22 million people. Yeka-terin-burg, Omsk, Novo-sibeersk, Krasno-yarsk, Ear-kootsk and Kha-baro-vsk all lie in the south, strung along the line of the Trans-Siberian railway."
+  },
+  {
+   "id": "c02",
+   "chapter": "5 · Another cold giant",
+   "scene": "cn02_curves",
+   "p": {
+    "head": "share of the city-list population within this distance of the country's southern land border · same method",
+    "series": [
+     {
+      "key": "cumulative",
+      "col": "#e8c170",
+      "label": "Canada",
+      "half": "half: {km} km"
+     },
+     {
+      "key": "ru_cumulative",
+      "col": "#6fb7d6",
+      "label": "Russia east of 60° E",
+      "half": "half: {km} km"
+     }
+    ],
+    "xmax": 1000,
+    "xstep": 100,
+    "vlines": [
+     [
+      160,
+      "160 km"
+     ]
+    ],
+    "foot": "Natural Earth populated places, pop_max"
+   },
+   "text": "Here are the two curves together. Canada reaches half its list at 55 kilometres from the border. Siberia gets there at 315, with Yekaterinburg. Within 160 kilometres, Canada has 80 percent, Siberia 27. Siberia does lean south: by 500 kilometres it has 71 percent of its list, on 27 percent of its land. But Canada's people sit right on the line, and Siberia's sit hundreds of kilometres back.",
+   "visual": "two cumulative curves, Canada and Siberia",
+   "say": "Here are the two curves together. Canada reaches half its list at 55 kilometres from the border. Siberia gets there at 315, with Yeka-terin-burg. Within 160 kilometres, Canada has 80 percent, Siberia 27. Siberia does lean south: by 500 kilometres it has 71 percent of its list, on 27 percent of its land. But Canada's people sit right on the line, and Siberia's sit hundreds of kilometres back."
+  },
+  {
+   "id": "c03",
+   "chapter": "5 · Another cold giant",
+   "scene": "hbars",
+   "p": {
+    "head": "average latitude of the people in Natural Earth's city list (weighted by population)",
+    "x0": 640,
+    "max": 60,
+    "lh": 110,
+    "y0": 300,
+    "rows": [
+     {
+      "label": "Canada",
+      "value": 46.64,
+      "txt": "46.6° N",
+      "col": "#e8c170"
+     },
+     {
+      "label": "Russia, all",
+      "value": 54.42,
+      "txt": "54.4° N",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Russia east of 60° E",
+      "value": 54.99,
+      "txt": "55.0° N",
+      "col": "#6fb7d6"
+     }
+    ],
+    "foot": "Moscow 55.8° N · Edmonton 53.6° N · Toronto 43.7° N · Vladivostok 43.1° N"
+   },
+   "text": "The bigger difference is latitude. Weight every place by its population, and the average person in Canada's list lives at 46.6 degrees north. In Russia's list, it is 54.4, about 865 kilometres further north. Moscow, at 55.8 degrees, is further north than every Canadian place of half a million people, and so are 18 of Russia's 34. Toronto sits at about the latitude of Vladivostok, at the far southern tip of Russia's Pacific coast.",
+   "visual": "bars: population-weighted latitude",
+   "say": "The bigger difference is latitude. Weight every place by its population, and the average person in Canada's list lives at 46.6 degrees north. In Russia's list, it is 54.4, about 865 kilometres further north. Moscow, at 55.8 degrees, is further north than every Canadian place of half a million people, and so are 18 of Russia's 34. Toronto sits at about the latitude of Vladi-vo-stok, at the far southern tip of Russia's Pacific coast."
+  },
+  {
+   "id": "c04",
+   "chapter": "5 · Another cold giant",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Canada's warm edge is its border.",
+     "Its people are pressed against it,",
+     "because there is nowhere warmer to go."
+    ],
+    "accent": [
+     0
+    ]
+   },
+   "text": "So both cold giants lean towards their warm edge. The difference is where that edge lies. Russia's people live mostly in the west, around Moscow, at latitudes where Canada has almost no one. Canada's warm edge is its border with the United States, and its people are pressed right up against it, because inside Canada there is nowhere warmer to go.",
+   "visual": "statement"
+  },
+  {
+   "id": "b23",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "numbered": true,
+    "items": [
+     "255 places, about 62% of Natural Earth's national total",
+     "Population estimates, not a census",
+     "A border line on a world map; sea boundaries not drawn",
+     "60° E is a rough stand-in for the Urals"
+    ]
+   },
+   "text": "Now the limits. Natural Earth lists 255 Canadian places, worth about 62 percent of its own national estimate, so these are shares of the city list, not of every Canadian, and the list leans towards big cities near the border. Its figures are metropolitan estimates, not a census. The border is a line on a world map at one to fifty million, measured where the two outlines meet; it stops at the coasts, so the sea boundary off Vancouver Island is not part of it. And cutting Russia at 60 degrees east is only a rough stand-in for the Urals. Read the Siberia comparison as a sketch, not a census.",
+   "visual": "numbered limits"
+  },
+  {
+   "id": "b24",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "numbered": true,
+    "items": [
+     "Statistics Canada: 66% within 100 km of the border",
+     "The city list: 80% within 160 km; 90% only by about 280 km",
+     "9% of the land, south of 49° N: 69% of the city population"
+    ]
+   },
+   "text": "Three things. Statistics Canada's own figure is 66 percent of Canadians within 100 kilometres of the border, and I could not find an official source for ninety percent within 160. Natural Earth's city list, which leans towards big border cities, has 80 percent within 160 kilometres, and only reaches ninety at about 280. And the 9 percent of Canada that lies south of the 49th parallel holds 69 percent of the people in the list. Canada lives on its warm edge.",
+   "visual": "numbered summary"
+  },
+  {
+   "id": "b25",
+   "chapter": "",
+   "scene": "cn02_endcard",
+   "p": {
+    "next_label": "Next on Contour Notes",
+    "next": [
+     "Africa's ruler-straight",
+     "borders"
+    ]
+   },
+   "text": "This is Contour Notes: why places are the way they are, drawn from the data. The sources, and how this was made, are in the description. Next time: Africa's ruler-straight borders.",
+   "visual": "end card with space for YouTube end-screen elements"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+[
+ {"id": "short1_band", "title": "Do 90% of Canadians live within 160 km of the US border?",
+  "head": ["90% within 160 km?", "The map says 80."], "beats": ["b02", "b12"], "sx": 120, "sw": 1680,
+  "tag": "Full video: why most Canadians live close to the US border",
+  "thumb": {"big": ["90% NEAR THE", "BORDER? NO: 80%"], "small": "measured from Natural Earth's map data", "beat": "b02", "at": 0.9},
+  "description": "A band 160 km (100 miles) deep along Canada's southern border is 8.7% of the country. It holds 80% of the population in Natural Earth's list of Canadian places (metropolitan estimates, not a census), not the 90% often quoted. Statistics Canada's own figure: 66% within 100 km (2016 Census). From the full video on Contour Notes. #canada #geography #maps\n\nSubscribe: https://www.youtube.com/@ContourNotes?sub_confirmation=1"},
+ {"id": "short2_49th", "title": "9% of Canada lies south of the 49th parallel. Look who lives there.",
+  "head": ["9% of the land.", "Over 2/3 of city dwellers."], "beats": ["b19", "b21"], "sx": 120, "sw": 1680,
+  "tag": "Full video: why most Canadians live close to the US border",
+  "thumb": {"big": ["9% OF CANADA", "69% OF ITS CITIES"], "small": "the land south of the 49th parallel", "beat": "b19", "at": 0.9},
+  "description": "Only 9.4% of Canada lies south of the 49th parallel, yet it holds 69% of the population in Natural Earth's list of Canadian places. The reason is warmth: Toronto and Vancouver have six months averaging 10°C or more, Yellowknife three, Iqaluit none (WMO normals, 1971-2000). From the full video on Contour Notes. #canada #geography #maps\n\nSubscribe: https://www.youtube.com/@ContourNotes?sub_confirmation=1"}
+]
