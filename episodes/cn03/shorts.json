@@ -1,0 +1,52 @@
+[
+ {
+  "id": "short1_straight",
+  "title": "32% of Africa's land borders are ruler-straight",
+  "head": [
+   "Nearly a third of Africa's borders",
+   "run ruler-straight."
+  ],
+  "beats": [
+   "b01",
+   "b02"
+  ],
+  "sx": 120,
+  "sw": 1680,
+  "tag": "Full video: why Africa's borders are ruler-straight",
+  "thumb": {
+   "big": [
+    "32% STRAIGHT",
+    "EUROPE: 1.4%"
+   ],
+   "small": "Africa's land borders, measured from Natural Earth's map data",
+   "beat": "b02",
+   "at": 0.95
+  },
+  "description": "I measured every land border between two African countries in Natural Earth's public map data: 23,321 of about 73,000 km (31.8%) hold one direction within 2 degrees for at least 50 km. The same test finds 1.4% in Europe. Map data at 1:50m smooths every border, so treat the shares as approximate. From the full video on Contour Notes. #africa #geography #maps\n\nSubscribe: https://www.youtube.com/@ContourNotes?sub_confirmation=1"
+ },
+ {
+  "id": "short2_berlin",
+  "title": "The Berlin Conference did not draw Africa's borders",
+  "head": [
+   "The Berlin Conference",
+   "didn't draw Africa's borders."
+  ],
+  "beats": [
+   "b18",
+   "b19"
+  ],
+  "sx": 120,
+  "sw": 1680,
+  "tag": "Full video: why Africa's borders are ruler-straight",
+  "thumb": {
+   "big": [
+    "BERLIN 1885",
+    "DIDN'T DRAW THEM"
+   ],
+   "small": "what the conference's General Act actually did",
+   "beat": "b19",
+   "at": 0.95
+  },
+  "description": "The Berlin Conference (November 1884 to February 1885) set rules, such as notifying the other powers of new land taken on Africa's coasts (General Act, Article 34). A study of all 107 borders between two African countries (Paine, Qiu and Ricart-Huguet, American Political Science Review, 2025) concludes it addressed the Congo region only and 'minimally impacted borders'; most borders were drawn later, in agreements between two powers. From the full video on Contour Notes. #africa #history #maps\n\nSubscribe: https://www.youtube.com/@ContourNotes?sub_confirmation=1"
+ }
+]

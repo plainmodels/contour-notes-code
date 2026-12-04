@@ -1,0 +1,1023 @@
+{
+ "episode": "cn03",
+ "title": "Why Africa's Borders Are Ruler-Straight",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "cn03_map",
+   "p": {
+    "view": [
+     -19.0,
+     -36.0,
+     53.0,
+     38.0
+    ],
+    "box": [
+     90,
+     110,
+     1000,
+     920
+    ],
+    "conts": [
+     "AF"
+    ],
+    "plain": true,
+    "note": [
+     "Africa's land borders",
+     "107 borders between two countries",
+     "about 73,000 km in all"
+    ],
+    "notePos": [
+     1160,
+     300
+    ],
+    "noteW": 660,
+    "noteAt": 0.35
+   },
+   "text": "This is Africa, with every land border between two of its countries, drawn from Natural Earth, the free public map data I use on this channel. There are 107 of them, about 73,000 kilometres in all. Most of these lines wander: along rivers, over ridges, along old frontiers. But some of them do something no river ever does.",
+   "visual": "Africa's borders, all drawn plain"
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "cn03_map",
+   "p": {
+    "view": [
+     -19.0,
+     -36.0,
+     53.0,
+     38.0
+    ],
+    "box": [
+     90,
+     110,
+     1000,
+     920
+    ],
+    "conts": [
+     "AF"
+    ],
+    "straightAt": 0.03,
+    "straightDur": 2.5,
+    "note": [
+     "31.8% ruler-straight",
+     "23,321 of 73,267 km",
+     "Europe, same test: 1.4%"
+    ],
+    "notePos": [
+     1160,
+     250
+    ],
+    "noteW": 660,
+    "noteAt": 0.35,
+    "legend": [
+     {
+      "col": "#e8c170",
+      "txt": "straight, on a parallel or meridian"
+     },
+     {
+      "col": "#f4ead2",
+      "txt": "straight, slanted"
+     },
+     {
+      "col": "rgba(244,234,210,0.55)",
+      "txt": "the rest",
+      "thin": true
+     }
+    ],
+    "legendPos": [
+     1160,
+     620
+    ],
+    "legendCol": true,
+    "legendAt": 0.2
+   },
+   "text": "They run dead straight. These are the stretches that hold one direction for at least fifty kilometres. I measured them: 23,321 kilometres, or 31.8 percent of all Africa's land borders. Run exactly the same test on Europe, and the answer is 1.4 percent.",
+   "visual": "the straight stretches draw in, gold and cream",
+   "sfx": [
+    [
+     0.05,
+     "hit"
+    ]
+   ]
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "title": [
+     "Why Africa's borders",
+     "are ruler-straight"
+    ],
+    "sub": "measured from Natural Earth's map data, border by border"
+   },
+   "text": "So who drew these lines, and when? Why are they here, and not somewhere else? And is the famous story about them true?",
+   "visual": "title card"
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "We will find out",
+    "items": [
+     "What counts as a straight line",
+     "How Africa compares with four other continents",
+     "Who drew the lines, and when",
+     "Where the ruler came out, and the limits"
+    ]
+   },
+   "text": "We will define exactly what straight means, compare Africa with Europe, Asia and the Americas, find out who actually drew the lines and when, which is not quite the story you may have heard, and see where on the continent the ruler came out.",
+   "visual": "four bullets"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · What counts as straight",
+   "scene": "card",
+   "p": {
+    "label": "the data",
+    "big": "5,102 pieces",
+    "where": [
+     "107 borders between two African countries",
+     "every edge shared by exactly two country outlines",
+     "Natural Earth 1:50m · length on the curved Earth"
+    ],
+    "foot": "then: which way does each piece point?"
+   },
+   "text": "First, the data. Natural Earth draws each country as an outline, and neighbours share exactly the same points along their border. In Africa that gives 107 borders between pairs of countries, made of 5,102 short pieces from one map point to the next. For every piece I measured its length on the curved Earth, and the direction it points on the map.",
+   "visual": "data card"
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · What counts as straight",
+   "scene": "cn03_method",
+   "p": {
+    "head": "the rule: every piece within 2° of the same direction, for at least 50 km",
+    "left": [
+     "straight",
+     "466 km, directions within 1.9°"
+    ],
+    "right": [
+     "not straight",
+     "follows the river and keeps turning"
+    ]
+   },
+   "text": "Then the rule. A stretch counts as straight when every piece in it points within two degrees of the same direction, for at least fifty kilometres. On the left, part of the border between Kenya and Tanzania: 466 kilometres, and its pieces never vary by more than 1.9 degrees. On the right, the border between the two Congos, which follows a river and keeps turning. And when a straight stretch runs due east-west along one line of latitude, or due north-south along one line of longitude, I count it as following a parallel or a meridian.",
+   "visual": "two real borders side by side: a straight one and a river"
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · What counts as straight",
+   "scene": "hbars",
+   "p": {
+    "head": "Africa's 73,267 km of land border, by what it does · computed from Natural Earth",
+    "x0": 700,
+    "max": 53941.68,
+    "bw": 900,
+    "rows": [
+     {
+      "label": "along a parallel",
+      "value": 5251,
+      "txt": "5,251 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "along a meridian",
+      "value": 4659,
+      "txt": "4,659 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "straight, slanted",
+      "value": 13411,
+      "txt": "13,411 km",
+      "col": "#f4ead2"
+     },
+     {
+      "label": "not straight",
+      "value": 49946,
+      "txt": "49,946 km",
+      "col": "#7f93b8"
+     }
+    ],
+    "foot": "straight in all: 23,321 km, 31.8% · on a parallel or meridian: 13.5%"
+   },
+   "text": "Here is how Africa's 73,000 kilometres break down. 5,251 kilometres run along parallels, east to west. 4,659 run along meridians, north to south. That is 13.5 percent of the total. A bigger share, 13,411 kilometres, is straight but slanted: lines drawn from one point to another. The other 49,946 kilometres, about two thirds, are not straight by this test.",
+   "visual": "bars: parallels, meridians, slanted, the rest"
+  },
+  {
+   "id": "b08",
+   "chapter": "1 · What counts as straight",
+   "scene": "table",
+   "p": {
+    "head": "Africa: share of land border counted as straight, for other choices of the rule · last column: Europe",
+    "hdr": [
+     "straight for at least",
+     "within 0.5°",
+     "within 2°",
+     "within 10°",
+     "Europe, 2°"
+    ],
+    "cols": [
+     0,
+     700,
+     1000,
+     1300,
+     1560
+    ],
+    "rows": [
+     [
+      "25 km",
+      "46%",
+      "47%",
+      "66%",
+      "8.2%"
+     ],
+     [
+      "50 km",
+      "30%",
+      "32%",
+      "44%",
+      "1.4%"
+     ],
+     [
+      "100 km",
+      "22%",
+      "24%",
+      "28%",
+      "0.8%"
+     ],
+     [
+      "200 km",
+      "17%",
+      "18%",
+      "20%",
+      "0.0%"
+     ]
+    ],
+    "hl": [],
+    "lh": 82,
+    "y0": 300,
+    "step": 0.08,
+    "foot": "the setting used in this video: within 2°, at least 50 km"
+   },
+   "text": "Is two degrees and fifty kilometres a fair choice? Here is what happens if I change it. Ask for a hundred kilometres, and Africa's share falls to 24 percent. Accept twenty-five, and it rises to 47. The exact number depends on the rule. But Europe, measured the same way, never gets above 22 percent, and Africa's share is at least 3 times Europe's at every setting.",
+   "visual": "table: sensitivity to the angle and the length"
+  },
+  {
+   "id": "b09",
+   "chapter": "2 · Africa and the rest",
+   "scene": "hbars",
+   "p": {
+    "head": "share of each continent's land borders that is straight (within 2°, at least 50 km) · Natural Earth 1:50m",
+    "x0": 640,
+    "max": 0.55,
+    "bw": 1000,
+    "rows": [
+     {
+      "label": "North America",
+      "value": 0.4909,
+      "txt": "49.1%",
+      "col": "#7f93b8"
+     },
+     {
+      "label": "Africa",
+      "value": 0.3183,
+      "txt": "31.8%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "South America",
+      "value": 0.145,
+      "txt": "14.5%",
+      "col": "#7f93b8"
+     },
+     {
+      "label": "Asia",
+      "value": 0.141,
+      "txt": "14.1%",
+      "col": "#7f93b8"
+     },
+     {
+      "label": "Europe",
+      "value": 0.0136,
+      "txt": "1.4%",
+      "col": "#7f93b8"
+     }
+    ],
+    "foot": "borders between countries on two different continents are left out of both"
+   },
+   "text": "Now the other continents, with the same rule. 14.5 percent of South America's land borders are straight. 14.1 percent of Asia's. 1.4 percent of Europe's. Africa's 31.8 percent is more than twice the share of South America or Asia. But Africa is not at the top. North America is, at 49.1 percent.",
+   "visual": "bars: five continents"
+  },
+  {
+   "id": "b10",
+   "chapter": "2 · Africa and the rest",
+   "scene": "cn03_map",
+   "p": {
+    "view": [
+     -172.0,
+     12.0,
+     -48.0,
+     72.0
+    ],
+    "conts": [
+     "NA"
+    ],
+    "straightAt": 0.05,
+    "labels": [
+     "CAN",
+     "USA",
+     "MEX"
+    ],
+    "labelPx": 26,
+    "tags": [
+     {
+      "t": "49° N",
+      "lon": -112.0,
+      "lat": 50.6,
+      "col": "#e8c170",
+      "at": 0.25
+     },
+     {
+      "t": "141° W",
+      "lon": -140.0,
+      "lat": 66.0,
+      "col": "#e8c170",
+      "at": 0.3
+     }
+    ],
+    "note": [
+     "49% straight",
+     "6,627 km of straight border",
+     "Africa: 23,321 km"
+    ],
+    "notePos": [
+     1170,
+     650
+    ],
+    "noteW": 600,
+    "noteAt": 0.45
+   },
+   "text": "That is mostly one border. Canada and the United States share about 2,016 kilometres along the forty-ninth parallel in this data, and another 1,040 along the 141st meridian west, in Alaska. Add the slanted lines to Mexico, and a few long lines make up half the border of a continent with few borders. In kilometres, Africa has about 3.5 times as much straight border as North America.",
+   "visual": "North America with its straight lines",
+   "sfx": [
+    [
+     0.02,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "id": "b11",
+   "chapter": "2 · Africa and the rest",
+   "scene": "cn03_panels",
+   "p": {
+    "panels": [
+     {
+      "view": [
+       -12.0,
+       35.0,
+       45.0,
+       71.0
+      ],
+      "conts": [
+       "EU"
+      ],
+      "title": "Europe",
+      "sub": "1.4% straight"
+     },
+     {
+      "view": [
+       30.0,
+       10.0,
+       64.0,
+       40.0
+      ],
+      "conts": [
+       "AS"
+      ],
+      "title": "Arabia and its neighbours",
+      "sub": "Asia: 14.1%"
+     },
+     {
+      "view": [
+       -82.0,
+       -56.0,
+       -33.0,
+       13.0
+      ],
+      "conts": [
+       "SA"
+      ],
+      "title": "South America",
+      "sub": "14.5% straight"
+     }
+    ],
+    "head": "the same rule, drawn the same way",
+    "y": 220,
+    "h": 660
+   },
+   "text": "Where the other continents do have straight lines, they cluster. In Asia, 53 percent of the straight border length belongs to the countries of the Arabian Peninsula and their northern neighbours, Jordan, Iraq and Syria. In South America, 39 percent is on the borders of Bolivia and Paraguay. In Europe there is almost nothing: the longest straight stretch is 200 kilometres, between Poland and the Kaliningrad region of Russia.",
+   "visual": "three panels: Europe, Arabia, South America"
+  },
+  {
+   "id": "b12",
+   "chapter": "2 · Africa and the rest",
+   "scene": "hbars",
+   "p": {
+    "head": "share of each continent's land borders that runs along a parallel or a meridian · same rule",
+    "x0": 640,
+    "max": 0.36,
+    "bw": 1000,
+    "rows": [
+     {
+      "label": "North America",
+      "value": 0.3273,
+      "txt": "32.7%",
+      "col": "#7f93b8"
+     },
+     {
+      "label": "Africa",
+      "value": 0.1353,
+      "txt": "13.5%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "South America",
+      "value": 0.0367,
+      "txt": "3.7%",
+      "col": "#7f93b8"
+     },
+     {
+      "label": "Asia",
+      "value": 0.0105,
+      "txt": "1.1%",
+      "col": "#7f93b8"
+     },
+     {
+      "label": "Europe",
+      "value": 0.002,
+      "txt": "0.0%",
+      "col": "#7f93b8"
+     }
+    ]
+   },
+   "text": "Lines of latitude and longitude are rarer still. 13.5 percent of Africa's land borders run along a parallel or a meridian. In South America it is 3.7 percent, in Asia 1.1, and in Europe, by this test, none at all. Again only North America, with its forty-ninth parallel, has a higher share.",
+   "visual": "bars: parallels and meridians by continent"
+  },
+  {
+   "id": "b13",
+   "chapter": "3 · The lines on the map",
+   "scene": "table",
+   "p": {
+    "head": "Africa's longest straight lines in this data · Natural Earth 1:50m",
+    "hdr": [
+     "border",
+     "length",
+     "what it follows"
+    ],
+    "cols": [
+     0,
+     820,
+     1440
+    ],
+    "rows": [
+     [
+      "Egypt – Sudan",
+      "1,203 km",
+      "22° N parallel"
+     ],
+     [
+      "Mali – Mauritania",
+      "942 km",
+      "slanted line"
+     ],
+     [
+      "Libya – Chad",
+      "937 km",
+      "slanted line"
+     ],
+     [
+      "Egypt – Libya",
+      "799 km",
+      "25° E meridian"
+     ],
+     [
+      "Algeria – Mali",
+      "748 km",
+      "slanted line"
+     ],
+     [
+      "Algeria – Niger",
+      "548 km",
+      "slanted line"
+     ],
+     [
+      "Ethiopia – Somalia",
+      "480 km",
+      "slanted line"
+     ],
+     [
+      "Kenya – Tanzania",
+      "466 km",
+      "slanted line"
+     ]
+    ],
+    "hl": [],
+    "lh": 70,
+    "y0": 230,
+    "step": 0.06,
+    "foot": "the Egypt–Sudan line is broken in two near the Nile"
+   },
+   "text": "These are Africa's longest straight lines in this data. At the top, Egypt and Sudan, 1,203 kilometres along the twenty-second parallel north, broken only near the Nile. Then two slanted lines, each over nine hundred kilometres: Mali and Mauritania, and Libya and Chad. Then Egypt and Libya along the twenty-fifth meridian east. Then more slanted lines, in the Sahara and in the east.",
+   "visual": "table of the longest straight lines"
+  },
+  {
+   "id": "b14",
+   "chapter": "3 · The lines on the map",
+   "scene": "cn03_map",
+   "p": {
+    "view": [
+     13.0,
+     14.0,
+     40.0,
+     33.0
+    ],
+    "conts": [
+     "AF"
+    ],
+    "hl": [
+     "EGY-SDN",
+     "EGY-LBY",
+     "SDN-TCD",
+     "LBY-TCD",
+     "LBY-SDN"
+    ],
+    "straightAt": 0.05,
+    "grat": [
+     {
+      "lat": 22,
+      "lab": "22° N"
+     },
+     {
+      "lon": 25,
+      "lab": "25° E"
+     }
+    ],
+    "gratAt": 0.15,
+    "labels": [
+     "EGY",
+     "LBY",
+     "SDN",
+     "TCD"
+    ],
+    "labelPx": 28,
+    "scaleKm": 300
+   },
+   "text": "Zoom in on the north east. Egypt's southern border sits on the twenty-second parallel. Its western border with Libya follows the twenty-fifth meridian for 799 kilometres in this data, and further south Sudan meets Chad along the twenty-fourth meridian for 413. The slanted line between Libya and Chad runs 937 kilometres without a bend.",
+   "visual": "north-east Africa with 22° N and 25° E"
+  },
+  {
+   "id": "b15",
+   "chapter": "3 · The lines on the map",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "The word 'Sudan' in this Agreement",
+     "means all the territories",
+     "South of the 22nd parallel of latitude …"
+    ],
+    "hl": [
+     2
+    ],
+    "src": "Anglo-Egyptian Agreement, Cairo, 19 January 1899, Article I · Wikisource transcription, read 16 November 2026",
+    "src_short": "1899 agreement",
+    "foot": "in this data: 1,203 km along 22° N"
+   },
+   "text": "That parallel came from paper, not from the ground. It is written into an agreement between Britain and Egypt, signed in Cairo on 19 January 1899. Its first article defines the Sudan as all the territories south of the twenty-second parallel of latitude. A line of latitude became a border.",
+   "visual": "quote card: the 1899 agreement"
+  },
+  {
+   "id": "b16",
+   "chapter": "3 · The lines on the map",
+   "scene": "cn03_map",
+   "p": {
+    "view": [
+     10.5,
+     -30.5,
+     27.5,
+     -15.5
+    ],
+    "conts": [
+     "AF"
+    ],
+    "hl": [
+     "NAM-ZAF",
+     "BWA-NAM",
+     "AGO-NAM"
+    ],
+    "straightAt": 0.05,
+    "grat": [
+     {
+      "lon": 20,
+      "lab": "20° E"
+     },
+     {
+      "lon": 21,
+      "lab": "21° E",
+      "dy": 34
+     },
+     {
+      "lat": -22,
+      "lab": "22° S"
+     }
+    ],
+    "gratAt": 0.2,
+    "labels": [
+     "NAM",
+     "BWA",
+     "ZAF",
+     "AGO"
+    ],
+    "labelPx": 28,
+    "scaleKm": 200
+   },
+   "text": "In the south west, the paper trail is just as clear. An agreement between Britain and Germany, signed in Berlin on 1 July 1890, set the eastern edge of German South West Africa, today's Namibia: up the twentieth meridian east to the twenty-second parallel south, along it to the twenty-first meridian, and north along that. In this data, Namibia meets South Africa on the twentieth meridian for 409 kilometres, and Botswana on the twentieth and twenty-first for 714 more. Signed in Berlin, but five years after the famous conference, and by just two powers.",
+   "visual": "Namibia's meridian borders"
+  },
+  {
+   "id": "b17",
+   "chapter": "3 · The lines on the map",
+   "scene": "cn03_map",
+   "p": {
+    "view": [
+     -18.0,
+     11.0,
+     26.0,
+     33.0
+    ],
+    "conts": [
+     "AF"
+    ],
+    "kinds": [
+     "o"
+    ],
+    "straightAt": 0.05,
+    "labels": [
+     "MRT",
+     "MLI",
+     "DZA",
+     "NER",
+     "LBY",
+     "TCD"
+    ],
+    "labelPx": 28,
+    "scaleKm": 500,
+    "legend": [
+     {
+      "col": "#f4ead2",
+      "txt": "straight, slanted"
+     }
+    ],
+    "legendAt": 0.1
+   },
+   "text": "But most of Africa's straight border is not on a parallel or a meridian at all. 13,411 kilometres are slanted lines from one point to another, like these across the Sahara between Mauritania, Mali, Algeria, Niger, Libya and Chad. A parallel or a meridian can be written down as one number. A slanted line needs only two points. Neither needs anyone to have walked the ground in between.",
+   "visual": "the Sahara's slanted lines"
+  },
+  {
+   "id": "b18",
+   "chapter": "4 · Who drew them, and when",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "Any Power which henceforth takes possession",
+     "of a tract of land on the coasts",
+     "of the African Continent …"
+    ],
+    "hl": [
+     1
+    ],
+    "src": "General Act of the Berlin Conference, signed 26 February 1885, Article 34 · read 16 November 2026",
+    "src_short": "General Act, 1885",
+    "foot": "the rest of the article: notify the other signatories"
+   },
+   "text": "You have probably heard that Africa's borders were drawn at the Berlin Conference, which met from November 1884 to February 1885. That is not really what it did. Its General Act, signed on 26 February 1885, set rules. Article 34, for example, says that any power which takes new land on the coasts of Africa must notify the others. A recent study of every border between two African countries concludes that the conference addressed the Congo region only, and that even the boundaries it created there were later revised.",
+   "visual": "quote card: Article 34 of the General Act"
+  },
+  {
+   "id": "b19",
+   "chapter": "4 · Who drew them, and when",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "The Berlin Congo Conference exemplified",
+     "European greed and shamelessness,",
+     "but minimally impacted borders."
+    ],
+    "hl": [
+     2
+    ],
+    "src": "J. Paine, X. Qiu, J. Ricart-Huguet, American Political Science Review 119(1), 2025 · read 16 November 2026",
+    "src_short": "APSR, 2025"
+   },
+   "text": "That study is by the political scientists Jack Paine, Xiaoyan Qiu and Joan Ricart-Huguet. Their verdict, in one sentence: the Berlin Congo Conference exemplified European greed and shamelessness, but minimally impacted borders.",
+   "visual": "quote card: Paine, Qiu and Ricart-Huguet",
+   "say": "That study is by the political scientists Jack Paine, Xiaoyan Chew and Joan Ricart-Oo-get. Their verdict, in one sentence: the Berlin Congo Conference exemplified European greed and shamelessness, but minimally impacted borders."
+  },
+  {
+   "id": "b20",
+   "chapter": "4 · Who drew them, and when",
+   "scene": "hbars",
+   "p": {
+    "head": "Africa's 107 borders between two countries, by 1887 · Paine, Qiu and Ricart-Huguet (2025)",
+    "x0": 720,
+    "max": 100,
+    "bw": 900,
+    "rows": [
+     {
+      "label": "first drawn, in some form",
+      "value": 31,
+      "txt": "31%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "in their final form",
+      "value": 7,
+      "txt": "7%",
+      "col": "#e8775a"
+     }
+    ],
+    "foot": "the median border: first drawn in 1891, in its final form by 1908"
+   },
+   "text": "They traced the history of all 107 borders. By 1887, two years after the conference, 31 percent had been drawn in some first form, but only 7 percent were in their final form. The median border was first drawn in 1891 and settled in 1908. Africa's borders were made one at a time, mostly in agreements between two European powers.",
+   "visual": "bars: borders drawn by 1887"
+  },
+  {
+   "id": "b21",
+   "chapter": "4 · Who drew them, and when",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "It was easy to write down the meridian on paper",
+     "at a conference in Brussels, but […] the colonial",
+     "administrators in the Congo and Uganda could not",
+     "easily trace the meridian on the ground."
+    ],
+    "hl": [
+     0
+    ],
+    "src": "W. Okumu, quoted in AU Border Programme, Delimitation and Demarcation of Boundaries in Africa, 2013",
+    "src_short": "AU Border Programme",
+    "foot": "today, in this data, that border winds between 29.7° and 30.2° E"
+   },
+   "text": "And a line on paper did not always survive the ground. The African Union's own guide to border demarcation recalls an agreement between Britain and Belgium in 1894 that first put the border between Lakes Edward and Albert on the thirtieth meridian east. As the scholar Wafula Okumu writes, it was easy to write down the meridian on paper at a conference in Brussels, but the administrators in the Congo and Uganda could not easily trace it on the ground. Today, in this data, the border there is not a straight line at all.",
+   "visual": "quote card: Okumu on the 30th meridian",
+   "say": "And a line on paper did not always survive the ground. The African Union's own guide to border demarcation recalls an agreement between Britain and Belgium in 1894 that first put the border between Lakes Edward and Albert on the thirtieth meridian east. As the scholar Wa-foola Oh-koo-moo writes, it was easy to write down the meridian on paper at a conference in Brussels, but the administrators in the Congo and Uganda could not easily trace it on the ground. Today, in this data, the border there is not a straight line at all."
+  },
+  {
+   "id": "b22",
+   "chapter": "5 · Where the ruler came out",
+   "scene": "hbars",
+   "p": {
+    "head": "share of Africa's land border that is straight, by latitude (middle of each stretch) · computed",
+    "x0": 700,
+    "max": 0.75,
+    "bw": 900,
+    "rows": [
+     {
+      "label": "north of 15° N",
+      "value": 0.6548,
+      "txt": "65%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "15° N to 15° S",
+      "value": 0.1971,
+      "txt": "20%",
+      "col": "#7f93b8"
+     },
+     {
+      "label": "south of 15° S",
+      "value": 0.2784,
+      "txt": "28%",
+      "col": "#e8c170"
+     }
+    ],
+    "foot": "border length: 17,484 km north, 44,997 km in the middle, 10,787 km south"
+   },
+   "text": "So where did the ruler come out? Split Africa's borders by latitude. North of fifteen degrees north, a band that takes in the Sahara, 65 percent of the border length is straight. In the wide middle of the continent, between fifteen north and fifteen south, only 20 percent. South of fifteen south, 28 percent, and 72 percent of that straight length is on Namibia's borders.",
+   "visual": "bars: straight share by latitude band"
+  },
+  {
+   "id": "b23",
+   "chapter": "5 · Where the ruler came out",
+   "scene": "cn03_map",
+   "p": {
+    "view": [
+     -19.0,
+     -36.0,
+     53.0,
+     38.0
+    ],
+    "box": [
+     90,
+     110,
+     1000,
+     920
+    ],
+    "conts": [
+     "AF"
+    ],
+    "places": true,
+    "placesAt": 0.1,
+    "note": [
+     "towns within 25 km",
+     "of straight borders: 1.5 per 1,000 km",
+     "of other borders: 3.6 per 1,000 km"
+    ],
+    "notePos": [
+     1160,
+     250
+    ],
+    "noteW": 680,
+    "noteAt": 0.4,
+    "legend": [
+     {
+      "col": "#e8c170",
+      "txt": "town near a straight border"
+     },
+     {
+      "col": "#f4ead2",
+      "txt": "town near another border"
+     }
+    ],
+    "legendPos": [
+     1160,
+     620
+    ],
+    "legendCol": true
+   },
+   "text": "Now add people. Natural Earth lists 1,275 towns and cities in Africa. Within twenty-five kilometres of a straight border there are 35: about 1.5 for every thousand kilometres of border. Near the other borders there are 180, or 3.6 per thousand kilometres. Add up their listed populations and it is about 92 city dwellers per kilometre of straight border, against 473 for the rest. The straight lines run through emptier land.",
+   "visual": "Africa's towns and cities, gold near straight borders"
+  },
+  {
+   "id": "b24",
+   "chapter": "5 · Where the ruler came out",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Borders mostly in deserts: 78%",
+     "have straight lines as their main feature.",
+     "All the other borders: 24%."
+    ],
+    "accent": [
+     0
+    ],
+    "sub": "Paine, Qiu and Ricart-Huguet (2025): 27 desert and 80 other borders"
+   },
+   "text": "The historians' count says the same. Among the 27 borders that lie mostly in deserts, straight lines are the main feature of 78 percent. Among the other 80, of 24 percent. Their explanation: deserts had few people, fewer natural features to follow, and mattered less to the European powers.",
+   "visual": "statement: deserts and straight lines"
+  },
+  {
+   "id": "b25",
+   "chapter": "6 · The 80 percent claim",
+   "scene": "hbars",
+   "p": {
+    "head": "share of African borders said to follow parallels and meridians",
+    "x0": 820,
+    "max": 100,
+    "bw": 820,
+    "rows": [
+     {
+      "label": "Alesina, Easterly, Matuszeski 2011",
+      "value": 80,
+      "txt": "80%",
+      "col": "#e8775a"
+     },
+     {
+      "label": "Barbour 1961, by length",
+      "value": 44,
+      "txt": "44%",
+      "col": "#e8775a"
+     },
+     {
+      "label": "Paine et al. 2025, by count",
+      "value": 18,
+      "txt": "18%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "this measure, by length",
+      "value": 13.530000000000001,
+      "txt": "13.5%",
+      "col": "#8fd19e"
+     }
+    ],
+    "lh": 96,
+    "foot": "Paine et al.: main feature of each border, quoting the 80% and 44% figures · loosest rule I tried here: 21%"
+   },
+   "text": "Which brings us to a number you will find in books and articles: that eighty percent of African borders follow lines of latitude and longitude. It appears in a 2011 economics paper by Alesina, Easterly and Matuszeski, and Paine and his co-authors quote it as an example of overstatement. An older estimate, by K. M. Barbour in 1961, put parallels and meridians at 44 percent of border length. Counting borders by their main feature, Paine's team found 18 percent. My measure, by length, gives 13.5 percent.",
+   "visual": "bars: four estimates",
+   "say": "Which brings us to a number you will find in books and articles: that eighty percent of African borders follow lines of latitude and longitude. It appears in a 2011 economics paper by Alesina, Easterly and Matoo-shefski, and Paine and his co-authors quote it as an example of overstatement. An older estimate, by K. M. Barber in 1961, put parallels and meridians at 44 percent of border length. Counting borders by their main feature, Paine's team found 18 percent. My measure, by length, gives 13.5 percent."
+  },
+  {
+   "id": "b26",
+   "chapter": "6 · The 80 percent claim",
+   "scene": "cn03_curve",
+   "p": {
+    "head": "share of land border counted as straight, after simplifying every border further · same rule",
+    "xlab": "extra simplification (Douglas–Peucker tolerance)",
+    "series": [
+     {
+      "c": "Africa",
+      "col": "#e8c170",
+      "label": "Africa",
+      "lw": 7,
+      "dy": -20
+     },
+     {
+      "c": "North America",
+      "col": "#7f93b8",
+      "label": "N. America",
+      "dy": 12
+     },
+     {
+      "c": "South America",
+      "col": "#8fd19e",
+      "label": "S. America",
+      "dy": 26
+     },
+     {
+      "c": "Asia",
+      "col": "#6fb7d6",
+      "label": "Asia",
+      "dy": 34
+     },
+     {
+      "c": "Europe",
+      "col": "#f4ead2",
+      "label": "Europe"
+     }
+    ],
+    "foot": "smoothing makes every continent look straighter; Africa stays above Europe, Asia and South America at every step"
+   },
+   "text": "One more check, because the map itself is a simplification. At one to fifty million, small bends are smoothed away, and a smoothed line looks straighter. So I simplified every border further, from half a kilometre up to ten, and measured again. Straightness rises everywhere. Europe goes from 1.4 percent to 28 percent at five kilometres. So against a detailed map, the shares in this video are probably too high, on every continent. But the order holds: Africa stays above Europe, Asia and South America at every step.",
+   "visual": "line chart: straight share against extra simplification"
+  },
+  {
+   "id": "b27",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "numbered": true,
+    "items": [
+     "A world map at 1:50m: smoothed, so straighter",
+     "Borders across lakes count, like Lake Victoria's",
+     "Two de facto lines left out (Western Sahara, Somaliland)",
+     "History from the sources read; the numbers are computed"
+    ]
+   },
+   "text": "Now the limits. This is a world map at one to fifty million, so every border is smoothed, which pushes all the straight shares up. Borders across lakes count too: Tanzania and Uganda share 340 kilometres along the first parallel south, much of it across Lake Victoria. I left out two lines Natural Earth draws inside disputed territory: one inside Western Sahara, and the Somaliland line. Keeping them gives 31.6 percent instead of 31.8. Borders between two continents, like Egypt and Israel, are left out.",
+   "visual": "numbered limits"
+  },
+  {
+   "id": "b28",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "numbered": true,
+    "items": [
+     "32% of Africa's land borders run straight; Europe's 1.4%",
+     "Drawn treaty by treaty, mostly after Berlin",
+     "The ruler came out where few people lived"
+    ]
+   },
+   "text": "Three things. About 32 percent of Africa's land borders run dead straight for fifty kilometres or more, against 1.4 percent of Europe's, and only 14 percent follow a parallel or a meridian. They were drawn one agreement at a time, mostly in the decades after the Berlin Conference, not at it. And the ruler came out where few people lived.",
+   "visual": "numbered summary"
+  },
+  {
+   "id": "b29",
+   "chapter": "",
+   "scene": "cn03_endcard",
+   "p": {
+    "next_label": "Next on Contour Notes",
+    "next": [
+     "How much of Russia's coast",
+     "can actually be used?"
+    ]
+   },
+   "text": "This is Contour Notes: why places are the way they are, drawn from the data. The sources, and how this was made, are in the description. Next time: Russia's enormous coastline, and how much of it can actually be used.",
+   "visual": "end card with space for YouTube end-screen elements"
+  }
+ ]
+}
