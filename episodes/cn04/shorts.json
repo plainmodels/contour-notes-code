@@ -1,0 +1,12 @@
+[
+ {"id": "short1_coast", "title": "Russia has 52,000 km of coast. 3% of it is near a big city.",
+  "head": ["52,000 km of coast.", "3% near a big city."], "beats": ["b01", "b02"], "sx": 120, "sw": 1680,
+  "tag": "Full video: Russia is huge. Its usable coast isn't.",
+  "thumb": {"big": ["52,000 KM OF COAST", "3% NEAR A CITY"], "small": "measured from Natural Earth's map data", "beat": "b02", "at": 0.9},
+  "description": "In Natural Earth's 1:50m map data, Russia's sea coast runs for about 52,000 km (Crimea and the Caspian shore left out). Only 1,566 km of it, 3.0%, lies within 50 km of a city of 100,000 people or more. Computed from public Natural Earth data. From the full video on Contour Notes. #russia #geography #maps\n\nSubscribe: https://www.youtube.com/@ContourNotes?sub_confirmation=1"},
+ {"id": "short2_murmansk", "title": "Why Russia's Arctic port is open all year and its Pacific port isn't",
+  "head": ["69° N: open all year.", "43° N: icebreakers."], "beats": ["b16", "b17"], "sx": 120, "sw": 1680,
+  "tag": "Full video: Russia is huge. Its usable coast isn't.",
+  "thumb": {"big": ["69° N: ICE-FREE PORT", "43° N: ICEBREAKERS"], "small": "Murmansk against Vladivostok", "beat": "b16", "at": 0.92},
+  "description": "Vladivostok, at 43 degrees north, declares an icebreaker season when its bays freeze (in 2017 it began on 29 December). Murmansk, almost 26 degrees further north, is open all year: Russia's Arctic investment portal says the warm North Atlantic Current keeps Kola Bay ice-free. Arkhangelsk, on the White Sea, has almost 170 days of winter navigation on average (Rosmorport). From the full video on Contour Notes. #russia #geography #maps\n\nSubscribe: https://www.youtube.com/@ContourNotes?sub_confirmation=1"}
+]

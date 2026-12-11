@@ -1,0 +1,3528 @@
+{
+ "episode": "cn04",
+ "title": "Russia Is Huge. Its Usable Coast Isn't.",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "coast": "group",
+    "coastDraw": [
+     0.05,
+     0.6
+    ],
+    "cities": true,
+    "minPop": 100000,
+    "citiesAt": 0.62,
+    "rk": 0.011,
+    "labels": [
+     "Moscow",
+     "St. Petersburg",
+     "Vladivostok",
+     "Murmansk"
+    ],
+    "labelsAt": 0.75,
+    "scaleKm": 1000
+   },
+   "text": "This is Russia, the largest country on Earth. The coloured line is its sea coast. In Natural Earth, the free public map data I am using, it runs for about 52,000 kilometres, more than once round the equator. It touches the Arctic, the Pacific, the Baltic and the Black Sea. Now add the cities of a hundred thousand people or more.",
+   "visual": "Russia on a conic projection; the coast draws itself in, coloured by ocean; big cities appear"
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "coast": "plain",
+    "coastW": 2,
+    "coastAlpha": 0.6,
+    "dim": true,
+    "near": true,
+    "nearAt": 0.15,
+    "cities": true,
+    "minPop": 100000,
+    "rk": 0.011,
+    "note": [
+     "3.0% of the coast",
+     "within 50 km of a city",
+     "of 100,000 people or more"
+    ],
+    "noteAt": 0.45,
+    "notePos": "bl",
+    "scaleKm": 1000
+   },
+   "text": "Most of them are nowhere near the sea. Keep only the coast within fifty kilometres of one of those cities, shown in green. That is 1,566 kilometres, just 3.0 per cent of the whole. And as we will see, much of the rest is locked in ice for part of every year.",
+   "visual": "only the near-city coast stays lit, in green; note card"
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "title": [
+     "Russia is huge.",
+     "Its usable coast isn't."
+    ],
+    "sub": "measured from Natural Earth's map data, kilometre by kilometre"
+   },
+   "text": "So how can the biggest country in the world have so little coast it can use?",
+   "visual": "title card"
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "We will find out",
+    "items": [
+     "How long a coastline really is",
+     "Where Russia's coast runs, and how far north",
+     "Which ports freeze, and which do not",
+     "Where the people are, and how others compare"
+    ]
+   },
+   "text": "We will see why a coastline has no single length, where Russia's coast actually runs, which of its ports freeze, where its people live, and how other big countries compare with the same method.",
+   "visual": "four bullets"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · How long is a coast?",
+   "scene": "card",
+   "p": {
+    "label": "the method",
+    "big": "52,054 km",
+    "where": [
+     "Natural Earth's outline of Russia, at 1:50 million",
+     "minus every land border, and the cut at 180°",
+     "Crimea left out; the Caspian counted apart"
+    ],
+    "foot": "then add up every piece"
+   },
+   "text": "I took Natural Earth's outline of Russia and removed every edge that is a land border with a neighbour. Russia runs past the hundred and eightieth meridian, so the map data cuts Chukotka, in the far east, into two pieces; I joined them up and dropped the artificial seam. Natural Earth's default map also counts Crimea as Russian. It is internationally recognised as part of Ukraine, so I left it out. And the Caspian, a lake with no outlet, I counted separately: 845 kilometres. What is left is 52,054 kilometres of sea coast.",
+   "visual": "method card",
+   "say": "I took Natural Earth's outline of Russia and removed every edge that is a land border with a neighbour. Russia runs past the hundred and eightieth meridian, so the map data cuts Choo-kot-ka, in the far east, into two pieces; I joined them up and dropped the artificial seam. Natural Earth's default map also counts Crimea as Russian. It is internationally recognised as part of Ukraine, so I left it out. And the Caspian, a lake with no outlet, I counted separately: 845 kilometres. What is left is 52,054 kilometres of sea coast."
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · How long is a coast?",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      38.2,
+      67.1
+     ],
+     "w": 1750
+    },
+    "walk": [
+     {
+      "r": 100,
+      "col": "#e8775a",
+      "at": 0.42,
+      "dur": 0.2
+     },
+     {
+      "r": 25,
+      "col": "#8fd19e",
+      "at": 0.7,
+      "dur": 0.2
+     }
+    ],
+    "walkAt0": 0.05,
+    "scaleKm": 100,
+    "legend": [
+     {
+      "col": "#e8c170",
+      "txt": "every bend: 3,126 km"
+     },
+     {
+      "col": "#e8775a",
+      "txt": "100 km steps: 2,195 km"
+     },
+     {
+      "col": "#8fd19e",
+      "txt": "25 km steps: 2,701 km"
+     }
+    ],
+    "legendStep": 520,
+    "legendAt": 0.1,
+    "graticule": false
+   },
+   "text": "But a coastline has no single length. Take one stretch, from the Norwegian border round the Kola Peninsula and into the White Sea. Followed along every bend in this map, it is 3,126 kilometres. Now walk it with a pair of dividers opened to a hundred kilometres, the red line, and you get 2,195. Close them to twenty-five kilometres, the green line, and it grows to 2,701, because the smaller steps follow more of the bays.",
+   "visual": "zoom on the Kola Peninsula and the White Sea; the coast, then a 100 km divider walk, then a 25 km walk"
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · How long is a coast?",
+   "scene": "hbars",
+   "p": {
+    "head": "Russia's whole sea coast, walked with dividers of different sizes · computed from Natural Earth 1:50m",
+    "x0": 620,
+    "max": 54656.700000000004,
+    "y0": 250,
+    "lh": 96,
+    "rows": [
+     {
+      "label": "200 km steps",
+      "value": 22610,
+      "txt": "22,610 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "100 km steps",
+      "value": 28656,
+      "txt": "28,656 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "50 km steps",
+      "value": 35814,
+      "txt": "35,814 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "25 km steps",
+      "value": 42302,
+      "txt": "42,302 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "5 km steps",
+      "value": 49498,
+      "txt": "49,498 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "every bend",
+      "value": 52054,
+      "txt": "52,054 km",
+      "col": "#8fd19e"
+     }
+    ],
+    "foot": "the finer the ruler, the longer the coast: the coastline paradox"
+   },
+   "text": "Do that for the whole coast. With two-hundred-kilometre steps, Russia's coast comes to about 23,000 kilometres. With a hundred, 29,000. With five, 49,000, and along every bend of this map, 52,000. A more detailed map would add more again. This is the coastline paradox: the length depends on the size of your ruler. That is why published coastline figures differ so much, and why I will only compare like with like: the same map, measured the same way.",
+   "visual": "bars: measured length by ruler size"
+  },
+  {
+   "id": "b08",
+   "chapter": "1 · How long is a coast?",
+   "scene": "hbars",
+   "p": {
+    "head": "sea coast on the same map, measured the same way · Natural Earth 1:50m",
+    "x0": 560,
+    "max": 87051.3,
+    "y0": 250,
+    "lh": 96,
+    "rows": [
+     {
+      "label": "Canada",
+      "value": 82906,
+      "txt": "82,906 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Russia",
+      "value": 52054,
+      "txt": "52,054 km",
+      "col": "#e8775a"
+     },
+     {
+      "label": "United States",
+      "value": 41790,
+      "txt": "41,790 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Australia",
+      "value": 23540,
+      "txt": "23,540 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Norway",
+      "value": 12661,
+      "txt": "12,661 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "China",
+      "value": 8604,
+      "txt": "8,604 km",
+      "col": "#6fb7d6"
+     }
+    ],
+    "foot": "Russia without Crimea and the Caspian"
+   },
+   "text": "Measured that way, Russia does not even have the longest coast. Canada's, with its maze of Arctic islands, comes to 83,000 kilometres on the same map. Russia is second here at 52,000, ahead of the United States at 42,000. Length, though, is not the problem. The question is where that coast is.",
+   "visual": "bars: coast length by country, same method"
+  },
+  {
+   "id": "b09",
+   "chapter": "2 · Where the coast runs",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "coast": "group",
+    "coastW": 3.6,
+    "scaleKm": 1000,
+    "legend": [
+     {
+      "col": "#d4e6f1",
+      "txt": "Arctic: 63%"
+     },
+     {
+      "col": "#6fb7d6",
+      "txt": "Pacific: 34%"
+     },
+     {
+      "col": "#e8c170",
+      "txt": "Baltic and Black Sea: 3.2%"
+     }
+    ],
+    "legendStep": 470
+   },
+   "text": "Colour the coast by ocean. The Arctic seas take 33,000 kilometres, 63 per cent of the total. The Pacific side, from the Bering Strait down to North Korea, takes 17,000, about a third. And the two seas that face Europe, the Baltic and the Black Sea with the Sea of Azov, have just 1,653 kilometres between them: 3.2 per cent.",
+   "visual": "coast coloured by ocean with shares in the legend"
+  },
+  {
+   "id": "b10",
+   "chapter": "2 · Where the coast runs",
+   "scene": "hbars",
+   "p": {
+    "head": "Russia's sea coast by sea · seas assigned by approximate boundaries · Natural Earth 1:50m",
+    "x0": 600,
+    "max": 11000,
+    "y0": 220,
+    "lh": 66,
+    "step": 0.05,
+    "rows": [
+     {
+      "label": "Kara Sea",
+      "value": 10135,
+      "txt": "10,135 km",
+      "col": "#d4e6f1"
+     },
+     {
+      "label": "Barents and White",
+      "value": 10022,
+      "txt": "10,022 km",
+      "col": "#d4e6f1"
+     },
+     {
+      "label": "Sea of Okhotsk",
+      "value": 7263,
+      "txt": "7,263 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Laptev Sea",
+      "value": 5975,
+      "txt": "5,975 km",
+      "col": "#d4e6f1"
+     },
+     {
+      "label": "Bering Sea",
+      "value": 5272,
+      "txt": "5,272 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "East Siberian",
+      "value": 4970,
+      "txt": "4,970 km",
+      "col": "#d4e6f1"
+     },
+     {
+      "label": "Pacific, Kurils",
+      "value": 2490,
+      "txt": "2,490 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Sea of Japan",
+      "value": 2471,
+      "txt": "2,471 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Chukchi Sea",
+      "value": 1803,
+      "txt": "1,803 km",
+      "col": "#d4e6f1"
+     },
+     {
+      "label": "Black Sea, Azov",
+      "value": 1008,
+      "txt": "1,008 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "Baltic",
+      "value": 645,
+      "txt": "645 km",
+      "col": "#e8c170"
+     }
+    ]
+   },
+   "text": "Sea by sea, the two longest stretches are both in the Arctic: the Kara Sea, at about 10,000 kilometres, and the Barents and White Seas together, about 10,000. Then the Sea of Okhotsk, the Laptev Sea and the Bering Sea. Right at the bottom is the Baltic, the sea of St Petersburg, Russia's second city: 645 kilometres, about one per cent of the coast.",
+   "visual": "bars: coast length by sea, Arctic seas pale, Baltic and Black Sea gold",
+   "say": "Sea by sea, the two longest stretches are both in the Arctic: the Kara Sea, at about 10,000 kilometres, and the Barents and White Seas together, about 10,000. Then the Sea of Okhotsk, the Lap-tev Sea and the Bering Sea. Right at the bottom is the Baltic, the sea of St Petersburg, Russia's second city: 645 kilometres, about one per cent of the coast."
+  },
+  {
+   "id": "b11",
+   "chapter": "2 · Where the coast runs",
+   "scene": "cn04_latbars",
+   "p": {
+    "head": "Russia's sea coast in each degree of latitude, km · computed from Natural Earth 1:50m",
+    "big": "58% north of it",
+    "ticks": [
+     [
+      "Vladivostok",
+      43.13
+     ],
+     [
+      "Novorossiysk",
+      44.73
+     ],
+     [
+      "St Petersburg",
+      59.941
+     ],
+     [
+      "Arkhangelsk",
+      64.575
+     ],
+     [
+      "Murmansk",
+      68.97
+     ]
+    ]
+   },
+   "text": "Now sort the same coast by latitude, one bar for each degree. Everything in red is north of the Arctic Circle, and that is 58 per cent of Russia's coast, about 30,000 kilometres. The tallest bars sit between sixty-eight and seventy-four degrees north: level with Murmansk, the most northerly of these ports, and beyond it.",
+   "visual": "vertical bars by latitude; red north of the Arctic Circle; port latitudes as ticks"
+  },
+  {
+   "id": "b12",
+   "chapter": "2 · Where the coast runs",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "coast": "arctic",
+    "coastW": 3.6,
+    "circle": true,
+    "circleAt": 0.05,
+    "circleLabelLon": 64,
+    "scaleKm": 1000,
+    "legend": [
+     {
+      "col": "#e8775a",
+      "txt": "north of the Arctic Circle"
+     },
+     {
+      "col": "#6fb7d6",
+      "txt": "south of it"
+     }
+    ],
+    "legendStep": 520
+   },
+   "text": "On the map it looks like this. And 39 per cent of the coast is on islands, from Franz Josef Land and Novaya Zemlya, through Severnaya Zemlya and the New Siberian Islands, to Sakhalin and the Kurils in the Pacific. 64 per cent of that island coast is north of the Arctic Circle, and Natural Earth lists just 5 places on those Arctic islands, with 340 people between them.",
+   "visual": "coast red north of the Arctic Circle, blue south; the circle dashed",
+   "say": "On the map it looks like this. And 39 per cent of the coast is on islands, from Franz Josef Land and Novaya Zemlyah, through Severnaya Zemlyah and the New Siberian Islands, to Sakhalin and the Kurils in the Pacific. 64 per cent of that island coast is north of the Arctic Circle, and Natural Earth lists just 5 places on those Arctic islands, with 340 people between them."
+  },
+  {
+   "id": "b13",
+   "chapter": "2 · Where the coast runs",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "20% of Russia's land",
+     "lies north of the Arctic Circle.",
+     "58% of its coast does."
+    ],
+    "accent": [
+     2
+    ],
+    "sub": "Natural Earth 1:50m, computed"
+   },
+   "text": "Here is the imbalance. Only 20 per cent of Russia's land lies north of the Arctic Circle. But 58 per cent of its coast does. The country leans south; its coast leans north.",
+   "visual": "statement"
+  },
+  {
+   "id": "b14",
+   "chapter": "3 · Which ports freeze",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "The sea ice maximum marks the day of the year",
+     "when sea ice reaches its largest extent.",
+     "The Arctic summer melt season usually begins",
+     "in March and ends sometime during September."
+    ],
+    "hl": [
+     0
+    ],
+    "src": "US National Snow and Ice Data Center (NSIDC), “Quick facts about sea ice”, read 16 November 2026",
+    "src_short": "NSIDC",
+    "foot": "a satellite measure for every kilometre of coast: not downloaded for this video"
+   },
+   "text": "Up there, the sea itself turns solid. The US National Snow and Ice Data Center describes the yearly cycle: the ice grows all winter to its largest extent, and the Arctic summer melt season usually runs from March to September. To measure how many weeks of ice every kilometre of Russia's coast gets, I would need years of satellite ice maps, which I have not downloaded for this video. So instead, let us look at the ports, using what Russia's own port authorities publish.",
+   "visual": "NSIDC quote card"
+  },
+  {
+   "id": "b15",
+   "chapter": "3 · Which ports freeze",
+   "scene": "table",
+   "p": {
+    "head": "seven ports, north to south as listed · winter conditions from the port authorities",
+    "hdr": [
+     "port",
+     "sea",
+     "latitude",
+     "in winter"
+    ],
+    "cols": [
+     0,
+     600,
+     860,
+     1440
+    ],
+    "lh": 76,
+    "y0": 240,
+    "rows": [
+     [
+      "Murmansk",
+      "Barents Sea",
+      "69.0° N",
+      "open all year"
+     ],
+     [
+      "Arkhangelsk",
+      "White Sea",
+      "64.6° N",
+      "about 170 days of ice"
+     ],
+     [
+      "St Petersburg",
+      "Baltic",
+      "59.9° N",
+      "ice 1 Dec to 30 Apr"
+     ],
+     [
+      "Taganrog",
+      "Sea of Azov",
+      "47.2° N",
+      "needs icebreakers"
+     ],
+     [
+      "Novorossiysk",
+      "Black Sea",
+      "44.7° N",
+      "no icebreakers listed"
+     ],
+     [
+      "Magadan",
+      "Sea of Okhotsk",
+      "59.6° N",
+      "needs icebreakers"
+     ],
+     [
+      "Vladivostok",
+      "Sea of Japan",
+      "43.1° N",
+      "icebreakers when it freezes"
+     ]
+    ],
+    "hl": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "step": 0.06,
+    "foot": "Rosmorport; Vladivostok port regulations; Russia's Arctic investment portal · see the description"
+   },
+   "text": "Here are seven of them. St Petersburg, on the Baltic: Rosmorport, the state port company, gives its winter navigation as the first of December to the thirtieth of April, about a hundred and twenty days. Arkhangelsk, on the White Sea: almost a hundred and seventy days on average. Taganrog, on the Sea of Azov, and Magadan, on the Sea of Okhotsk, are both on Rosmorport's list of ports where it breaks ice. Only two of the seven escape that: Novorossiysk, on the Black Sea, is not on that list at all, and Murmansk is open all year.",
+   "visual": "table of ports; frozen ones in red",
+   "say": "Here are seven of them. St Petersburg, on the Baltic: Ross-mor-port, the state port company, gives its winter navigation as the first of December to the thirtieth of April, about a hundred and twenty days. Arkhan-gelsk, on the White Sea: almost a hundred and seventy days on average. Tagan-rog, on the Sea of Azov, and Magadan, on the Sea of Okhotsk, are both on Ross-mor-port's list of ports where it breaks ice. Only two of the seven escape that: Novo-ross-eesk, on the Black Sea, is not on that list at all, and Murmansk is open all year."
+  },
+  {
+   "id": "b16",
+   "chapter": "3 · Which ports freeze",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "coast": "plain",
+    "coastW": 2,
+    "coastAlpha": 0.55,
+    "dim": true,
+    "ports": [
+     "Murmansk",
+     "Archangel",
+     "St. Petersburg",
+     "Taganrog",
+     "Novorossiysk",
+     "Magadan",
+     "Vladivostok"
+    ],
+    "portsAt": 0.08,
+    "portStep": 0.06,
+    "portLat": true,
+    "portLeft": [
+     "St. Petersburg"
+    ],
+    "portDy": {
+     "Taganrog": -34,
+     "Novorossiysk": 26
+    },
+    "circle": true,
+    "circleAt": 0.05,
+    "circleLabelLon": 64,
+    "scaleKm": 1000,
+    "legend": [
+     {
+      "col": "#8fd19e",
+      "txt": "no icebreaking in the sources"
+     },
+     {
+      "col": "#e8775a",
+      "txt": "ice in winter"
+     }
+    ],
+    "legendStep": 520
+   },
+   "text": "Put them on the map and latitude alone does not explain it. Vladivostok, Russia's great Pacific port, is at 43 degrees north, about the latitude of Marseille, yet when its bays freeze the harbour master declares an icebreaker season; in the winter of 2017 it began on the twenty-ninth of December. Murmansk is almost 26 degrees further north, well inside the Arctic Circle, and needs no such season. Russia's own Arctic investment portal says why: the warm North Atlantic Current, an extension of the Gulf Stream, keeps Kola Bay free of ice.",
+   "visual": "the seven ports on the map, green or red, with latitudes"
+  },
+  {
+   "id": "b17",
+   "chapter": "3 · Which ports freeze",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "view2": {
+     "c": [
+      38.5,
+      66.6
+     ],
+     "w": 1900
+    },
+    "zfrom": 0.05,
+    "zto": 0.4,
+    "coast": "plain",
+    "coastW": 3,
+    "ports": [
+     "Murmansk",
+     "Archangel"
+    ],
+    "portsAt": 0.45,
+    "portStep": 0.15,
+    "portLat": true,
+    "cities": true,
+    "minPop": 50000,
+    "citiesAt": 0.5,
+    "rk": 0.008,
+    "scaleKm": 200,
+    "circle": true,
+    "circleAt": 0.4,
+    "circleLabelLon": 29.5
+   },
+   "text": "Zoom in on the north-west and the contrast is sharp. Murmansk faces the open Barents Sea. Arkhangelsk, 4 degrees further south, sits at the back of the White Sea, an inlet of the Barents Sea almost closed off by the Kola Peninsula, and that is where Rosmorport counts close to six months of winter navigation each year. Murmansk is the exception, not the rule, and it is 1,487 kilometres from Moscow.",
+   "visual": "zoom from Russia to the Kola Peninsula and the White Sea; Murmansk green, Arkhangelsk red",
+   "say": "Zoom in on the north-west and the contrast is sharp. Murmansk faces the open Barents Sea. Arkhan-gelsk, 4 degrees further south, sits at the back of the White Sea, an inlet of the Barents Sea almost closed off by the Kola Peninsula, and that is where Ross-mor-port counts close to six months of winter navigation each year. Murmansk is the exception, not the rule, and it is 1,487 kilometres from Moscow."
+  },
+  {
+   "id": "b18",
+   "chapter": "3 · Which ports freeze",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "The seas that stay open are small,",
+     "and their exits belong to others:",
+     "the Danish straits, the Bosporus."
+    ],
+    "accent": [
+     1
+    ]
+   },
+   "text": "And the warm seas Russia does reach have another catch. The Baltic opens to the ocean only through the narrow Danish straits. The Black Sea reaches the Mediterranean only through the Bosporus and the Dardanelles, in Turkey. Russia's share of each is short, and each sits behind a narrow door.",
+   "visual": "statement",
+   "say": "And the warm seas Russia does reach have another catch. The Baltic opens to the ocean only through the narrow Danish straits. The Black Sea reaches the Mediterranean only through the Bos-por-us and the Dar-da-nelles, in Turkey. Russia's share of each is short, and each sits behind a narrow door."
+  },
+  {
+   "id": "b19",
+   "chapter": "4 · Where the people are",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "raster": true,
+    "rasterAt": 0.05,
+    "coast": "plain",
+    "coastW": 1.6,
+    "rampLegend": true,
+    "scaleKm": 1000,
+    "mark": {
+     "lon": 102.3,
+     "lat": 50.65,
+     "txt": "2,242 km from the sea",
+     "at": 0.6
+    }
+   },
+   "text": "Now the other half of the story: the people. Shade Russia by how far each place is from its own sea coast. Only 17 per cent of the land is within a hundred kilometres of it. Half is within about five hundred. A quarter is more than a thousand kilometres away, and the farthest point, near the Mongolian border south-west of Lake Baikal, is 2,242 kilometres from Russia's nearest coast.",
+   "visual": "Russia shaded by distance to its own sea coast; the farthest point marked"
+  },
+  {
+   "id": "b20",
+   "chapter": "4 · Where the people are",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "coast": "plain",
+    "coastW": 2,
+    "coastAlpha": 0.7,
+    "cities": true,
+    "colourBy": "sea",
+    "minPop": 20000,
+    "citiesAt": 0.05,
+    "rk": 0.011,
+    "labels": [
+     "Moscow",
+     "St. Petersburg",
+     "Novosibirsk",
+     "Yekaterinburg",
+     "Vladivostok",
+     "Rostov",
+     "Kaliningrad"
+    ],
+    "labelLeft": [],
+    "labelsAt": 0.3,
+    "scaleKm": 1000,
+    "legend": [
+     {
+      "col": "#8fd19e",
+      "txt": "within 50 km of the sea"
+     },
+     {
+      "col": "#e8c170",
+      "txt": "further inland"
+     }
+    ],
+    "legendStep": 520
+   },
+   "text": "Now the cities. My list is Natural Earth's: 578 places in Russia, each with a population estimate. In green, those within fifty kilometres of the sea. St Petersburg, Kaliningrad, Rostov-on-Don near the Sea of Azov, and Vladivostok. In gold, everything else: Moscow, the cities of the Volga and the Urals, and the line of Siberian cities along the south.",
+   "visual": "cities coloured by distance to the sea",
+   "say": "Now the cities. My list is Natural Earth's: 578 places in Russia, each with a population estimate. In green, those within fifty kilometres of the sea. St Petersburg, Kalinin-grad, Rostov-on-Don near the Sea of Azov, and Vladivostok. In gold, everything else: Moscow, the cities of the Volga and the Urals, and the line of Siberian cities along the south."
+  },
+  {
+   "id": "b21",
+   "chapter": "4 · Where the people are",
+   "scene": "stepcurve",
+   "p": {
+    "head": "Russia: city-list population living within this distance of its own sea coast · computed",
+    "points": [
+     [
+      0.5,
+      0.0
+     ],
+     [
+      0.7,
+      0.0
+     ],
+     [
+      0.8,
+      0.0
+     ],
+     [
+      0.8,
+      0.0
+     ],
+     [
+      0.8,
+      0.0
+     ],
+     [
+      0.9,
+      0.0001
+     ],
+     [
+      0.9,
+      0.0001
+     ],
+     [
+      0.9,
+      0.0001
+     ],
+     [
+      1.0,
+      0.0002
+     ],
+     [
+      1.0,
+      0.0003
+     ],
+     [
+      1.0,
+      0.0003
+     ],
+     [
+      1.0,
+      0.0003
+     ],
+     [
+      1.1,
+      0.0004
+     ],
+     [
+      1.1,
+      0.0006
+     ],
+     [
+      1.1,
+      0.0006
+     ],
+     [
+      1.1,
+      0.0006
+     ],
+     [
+      1.2,
+      0.0006
+     ],
+     [
+      1.3,
+      0.0006
+     ],
+     [
+      1.3,
+      0.0006
+     ],
+     [
+      1.4,
+      0.0009
+     ],
+     [
+      1.4,
+      0.0009
+     ],
+     [
+      1.4,
+      0.001
+     ],
+     [
+      1.5,
+      0.001
+     ],
+     [
+      1.6,
+      0.0014
+     ],
+     [
+      1.6,
+      0.0014
+     ],
+     [
+      1.7,
+      0.0014
+     ],
+     [
+      1.7,
+      0.0014
+     ],
+     [
+      1.8,
+      0.0019
+     ],
+     [
+      1.8,
+      0.0019
+     ],
+     [
+      1.8,
+      0.0019
+     ],
+     [
+      1.9,
+      0.002
+     ],
+     [
+      1.9,
+      0.002
+     ],
+     [
+      1.9,
+      0.002
+     ],
+     [
+      1.9,
+      0.002
+     ],
+     [
+      1.9,
+      0.002
+     ],
+     [
+      1.9,
+      0.002
+     ],
+     [
+      2.0,
+      0.006
+     ],
+     [
+      2.0,
+      0.0061
+     ],
+     [
+      2.2,
+      0.0134
+     ],
+     [
+      2.2,
+      0.0134
+     ],
+     [
+      2.2,
+      0.0134
+     ],
+     [
+      2.3,
+      0.0134
+     ],
+     [
+      2.3,
+      0.0134
+     ],
+     [
+      2.5,
+      0.0145
+     ],
+     [
+      2.5,
+      0.0146
+     ],
+     [
+      2.5,
+      0.0147
+     ],
+     [
+      2.6,
+      0.0147
+     ],
+     [
+      2.6,
+      0.0147
+     ],
+     [
+      2.6,
+      0.0147
+     ],
+     [
+      2.7,
+      0.0148
+     ],
+     [
+      2.8,
+      0.0148
+     ],
+     [
+      2.8,
+      0.0148
+     ],
+     [
+      2.9,
+      0.0148
+     ],
+     [
+      3.0,
+      0.015
+     ],
+     [
+      3.2,
+      0.015
+     ],
+     [
+      3.5,
+      0.0175
+     ],
+     [
+      3.5,
+      0.0198
+     ],
+     [
+      3.5,
+      0.0202
+     ],
+     [
+      3.7,
+      0.0202
+     ],
+     [
+      3.9,
+      0.0202
+     ],
+     [
+      4.0,
+      0.0214
+     ],
+     [
+      4.0,
+      0.0215
+     ],
+     [
+      4.2,
+      0.0222
+     ],
+     [
+      4.2,
+      0.0222
+     ],
+     [
+      4.3,
+      0.0242
+     ],
+     [
+      4.5,
+      0.0276
+     ],
+     [
+      4.5,
+      0.0283
+     ],
+     [
+      4.6,
+      0.0283
+     ],
+     [
+      4.7,
+      0.0283
+     ],
+     [
+      4.9,
+      0.0285
+     ],
+     [
+      5.3,
+      0.0286
+     ],
+     [
+      5.4,
+      0.0316
+     ],
+     [
+      5.5,
+      0.032
+     ],
+     [
+      5.5,
+      0.0322
+     ],
+     [
+      5.8,
+      0.0322
+     ],
+     [
+      5.9,
+      0.0328
+     ],
+     [
+      5.9,
+      0.0331
+     ],
+     [
+      6.0,
+      0.0332
+     ],
+     [
+      6.1,
+      0.0335
+     ],
+     [
+      6.3,
+      0.0337
+     ],
+     [
+      6.5,
+      0.0338
+     ],
+     [
+      7.2,
+      0.0339
+     ],
+     [
+      7.2,
+      0.0339
+     ],
+     [
+      8.1,
+      0.0351
+     ],
+     [
+      8.2,
+      0.0917
+     ],
+     [
+      10.1,
+      0.0921
+     ],
+     [
+      11.1,
+      0.096
+     ],
+     [
+      11.2,
+      0.0975
+     ],
+     [
+      11.4,
+      0.0975
+     ],
+     [
+      11.5,
+      0.0977
+     ],
+     [
+      12.7,
+      0.0978
+     ],
+     [
+      15.9,
+      0.0978
+     ],
+     [
+      18.5,
+      0.0978
+     ],
+     [
+      19.0,
+      0.0978
+     ],
+     [
+      21.0,
+      0.1022
+     ],
+     [
+      26.7,
+      0.1044
+     ],
+     [
+      28.7,
+      0.1098
+     ],
+     [
+      31.1,
+      0.1098
+     ],
+     [
+      33.5,
+      0.1127
+     ],
+     [
+      33.7,
+      0.1138
+     ],
+     [
+      33.7,
+      0.1139
+     ],
+     [
+      34.3,
+      0.1153
+     ],
+     [
+      34.6,
+      0.1283
+     ],
+     [
+      38.1,
+      0.1289
+     ],
+     [
+      41.5,
+      0.1293
+     ],
+     [
+      42.1,
+      0.1299
+     ],
+     [
+      48.3,
+      0.1301
+     ],
+     [
+      50.2,
+      0.1303
+     ],
+     [
+      52.0,
+      0.1307
+     ],
+     [
+      52.2,
+      0.1312
+     ],
+     [
+      55.8,
+      0.1332
+     ],
+     [
+      57.6,
+      0.134
+     ],
+     [
+      57.7,
+      0.1343
+     ],
+     [
+      62.5,
+      0.1348
+     ],
+     [
+      66.1,
+      0.1352
+     ],
+     [
+      67.6,
+      0.1373
+     ],
+     [
+      68.5,
+      0.1373
+     ],
+     [
+      68.7,
+      0.1379
+     ],
+     [
+      69.3,
+      0.1381
+     ],
+     [
+      74.1,
+      0.1381
+     ],
+     [
+      77.9,
+      0.1394
+     ],
+     [
+      79.8,
+      0.1394
+     ],
+     [
+      81.0,
+      0.1394
+     ],
+     [
+      82.1,
+      0.1398
+     ],
+     [
+      83.0,
+      0.1404
+     ],
+     [
+      83.2,
+      0.1485
+     ],
+     [
+      88.2,
+      0.1491
+     ],
+     [
+      95.0,
+      0.1518
+     ],
+     [
+      101.1,
+      0.1538
+     ],
+     [
+      104.8,
+      0.1539
+     ],
+     [
+      109.6,
+      0.1543
+     ],
+     [
+      116.4,
+      0.1544
+     ],
+     [
+      120.7,
+      0.1549
+     ],
+     [
+      121.6,
+      0.155
+     ],
+     [
+      122.5,
+      0.1557
+     ],
+     [
+      127.5,
+      0.1562
+     ],
+     [
+      129.9,
+      0.157
+     ],
+     [
+      139.3,
+      0.1578
+     ],
+     [
+      142.1,
+      0.1587
+     ],
+     [
+      142.3,
+      0.159
+     ],
+     [
+      148.8,
+      0.1596
+     ],
+     [
+      151.2,
+      0.1596
+     ],
+     [
+      152.8,
+      0.1597
+     ],
+     [
+      156.7,
+      0.1603
+     ],
+     [
+      161.6,
+      0.1615
+     ],
+     [
+      167.5,
+      0.1642
+     ],
+     [
+      171.6,
+      0.1642
+     ],
+     [
+      176.3,
+      0.1643
+     ],
+     [
+      177.2,
+      0.1653
+     ],
+     [
+      183.8,
+      0.1661
+     ],
+     [
+      184.9,
+      0.1686
+     ],
+     [
+      188.3,
+      0.1711
+     ],
+     [
+      189.1,
+      0.1721
+     ],
+     [
+      190.1,
+      0.1729
+     ],
+     [
+      192.9,
+      0.1743
+     ],
+     [
+      199.5,
+      0.1743
+     ],
+     [
+      200.7,
+      0.1743
+     ],
+     [
+      203.9,
+      0.1743
+     ],
+     [
+      205.9,
+      0.1748
+     ],
+     [
+      206.5,
+      0.1765
+     ],
+     [
+      211.7,
+      0.1785
+     ],
+     [
+      220.5,
+      0.1789
+     ],
+     [
+      220.7,
+      0.181
+     ],
+     [
+      220.9,
+      0.181
+     ],
+     [
+      223.7,
+      0.181
+     ],
+     [
+      225.1,
+      0.1815
+     ],
+     [
+      227.2,
+      0.1831
+     ],
+     [
+      228.1,
+      0.1836
+     ],
+     [
+      241.4,
+      0.1881
+     ],
+     [
+      241.5,
+      0.1885
+     ],
+     [
+      244.2,
+      0.1919
+     ],
+     [
+      256.2,
+      0.1925
+     ],
+     [
+      258.1,
+      0.1928
+     ],
+     [
+      260.5,
+      0.1946
+     ],
+     [
+      267.1,
+      0.1979
+     ],
+     [
+      268.4,
+      0.1981
+     ],
+     [
+      270.6,
+      0.1988
+     ],
+     [
+      276.2,
+      0.1994
+     ],
+     [
+      278.3,
+      0.1994
+     ],
+     [
+      288.2,
+      0.1994
+     ],
+     [
+      288.3,
+      0.1996
+     ],
+     [
+      292.1,
+      0.2005
+     ],
+     [
+      293.9,
+      0.2043
+     ],
+     [
+      302.2,
+      0.2115
+     ],
+     [
+      317.0,
+      0.2119
+     ],
+     [
+      321.2,
+      0.2119
+     ],
+     [
+      324.1,
+      0.212
+     ],
+     [
+      330.5,
+      0.212
+     ],
+     [
+      331.2,
+      0.2125
+     ],
+     [
+      331.3,
+      0.213
+     ],
+     [
+      332.9,
+      0.2134
+     ],
+     [
+      342.7,
+      0.2135
+     ],
+     [
+      346.9,
+      0.2139
+     ],
+     [
+      353.7,
+      0.2145
+     ],
+     [
+      361.2,
+      0.2152
+     ],
+     [
+      366.2,
+      0.2152
+     ],
+     [
+      369.5,
+      0.2153
+     ],
+     [
+      373.5,
+      0.2153
+     ],
+     [
+      373.9,
+      0.2158
+     ],
+     [
+      376.7,
+      0.2163
+     ],
+     [
+      378.4,
+      0.2169
+     ],
+     [
+      381.7,
+      0.2182
+     ],
+     [
+      382.2,
+      0.2227
+     ],
+     [
+      382.2,
+      0.2241
+     ],
+     [
+      384.1,
+      0.2254
+     ],
+     [
+      384.1,
+      0.2257
+     ],
+     [
+      389.1,
+      0.2269
+     ],
+     [
+      389.6,
+      0.2271
+     ],
+     [
+      403.7,
+      0.2314
+     ],
+     [
+      420.2,
+      0.2314
+     ],
+     [
+      423.9,
+      0.232
+     ],
+     [
+      425.2,
+      0.232
+     ],
+     [
+      425.7,
+      0.2443
+     ],
+     [
+      427.0,
+      0.2443
+     ],
+     [
+      428.9,
+      0.245
+     ],
+     [
+      430.2,
+      0.2455
+     ],
+     [
+      434.7,
+      0.2459
+     ],
+     [
+      437.6,
+      0.246
+     ],
+     [
+      438.9,
+      0.246
+     ],
+     [
+      440.1,
+      0.2465
+     ],
+     [
+      441.7,
+      0.2466
+     ],
+     [
+      444.1,
+      0.2466
+     ],
+     [
+      444.6,
+      0.247
+     ],
+     [
+      445.1,
+      0.2509
+     ],
+     [
+      447.9,
+      0.2549
+     ],
+     [
+      449.6,
+      0.2549
+     ],
+     [
+      454.0,
+      0.2577
+     ],
+     [
+      456.9,
+      0.2577
+     ],
+     [
+      459.1,
+      0.2577
+     ],
+     [
+      459.4,
+      0.2578
+     ],
+     [
+      462.2,
+      0.2587
+     ],
+     [
+      462.5,
+      0.2615
+     ],
+     [
+      471.9,
+      0.2628
+     ],
+     [
+      471.9,
+      0.2636
+     ],
+     [
+      474.3,
+      0.2639
+     ],
+     [
+      474.5,
+      0.2689
+     ],
+     [
+      482.4,
+      0.2697
+     ],
+     [
+      483.2,
+      0.2697
+     ],
+     [
+      488.6,
+      0.2802
+     ],
+     [
+      489.7,
+      0.2802
+     ],
+     [
+      499.9,
+      0.2809
+     ],
+     [
+      501.7,
+      0.2818
+     ],
+     [
+      503.6,
+      0.2823
+     ],
+     [
+      522.3,
+      0.2829
+     ],
+     [
+      528.4,
+      0.2866
+     ],
+     [
+      529.3,
+      0.2917
+     ],
+     [
+      529.3,
+      0.292
+     ],
+     [
+      530.5,
+      0.2921
+     ],
+     [
+      530.7,
+      0.2926
+     ],
+     [
+      533.3,
+      0.2927
+     ],
+     [
+      534.6,
+      0.2931
+     ],
+     [
+      537.0,
+      0.2938
+     ],
+     [
+      537.1,
+      0.2965
+     ],
+     [
+      538.1,
+      0.2965
+     ],
+     [
+      540.6,
+      0.297
+     ],
+     [
+      549.8,
+      0.2973
+     ],
+     [
+      550.0,
+      0.2975
+     ],
+     [
+      550.3,
+      0.2985
+     ],
+     [
+      552.2,
+      0.3001
+     ],
+     [
+      556.1,
+      0.3013
+     ],
+     [
+      557.1,
+      0.3019
+     ],
+     [
+      559.2,
+      0.3069
+     ],
+     [
+      574.2,
+      0.3083
+     ],
+     [
+      574.3,
+      0.3084
+     ],
+     [
+      574.7,
+      0.3091
+     ],
+     [
+      575.4,
+      0.3098
+     ],
+     [
+      576.4,
+      0.3138
+     ],
+     [
+      580.1,
+      0.3145
+     ],
+     [
+      582.5,
+      0.3154
+     ],
+     [
+      583.5,
+      0.316
+     ],
+     [
+      584.3,
+      0.3189
+     ],
+     [
+      585.9,
+      0.3191
+     ],
+     [
+      591.4,
+      0.3206
+     ],
+     [
+      595.9,
+      0.327
+     ],
+     [
+      597.4,
+      0.3278
+     ],
+     [
+      597.8,
+      0.328
+     ],
+     [
+      602.4,
+      0.3288
+     ],
+     [
+      610.3,
+      0.3294
+     ],
+     [
+      611.4,
+      0.3363
+     ],
+     [
+      612.6,
+      0.3375
+     ],
+     [
+      614.3,
+      0.345
+     ],
+     [
+      614.8,
+      0.3464
+     ],
+     [
+      614.8,
+      0.3468
+     ],
+     [
+      614.9,
+      0.3472
+     ],
+     [
+      622.5,
+      0.3481
+     ],
+     [
+      623.0,
+      0.3491
+     ],
+     [
+      627.8,
+      0.3529
+     ],
+     [
+      629.9,
+      0.3532
+     ],
+     [
+      631.4,
+      0.3535
+     ],
+     [
+      631.6,
+      0.3537
+     ],
+     [
+      631.7,
+      0.3567
+     ],
+     [
+      633.0,
+      0.3579
+     ],
+     [
+      637.0,
+      0.488
+     ],
+     [
+      642.8,
+      0.4882
+     ],
+     [
+      649.7,
+      0.4884
+     ],
+     [
+      652.8,
+      0.4913
+     ],
+     [
+      656.2,
+      0.4918
+     ],
+     [
+      658.9,
+      0.4932
+     ],
+     [
+      660.9,
+      0.4935
+     ],
+     [
+      661.8,
+      0.4977
+     ],
+     [
+      663.4,
+      0.5011
+     ],
+     [
+      664.2,
+      0.5011
+     ],
+     [
+      664.3,
+      0.504
+     ],
+     [
+      665.7,
+      0.508
+     ],
+     [
+      670.2,
+      0.5084
+     ],
+     [
+      671.4,
+      0.509
+     ],
+     [
+      672.7,
+      0.5152
+     ],
+     [
+      679.1,
+      0.516
+     ],
+     [
+      680.2,
+      0.5164
+     ],
+     [
+      685.3,
+      0.517
+     ],
+     [
+      686.0,
+      0.5178
+     ],
+     [
+      686.9,
+      0.5203
+     ],
+     [
+      688.1,
+      0.5308
+     ],
+     [
+      690.3,
+      0.5325
+     ],
+     [
+      691.4,
+      0.533
+     ],
+     [
+      692.4,
+      0.5332
+     ],
+     [
+      693.0,
+      0.5332
+     ],
+     [
+      694.1,
+      0.5345
+     ],
+     [
+      699.4,
+      0.5345
+     ],
+     [
+      700.4,
+      0.5387
+     ],
+     [
+      701.9,
+      0.5404
+     ],
+     [
+      707.5,
+      0.5457
+     ],
+     [
+      712.2,
+      0.5463
+     ],
+     [
+      720.3,
+      0.549
+     ],
+     [
+      725.2,
+      0.5493
+     ],
+     [
+      725.7,
+      0.5498
+     ],
+     [
+      727.1,
+      0.5509
+     ],
+     [
+      728.3,
+      0.5518
+     ],
+     [
+      731.3,
+      0.5571
+     ],
+     [
+      734.1,
+      0.561
+     ],
+     [
+      734.9,
+      0.5618
+     ],
+     [
+      736.2,
+      0.5619
+     ],
+     [
+      737.4,
+      0.5621
+     ],
+     [
+      737.5,
+      0.565
+     ],
+     [
+      738.5,
+      0.5654
+     ],
+     [
+      741.7,
+      0.5666
+     ],
+     [
+      742.0,
+      0.5684
+     ],
+     [
+      743.1,
+      0.5689
+     ],
+     [
+      743.3,
+      0.5691
+     ],
+     [
+      743.9,
+      0.5696
+     ],
+     [
+      744.3,
+      0.57
+     ],
+     [
+      751.1,
+      0.5717
+     ],
+     [
+      753.5,
+      0.5722
+     ],
+     [
+      755.9,
+      0.5733
+     ],
+     [
+      761.4,
+      0.5741
+     ],
+     [
+      763.8,
+      0.576
+     ],
+     [
+      773.3,
+      0.5761
+     ],
+     [
+      775.6,
+      0.5822
+     ],
+     [
+      775.7,
+      0.5885
+     ],
+     [
+      783.4,
+      0.5888
+     ],
+     [
+      791.3,
+      0.5897
+     ],
+     [
+      801.2,
+      0.5897
+     ],
+     [
+      809.9,
+      0.5901
+     ],
+     [
+      813.9,
+      0.5925
+     ],
+     [
+      818.2,
+      0.599
+     ],
+     [
+      829.4,
+      0.5994
+     ],
+     [
+      833.7,
+      0.5994
+     ],
+     [
+      836.4,
+      0.6006
+     ],
+     [
+      840.1,
+      0.6062
+     ],
+     [
+      844.1,
+      0.6069
+     ],
+     [
+      847.5,
+      0.6073
+     ],
+     [
+      851.1,
+      0.6074
+     ],
+     [
+      851.2,
+      0.6074
+     ],
+     [
+      852.3,
+      0.6091
+     ],
+     [
+      854.9,
+      0.6102
+     ],
+     [
+      856.0,
+      0.6108
+     ],
+     [
+      866.9,
+      0.6113
+     ],
+     [
+      868.4,
+      0.6116
+     ],
+     [
+      870.6,
+      0.6116
+     ],
+     [
+      871.8,
+      0.6124
+     ],
+     [
+      873.8,
+      0.6125
+     ],
+     [
+      874.7,
+      0.6163
+     ],
+     [
+      875.7,
+      0.6171
+     ],
+     [
+      879.3,
+      0.6203
+     ],
+     [
+      879.5,
+      0.6211
+     ],
+     [
+      884.5,
+      0.6223
+     ],
+     [
+      884.9,
+      0.6227
+     ],
+     [
+      902.3,
+      0.6386
+     ],
+     [
+      911.6,
+      0.64
+     ],
+     [
+      915.3,
+      0.6404
+     ],
+     [
+      918.6,
+      0.6406
+     ],
+     [
+      928.1,
+      0.6419
+     ],
+     [
+      929.7,
+      0.6442
+     ],
+     [
+      931.6,
+      0.6443
+     ],
+     [
+      944.2,
+      0.6447
+     ],
+     [
+      951.1,
+      0.6465
+     ],
+     [
+      953.5,
+      0.6486
+     ],
+     [
+      957.8,
+      0.6491
+     ],
+     [
+      964.5,
+      0.6491
+     ],
+     [
+      977.1,
+      0.6532
+     ],
+     [
+      979.5,
+      0.6544
+     ],
+     [
+      981.0,
+      0.6558
+     ],
+     [
+      987.9,
+      0.6563
+     ],
+     [
+      1001.2,
+      0.6582
+     ],
+     [
+      1001.3,
+      0.6589
+     ],
+     [
+      1001.6,
+      0.6677
+     ],
+     [
+      1007.9,
+      0.6678
+     ],
+     [
+      1008.5,
+      0.6734
+     ],
+     [
+      1010.6,
+      0.6737
+     ],
+     [
+      1016.1,
+      0.6816
+     ],
+     [
+      1018.6,
+      0.6958
+     ],
+     [
+      1024.7,
+      0.6961
+     ],
+     [
+      1029.0,
+      0.6964
+     ],
+     [
+      1041.0,
+      0.6969
+     ],
+     [
+      1041.5,
+      0.6974
+     ],
+     [
+      1042.8,
+      0.6978
+     ],
+     [
+      1044.2,
+      0.6984
+     ],
+     [
+      1047.2,
+      0.6987
+     ],
+     [
+      1053.4,
+      0.7052
+     ],
+     [
+      1062.8,
+      0.7068
+     ],
+     [
+      1067.0,
+      0.7075
+     ],
+     [
+      1070.5,
+      0.7122
+     ],
+     [
+      1071.0,
+      0.7123
+     ],
+     [
+      1072.3,
+      0.7135
+     ],
+     [
+      1074.0,
+      0.7137
+     ],
+     [
+      1076.5,
+      0.7143
+     ],
+     [
+      1087.5,
+      0.7267
+     ],
+     [
+      1088.0,
+      0.7276
+     ],
+     [
+      1088.9,
+      0.7281
+     ],
+     [
+      1095.5,
+      0.7288
+     ],
+     [
+      1095.7,
+      0.7292
+     ],
+     [
+      1100.7,
+      0.7431
+     ],
+     [
+      1109.4,
+      0.7434
+     ],
+     [
+      1112.4,
+      0.7436
+     ],
+     [
+      1114.1,
+      0.7447
+     ],
+     [
+      1116.6,
+      0.7525
+     ],
+     [
+      1120.8,
+      0.7531
+     ],
+     [
+      1120.9,
+      0.7532
+     ],
+     [
+      1122.5,
+      0.7537
+     ],
+     [
+      1124.6,
+      0.755
+     ],
+     [
+      1130.2,
+      0.7558
+     ],
+     [
+      1132.8,
+      0.7568
+     ],
+     [
+      1161.3,
+      0.7577
+     ],
+     [
+      1167.7,
+      0.774
+     ],
+     [
+      1170.1,
+      0.7753
+     ],
+     [
+      1173.1,
+      0.7759
+     ],
+     [
+      1175.2,
+      0.7776
+     ],
+     [
+      1185.2,
+      0.7784
+     ],
+     [
+      1187.4,
+      0.7806
+     ],
+     [
+      1187.9,
+      0.7808
+     ],
+     [
+      1189.8,
+      0.7837
+     ],
+     [
+      1194.2,
+      0.7847
+     ],
+     [
+      1197.3,
+      0.7904
+     ],
+     [
+      1210.2,
+      0.7907
+     ],
+     [
+      1212.3,
+      0.7907
+     ],
+     [
+      1218.9,
+      0.7915
+     ],
+     [
+      1222.5,
+      0.7931
+     ],
+     [
+      1223.8,
+      0.7935
+     ],
+     [
+      1232.1,
+      0.7943
+     ],
+     [
+      1234.3,
+      0.7946
+     ],
+     [
+      1238.9,
+      0.7989
+     ],
+     [
+      1239.6,
+      0.7997
+     ],
+     [
+      1244.2,
+      0.8
+     ],
+     [
+      1245.5,
+      0.8018
+     ],
+     [
+      1247.3,
+      0.8029
+     ],
+     [
+      1250.1,
+      0.8098
+     ],
+     [
+      1253.0,
+      0.8101
+     ],
+     [
+      1254.0,
+      0.8242
+     ],
+     [
+      1257.1,
+      0.8246
+     ],
+     [
+      1257.6,
+      0.825
+     ],
+     [
+      1258.6,
+      0.8255
+     ],
+     [
+      1259.0,
+      0.8258
+     ],
+     [
+      1271.2,
+      0.8259
+     ],
+     [
+      1271.8,
+      0.8261
+     ],
+     [
+      1271.9,
+      0.8327
+     ],
+     [
+      1272.2,
+      0.8334
+     ],
+     [
+      1277.2,
+      0.8348
+     ],
+     [
+      1282.6,
+      0.8349
+     ],
+     [
+      1289.8,
+      0.8355
+     ],
+     [
+      1294.5,
+      0.8363
+     ],
+     [
+      1298.6,
+      0.8372
+     ],
+     [
+      1305.5,
+      0.8373
+     ],
+     [
+      1310.1,
+      0.8375
+     ],
+     [
+      1310.5,
+      0.8377
+     ],
+     [
+      1325.2,
+      0.838
+     ],
+     [
+      1326.6,
+      0.8385
+     ],
+     [
+      1329.6,
+      0.8393
+     ],
+     [
+      1330.3,
+      0.8395
+     ],
+     [
+      1330.7,
+      0.8531
+     ],
+     [
+      1331.1,
+      0.8542
+     ],
+     [
+      1337.2,
+      0.8544
+     ],
+     [
+      1344.1,
+      0.8549
+     ],
+     [
+      1350.5,
+      0.8553
+     ],
+     [
+      1352.2,
+      0.8555
+     ],
+     [
+      1353.0,
+      0.8557
+     ],
+     [
+      1353.5,
+      0.8567
+     ],
+     [
+      1356.6,
+      0.8567
+     ],
+     [
+      1363.2,
+      0.8591
+     ],
+     [
+      1363.4,
+      0.8611
+     ],
+     [
+      1373.4,
+      0.8632
+     ],
+     [
+      1375.2,
+      0.8637
+     ],
+     [
+      1376.5,
+      0.864
+     ],
+     [
+      1376.8,
+      0.8673
+     ],
+     [
+      1376.8,
+      0.8678
+     ],
+     [
+      1377.2,
+      0.8851
+     ],
+     [
+      1381.6,
+      0.8852
+     ],
+     [
+      1383.0,
+      0.8852
+     ],
+     [
+      1386.0,
+      0.8853
+     ],
+     [
+      1389.9,
+      0.8856
+     ],
+     [
+      1391.5,
+      0.887
+     ],
+     [
+      1403.5,
+      0.8997
+     ],
+     [
+      1403.9,
+      0.8999
+     ],
+     [
+      1405.0,
+      0.9003
+     ],
+     [
+      1405.0,
+      0.9006
+     ],
+     [
+      1412.0,
+      0.9065
+     ],
+     [
+      1412.2,
+      0.9068
+     ],
+     [
+      1414.4,
+      0.9073
+     ],
+     [
+      1424.3,
+      0.9081
+     ],
+     [
+      1426.2,
+      0.9083
+     ],
+     [
+      1430.1,
+      0.9087
+     ],
+     [
+      1440.3,
+      0.9088
+     ],
+     [
+      1440.8,
+      0.9098
+     ],
+     [
+      1448.0,
+      0.9099
+     ],
+     [
+      1451.4,
+      0.9112
+     ],
+     [
+      1465.6,
+      0.9117
+     ],
+     [
+      1466.7,
+      0.9156
+     ],
+     [
+      1469.6,
+      0.9158
+     ],
+     [
+      1472.0,
+      0.9189
+     ],
+     [
+      1473.0,
+      0.9304
+     ],
+     [
+      1474.4,
+      0.9309
+     ],
+     [
+      1476.0,
+      0.9312
+     ],
+     [
+      1478.5,
+      0.9312
+     ],
+     [
+      1487.0,
+      0.9326
+     ],
+     [
+      1509.8,
+      0.9334
+     ],
+     [
+      1517.2,
+      0.9338
+     ],
+     [
+      1523.4,
+      0.9343
+     ],
+     [
+      1526.4,
+      0.9347
+     ],
+     [
+      1527.7,
+      0.9348
+     ],
+     [
+      1531.2,
+      0.935
+     ],
+     [
+      1531.8,
+      0.9362
+     ],
+     [
+      1554.8,
+      0.9414
+     ],
+     [
+      1565.1,
+      0.9427
+     ],
+     [
+      1566.9,
+      0.9429
+     ],
+     [
+      1567.3,
+      0.943
+     ],
+     [
+      1569.8,
+      0.9433
+     ],
+     [
+      1569.9,
+      0.9508
+     ],
+     [
+      1570.1,
+      0.9519
+     ],
+     [
+      1577.0,
+      0.9554
+     ],
+     [
+      1592.0,
+      0.9566
+     ],
+     [
+      1599.0,
+      0.9633
+     ],
+     [
+      1616.6,
+      0.9634
+     ],
+     [
+      1625.1,
+      0.9641
+     ],
+     [
+      1634.6,
+      0.9644
+     ],
+     [
+      1640.7,
+      0.9648
+     ],
+     [
+      1658.0,
+      0.9648
+     ],
+     [
+      1658.0,
+      0.9649
+     ],
+     [
+      1662.6,
+      0.9658
+     ],
+     [
+      1669.5,
+      0.966
+     ],
+     [
+      1680.6,
+      0.968
+     ],
+     [
+      1688.6,
+      0.9707
+     ],
+     [
+      1688.7,
+      0.9709
+     ],
+     [
+      1713.9,
+      0.9711
+     ],
+     [
+      1714.6,
+      0.9711
+     ],
+     [
+      1716.2,
+      0.9731
+     ],
+     [
+      1721.3,
+      0.9762
+     ],
+     [
+      1725.4,
+      0.9762
+     ],
+     [
+      1744.6,
+      0.9769
+     ],
+     [
+      1757.1,
+      0.9774
+     ],
+     [
+      1764.2,
+      0.9777
+     ],
+     [
+      1766.8,
+      0.9784
+     ],
+     [
+      1771.4,
+      0.9788
+     ],
+     [
+      1772.3,
+      0.9789
+     ],
+     [
+      1778.3,
+      0.9791
+     ],
+     [
+      1780.7,
+      0.9794
+     ],
+     [
+      1795.0,
+      0.9797
+     ],
+     [
+      1837.6,
+      0.9803
+     ],
+     [
+      1849.6,
+      0.9848
+     ],
+     [
+      1942.4,
+      0.9848
+     ],
+     [
+      1944.5,
+      0.9851
+     ],
+     [
+      1945.9,
+      0.9859
+     ],
+     [
+      1955.2,
+      0.9872
+     ],
+     [
+      1990.0,
+      0.9875
+     ],
+     [
+      1998.3,
+      0.9877
+     ],
+     [
+      2045.1,
+      0.995
+     ],
+     [
+      2054.7,
+      0.9957
+     ],
+     [
+      2057.9,
+      0.9987
+     ],
+     [
+      2067.9,
+      0.9998
+     ],
+     [
+      2107.8,
+      1.0
+     ]
+    ],
+    "xmax": 2500,
+    "xstep": 500,
+    "marks": [
+     [
+      8.2,
+      "St Petersburg"
+     ],
+     [
+      637.0,
+      "Moscow"
+     ],
+     [
+      1377.2,
+      "Novosibirsk"
+     ],
+     [
+      2045.1,
+      "Irkutsk"
+     ]
+    ],
+    "foot": "Natural Earth populated places, pop_max (metropolitan estimates, not a census); the Caspian shore not counted as sea"
+   },
+   "text": "Here it is as a curve. Start at the coast and walk inland, adding people as you pass their city. St Petersburg puts in a big step right at the start, and then the curve climbs slowly: only 13 per cent of the city-list population lives within fifty kilometres of the sea, and 28 per cent within five hundred. Then Moscow, at 637 kilometres, lifts it to 49 per cent, and by a thousand kilometres it has reached 66 per cent. The tail runs out past Novosibirsk to Irkutsk, more than two thousand kilometres from the coast.",
+   "visual": "step curve of cumulative city population against distance from the sea",
+   "say": "Here it is as a curve. Start at the coast and walk inland, adding people as you pass their city. St Petersburg puts in a big step right at the start, and then the curve climbs slowly: only 13 per cent of the city-list population lives within fifty kilometres of the sea, and 28 per cent within five hundred. Then Moscow, at 637 kilometres, lifts it to 49 per cent, and by a thousand kilometres it has reached 66 per cent. The tail runs out past Novo-si-beersk to Irkutsk, more than two thousand kilometres from the coast."
+  },
+  {
+   "id": "b22",
+   "chapter": "4 · Where the people are",
+   "scene": "table",
+   "p": {
+    "head": "Russia's largest places in Natural Earth's list · distance to Russia's own sea coast",
+    "hdr": [
+     "city",
+     "population",
+     "to the sea"
+    ],
+    "cols": [
+     0,
+     760,
+     1380
+    ],
+    "lh": 56,
+    "y0": 210,
+    "rows": [
+     [
+      "Moscow",
+      "10,452,000",
+      "637 km"
+     ],
+     [
+      "St Petersburg",
+      "4,553,000",
+      "8 km"
+     ],
+     [
+      "Novosibirsk",
+      "1,389,000",
+      "1,377 km"
+     ],
+     [
+      "Yekaterinburg",
+      "1,313,000",
+      "1,168 km"
+     ],
+     [
+      "Nizhny Novgorod",
+      "1,278,000",
+      "902 km"
+     ],
+     [
+      "Samara",
+      "1,137,000",
+      "1,019 km"
+     ],
+     [
+      "Omsk",
+      "1,135,000",
+      "1,254 km"
+     ],
+     [
+      "Kazan",
+      "1,115,000",
+      "1,101 km"
+     ],
+     [
+      "Chelyabinsk",
+      "1,091,000",
+      "1,331 km"
+     ],
+     [
+      "Rostov-on-Don",
+      "1,052,000",
+      "35 km"
+     ],
+     [
+      "Ufa",
+      "1,018,000",
+      "1,404 km"
+     ],
+     [
+      "Perm",
+      "997,000",
+      "1,088 km"
+     ]
+    ],
+    "hl": [
+     1,
+     9
+    ],
+    "step": 0.04,
+    "foot": "pop_max: metropolitan estimates, not a census"
+   },
+   "text": "The biggest cities make the point. Of the 12 largest, only St Petersburg and Rostov-on-Don are within fifty kilometres of the sea. Moscow is 637 kilometres from the nearest coast, Nizhny Novgorod about 900, Samara and Kazan more than a thousand, and Novosibirsk 1,377. Of all 155 places with a hundred thousand people or more, the middle one is 708 kilometres from the sea.",
+   "visual": "table of the largest cities and their distance to the sea; the two coastal ones highlighted",
+   "say": "The biggest cities make the point. Of the 12 largest, only St Petersburg and Rostov-on-Don are within fifty kilometres of the sea. Moscow is 637 kilometres from the nearest coast, Nizhny Novgorod about 900, Samara and Kazan more than a thousand, and Novo-si-beersk 1,377. Of all 155 places with a hundred thousand people or more, the middle one is 708 kilometres from the sea."
+  },
+  {
+   "id": "b23",
+   "chapter": "4 · Where the people are",
+   "scene": "splitbar",
+   "p": {
+    "head": "Russia: share of the sea coast, against share of the city-list population whose nearest coast it is",
+    "bars": [
+     {
+      "label": "sea coast",
+      "parts": [
+       {
+        "share": 0.031755484688976834,
+        "col": "#e8c170",
+        "txt": "3.2%",
+        "out": true
+       },
+       {
+        "share": 0.3361124985591885,
+        "col": "#6fb7d6",
+        "txt": "34%"
+       },
+       {
+        "share": 0.6321320167518346,
+        "col": "#d4e6f1",
+        "txt": "63%"
+       }
+      ]
+     },
+     {
+      "label": "people in the city list, by nearest coast",
+      "parts": [
+       {
+        "share": 0.5974999999999999,
+        "col": "#e8c170",
+        "txt": "60%"
+       },
+       {
+        "share": 0.0712,
+        "col": "#6fb7d6",
+        "txt": "7%"
+       },
+       {
+        "share": 0.3312,
+        "col": "#d4e6f1",
+        "txt": "33%"
+       }
+      ]
+     }
+    ],
+    "legend": [
+     {
+      "col": "#e8c170",
+      "txt": "Baltic and Black Sea"
+     },
+     {
+      "col": "#6fb7d6",
+      "txt": "Pacific"
+     },
+     {
+      "col": "#d4e6f1",
+      "txt": "Arctic"
+     }
+    ]
+   },
+   "text": "Ask which coast is nearest for each city, and the mismatch is stark. The Baltic and the Black Sea are 3.2 per cent of Russia's coast, but they are the nearest coast for 60 per cent of the people in the city list, Moscow included. The Pacific coast, a third of the total, is nearest for just 7 per cent. Vladivostok is 6,416 kilometres from Moscow in a straight line.",
+   "visual": "two 100% bars: coast and people by sea"
+  },
+  {
+   "id": "b24",
+   "chapter": "4 · Where the people are",
+   "scene": "cn04_map",
+   "p": {
+    "view": {
+     "c": [
+      92,
+      66.5
+     ],
+     "w": 9300
+    },
+    "coast": "plain",
+    "coastW": 1.8,
+    "coastAlpha": 0.6,
+    "dim": true,
+    "near": true,
+    "nearAt": 0.05,
+    "cities": true,
+    "minPop": 100000,
+    "rk": 0.009,
+    "labels": [
+     "Taganrog",
+     "Vladivostok",
+     "Kaliningrad",
+     "Yuzhno Sakhalinsk",
+     "Petropavlovsk-Kamchatsky",
+     "Murmansk",
+     "St. Petersburg"
+    ],
+    "labelLeft": [
+     "Vladivostok",
+     "Yuzhno Sakhalinsk",
+     "Petropavlovsk-Kamchatsky"
+    ],
+    "labelsAt": 0.35,
+    "labelPx": 26,
+    "scaleKm": 1000,
+    "note": [
+     "1,566 km",
+     "of coast within 50 km",
+     "of a city of 100,000+"
+    ],
+    "noteAt": 0.6,
+    "noteXY": [
+     700,
+     760
+    ],
+    "noteW": 470
+   },
+   "text": "So here is Russia's usable coast, by this measure: the 1,566 kilometres within fifty kilometres of a city of at least a hundred thousand people. It comes in short pieces. Taganrog, Novorossiysk and Sochi in the south. St Petersburg, Vyborg and Kaliningrad on the Baltic. Murmansk, Arkhangelsk and Severodvinsk in the north-west. And in the Far East, Vladivostok and Nakhodka, Yuzhno-Sakhalinsk, and Petropavlovsk-Kamchatsky.",
+   "visual": "near-city coast in green, the cities that own it labelled",
+   "say": "So here is Russia's usable coast, by this measure: the 1,566 kilometres within fifty kilometres of a city of at least a hundred thousand people. It comes in short pieces. Tagan-rog, Novo-ross-eesk and Sochi in the south. St Petersburg, Vee-borg and Kalinin-grad on the Baltic. Murmansk, Arkhan-gelsk and Severo-dvinsk in the north-west. And in the Far East, Vladivostok and Na-khodka, Yuzhno Sakha-linsk, and Petro-pavlovsk Kam-chatsky."
+  },
+  {
+   "id": "b25",
+   "chapter": "4 · Where the people are",
+   "scene": "hbars",
+   "p": {
+    "head": "coast within 50 km of a city of 100,000 or more, by sea · computed",
+    "x0": 600,
+    "max": 450,
+    "y0": 250,
+    "lh": 92,
+    "rows": [
+     {
+      "label": "Black Sea, Azov",
+      "value": 390,
+      "txt": "390 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "Baltic",
+      "value": 367,
+      "txt": "367 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "Sea of Japan",
+      "value": 302,
+      "txt": "302 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Barents and White",
+      "value": 225,
+      "txt": "225 km",
+      "col": "#d4e6f1"
+     },
+     {
+      "label": "Sea of Okhotsk",
+      "value": 151,
+      "txt": "151 km",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Pacific",
+      "value": 132,
+      "txt": "132 km",
+      "col": "#6fb7d6"
+     }
+    ],
+    "foot": "Kara, Laptev, East Siberian, Chukchi and Bering Seas: 0 km"
+   },
+   "text": "Sorted by sea, the biggest share is in the south: 390 kilometres on the Black Sea and the Sea of Azov, then 367 on the Baltic and 302 on the Sea of Japan. The Barents and White Seas have 225. And the Kara, Laptev, East Siberian, Chukchi and Bering Seas, more than half of the entire coast, have none at all.",
+   "visual": "bars: near-city coast by sea",
+   "say": "Sorted by sea, the biggest share is in the south: 390 kilometres on the Black Sea and the Sea of Azov, then 367 on the Baltic and 302 on the Sea of Japan. The Barents and White Seas have 225. And the Kara, Lap-tev, East Siberian, Chukchi and Bering Seas, more than half of the entire coast, have none at all."
+  },
+  {
+   "id": "b26",
+   "chapter": "5 · Same method, other countries",
+   "scene": "table",
+   "p": {
+    "head": "same map, same method · Natural Earth 1:50m outlines and city list",
+    "hdr": [
+     "country",
+     "coast",
+     "in the Arctic",
+     "near big cities",
+     "people by the sea"
+    ],
+    "cols": [
+     0,
+     600,
+     900,
+     1200,
+     1500
+    ],
+    "lh": 84,
+    "y0": 260,
+    "x0": 180,
+    "rows": [
+     [
+      "Russia",
+      "52,054 km",
+      "58%",
+      "3.0%",
+      "13%"
+     ],
+     [
+      "Canada",
+      "82,906 km",
+      "53%",
+      "2.1%",
+      "38%"
+     ],
+     [
+      "United States",
+      "41,790 km",
+      "5%",
+      "21.4%",
+      "47%"
+     ],
+     [
+      "China",
+      "8,604 km",
+      "0%",
+      "59.3%",
+      "28%"
+     ],
+     [
+      "Australia",
+      "23,540 km",
+      "0%",
+      "6.1%",
+      "92%"
+     ],
+     [
+      "Norway",
+      "12,661 km",
+      "66%",
+      "7.0%",
+      "97%"
+     ]
+    ],
+    "hl": [
+     0
+    ],
+    "step": 0.08,
+    "foot": "Arctic: north of the Arctic Circle · big cities: 100,000+, within 50 km · people: city list, within 50 km of the coast"
+   },
+   "text": "Is Russia unusual? Here is the same measurement for five other big coastal countries. Canada is the closest match: a longer coast, 53 per cent of it north of the Arctic Circle, and only 2.1 per cent of it near a big city. China's short coast is 59 per cent near big cities; the United States, 21. The last column is where the difference shows: the share of each country's city-list population within fifty kilometres of its coast. Norway, 97 per cent. Australia, 92. The United States, 47. Canada, 38. Russia, 13.",
+   "visual": "comparison table, Russia highlighted"
+  },
+  {
+   "id": "b27",
+   "chapter": "5 · Same method, other countries",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Canada's coast is almost as Arctic.",
+     "Its people live nearer to it.",
+     "Russia's live inland."
+    ],
+    "accent": [
+     2
+    ],
+    "sub": "Natural Earth outlines and city list, computed"
+   },
+   "text": "So Russia's problem is not only that its coast is cold. Canada's is almost as Arctic, and even less of it is near a big city. The difference is where the people are. In Canada, more than a third of the city-list population lives within fifty kilometres of the sea. In Russia, about one in eight does, and the biggest city of all, Moscow, is 637 kilometres from the nearest coast.",
+   "visual": "statement"
+  },
+  {
+   "id": "b28",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "numbered": true,
+    "items": [
+     "A 1:50 million map: lengths depend on the scale",
+     "Sea boundaries are my own approximate boxes",
+     "City figures are estimates; one duplicate dropped",
+     "Ice from port authorities, not satellite maps",
+     "Crimea left out; the southern Kurils kept in"
+    ]
+   },
+   "text": "Now the limits. This is a world map at one to fifty million, so every length here is the length at that scale, not the length of the real shore. The borders between seas are my own approximate boxes. Natural Earth's populations are estimates, not a census, and I dropped one entry, a settlement in the Yamal Arctic that carried the population of the Pacific port of Nakhodka. The ice comes from what port authorities publish, not from satellite ice maps. And I left out Crimea, which is internationally recognised as part of Ukraine. The southern Kuril Islands, which Russia administers and Japan claims, are kept in.",
+   "visual": "numbered limits",
+   "say": "Now the limits. This is a world map at one to fifty million, so every length here is the length at that scale, not the length of the real shore. The borders between seas are my own approximate boxes. Natural Earth's populations are estimates, not a census, and I dropped one entry, a settlement in the Yamal Arctic that carried the population of the Pacific port of Na-khodka. The ice comes from what port authorities publish, not from satellite ice maps. And I left out Crimea, which is internationally recognised as part of Ukraine. The southern Kuril Islands, which Russia administers and Japan claims, are kept in."
+  },
+  {
+   "id": "b29",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "numbered": true,
+    "items": [
+     "58% of Russia's coast is north of the Arctic Circle",
+     "The Baltic and Black Sea: 3.2% of it, nearest for 60%",
+     "Near a big city: 1,566 km, 3.0% of the coast"
+    ]
+   },
+   "text": "Three things. 58 per cent of Russia's coast is north of the Arctic Circle. The Baltic and the Black Sea are just 3.2 per cent of it, but they are the nearest coast for 60 per cent of the people in the city list. And only 1,566 kilometres, 3.0 per cent of the coast, lies within fifty kilometres of a city of a hundred thousand people.",
+   "visual": "numbered summary"
+  },
+  {
+   "id": "b30",
+   "chapter": "",
+   "scene": "cn04_endcard",
+   "p": {
+    "next_label": "Next on Contour Notes",
+    "next": [
+     "Why Chile is so long",
+     "and so thin"
+    ]
+   },
+   "text": "This is Contour Notes: why places are the way they are, drawn from the data. The sources, and how this was made, are in the description. Next time: why Chile is so long and so thin.",
+   "visual": "end card with space for YouTube end-screen elements"
+  }
+ ]
+}

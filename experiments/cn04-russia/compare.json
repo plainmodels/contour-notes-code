@@ -1,0 +1,68 @@
+{
+ "Russia": {
+  "coast_km": 52054,
+  "north_share": 0.584,
+  "near100k_50_km": 1566,
+  "near100k_50_share": 0.0301,
+  "big_cities": 155,
+  "places": 578,
+  "city_pop_50_share": 0.1301,
+  "largest": "Moscow",
+  "largest_sea_km": 637
+ },
+ "Canada": {
+  "coast_km": 82906,
+  "north_share": 0.5334,
+  "near100k_50_km": 1697,
+  "near100k_50_share": 0.0205,
+  "big_cities": 26,
+  "places": 255,
+  "city_pop_50_share": 0.3778,
+  "largest": "Toronto",
+  "largest_sea_km": 401
+ },
+ "United States of America": {
+  "coast_km": 41790,
+  "north_share": 0.0531,
+  "near100k_50_km": 8925,
+  "near100k_50_share": 0.2136,
+  "big_cities": 281,
+  "places": 769,
+  "city_pop_50_share": 0.4678,
+  "largest": "New York",
+  "largest_sea_km": 2
+ },
+ "Norway": {
+  "coast_km": 12661,
+  "north_share": 0.656,
+  "near100k_50_km": 883,
+  "near100k_50_share": 0.0697,
+  "big_cities": 5,
+  "places": 34,
+  "city_pop_50_share": 0.9682,
+  "largest": "Oslo",
+  "largest_sea_km": 19
+ },
+ "China": {
+  "coast_km": 8604,
+  "north_share": 0.0,
+  "near100k_50_km": 5099,
+  "near100k_50_share": 0.5926,
+  "big_cities": 318,
+  "places": 400,
+  "city_pop_50_share": 0.2825,
+  "largest": "Shanghai",
+  "largest_sea_km": 21
+ },
+ "Australia": {
+  "coast_km": 23540,
+  "north_share": 0.0,
+  "near100k_50_km": 1438,
+  "near100k_50_share": 0.0611,
+  "big_cities": 14,
+  "places": 224,
+  "city_pop_50_share": 0.9154,
+  "largest": "Sydney",
+  "largest_sea_km": 7
+ }
+}
