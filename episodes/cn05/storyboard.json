@@ -1,0 +1,1566 @@
+{
+ "episode": "cn05",
+ "title": "Why Chile Is So Long and Thin",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "cn05_side",
+   "p": {
+    "from": {
+     "c": [
+      -70.0,
+      -36.7
+     ],
+     "s": 0.19,
+     "rot": 0
+    },
+    "to": {
+     "c": [
+      -70.4,
+      -36.7
+     ],
+     "s": 0.392,
+     "rot": 90
+    },
+    "turn": [
+     0.22,
+     0.55
+    ],
+    "ticks": [
+     -20,
+     -25,
+     -30,
+     -35,
+     -40,
+     -45,
+     -50,
+     -55
+    ],
+    "ticksAt": 0.6,
+    "scaleKm": 500,
+    "labels": [
+     [
+      "Arica",
+      0,
+      -60,
+      "Arica",
+      0.62
+     ],
+     [
+      "Santiago",
+      0,
+      -70,
+      "Santiago",
+      0.66
+     ],
+     [
+      "Punta Arenas",
+      0,
+      150,
+      "Punta Arenas",
+      0.7
+     ]
+    ],
+    "tags": [
+     {
+      "ll": [
+       -77.5,
+       -33.0
+      ],
+      "txt": "Pacific Ocean",
+      "at": 0.7,
+      "col": "#6fb7d6",
+      "px": 32
+     },
+     {
+      "ll": [
+       -64.0,
+       -36.0
+      ],
+      "txt": "Argentina",
+      "at": 0.7,
+      "col": "#a9b3c7"
+     }
+    ]
+   },
+   "text": "This is Chile, the whole of the mainland and its islands, from the border with Peru down to Cape Horn. It does not fit on a screen the usual way up, so let me turn it on its side. North is now on the left, and the Pacific runs along the bottom. In a straight line it is 4,271 kilometres from end to end, and on average only about 170 kilometres wide.",
+   "visual": "Chile north-up, then turning on its side to fill the frame"
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "cn05_overlay",
+   "p": {
+    "set": "europe",
+    "view": [
+     -8.0,
+     27.0,
+     40.0,
+     73.5
+    ],
+    "chileAt": 0.15,
+    "scaleKm": 1000,
+    "ends": [
+     {
+      "key": "north_end",
+      "txt": "northern tip",
+      "at": 0.45,
+      "dx": 0,
+      "dy": -22
+     },
+     {
+      "key": "south_end",
+      "txt": "southern tip",
+      "at": 0.6,
+      "dx": 0,
+      "dy": 44
+     }
+    ],
+    "head": "Chile moved onto Europe, true size and shape (a rotation of the globe, not a stretch of the map)"
+   },
+   "text": "To feel what that means, here it is moved onto Europe at its true size and shape. Put its northern tip in the far north of Norway, and its southern tip lands in Libya, on the far side of the Mediterranean.",
+   "visual": "Chile's outline moved onto Europe by a rotation of the sphere"
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "title": [
+     "Why is Chile",
+     "so long and thin?"
+    ],
+    "sub": "measured from Natural Earth's map data, slice by slice"
+   },
+   "text": "So how does a country end up nearly 25 times as long as it is wide? And what is it like to live on a ribbon?",
+   "visual": "title card"
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "We will find out",
+    "items": [
+     "How long and how thin Chile really is",
+     "Why its eastern edge is a mountain range",
+     "Where all that length came from",
+     "Where Chileans live along it"
+    ]
+   },
+   "text": "We will measure how long and how thin Chile really is, see why its eastern edge is a mountain range, find out where all that length came from, and see where Chileans actually live along it.",
+   "visual": "four bullets"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "card",
+   "p": {
+    "label": "the method",
+    "big": "766 slices",
+    "where": [
+     "one every 0.05 degrees of latitude, about 5.5 km apart",
+     "each measured in kilometres along its parallel",
+     "plus the longest straight line, and the area"
+    ],
+    "foot": "far Pacific islands, like Easter Island, left out"
+   },
+   "text": "Here is how I measured it. I used Natural Earth, free public map data, for Chile's outline, leaving out the far Pacific islands like Easter Island. I cut the country into 766 east to west slices, one every five and a half kilometres from north to south, and measured each slice in kilometres along its line of latitude. I also measured the longest straight line across the country, along the curve of the Earth, and its area.",
+   "visual": "method card"
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "4,271 km in a straight line",
+     "about 4,560 km along its middle",
+     "38.4° of latitude"
+    ],
+    "accent": [
+     0
+    ],
+    "sub": "Natural Earth outline, computed"
+   },
+   "text": "The straight line from the northern tip to the islands near Cape Horn is 4,271 kilometres. Follow the middle of the country instead, as it bends east at the bottom, and it is about 4,560. It spans 38.4 degrees of latitude, more than a fifth of the way from one pole to the other.",
+   "visual": "statement"
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "“…a length of 4,270 kilometres",
+     "(from the border with Peru to Cape Horn)",
+     "and an average width of 200 kilometres.”"
+    ],
+    "hl": [
+     0
+    ],
+    "src": "Memoria Chilena, Biblioteca Nacional de Chile, “Geografía” (translated from Spanish), read 16 November 2026",
+    "src_short": "Chile's National Library",
+    "foot": "this video's measure: 4,271 km long · area ÷ length = 173 km wide"
+   },
+   "text": "Chile's own National Library gives almost exactly the same length: 4,270 kilometres from the border with Peru to Cape Horn, with an average width of 200 kilometres. My average, the area divided by the length, comes out a little narrower, at 173 kilometres; the two are measured in different ways.",
+   "visual": "quote card, Memoria Chilena"
+  },
+  {
+   "id": "b08",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "cn05_overlay",
+   "p": {
+    "set": "namerica",
+    "view": [
+     -128.0,
+     22.0,
+     -62.0,
+     54.0
+    ],
+    "chileAt": 0.12,
+    "scaleKm": 1000,
+    "ends": [
+     {
+      "key": "north_end",
+      "txt": "northern tip",
+      "at": 0.35,
+      "dx": -20,
+      "dy": -70
+     },
+     {
+      "key": "south_end",
+      "txt": "southern tip",
+      "at": 0.45,
+      "dx": 30,
+      "dy": 70
+     }
+    ],
+    "head": "Chile turned on its side and moved onto North America, true size and shape"
+   },
+   "text": "Turn it on its side and lay it across the United States, and from north of San Francisco it runs right across the continent and out past the Atlantic coast. In a straight line, Los Angeles to New York is 3,936 kilometres, and Lisbon to Moscow is 3,906. Chile is longer than both.",
+   "visual": "Chile turned 90 degrees and moved onto the United States"
+  },
+  {
+   "id": "b09",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "hbars",
+   "p": {
+    "head": "straight-line distance along the curve of the Earth · Natural Earth places and outline, computed",
+    "x0": 660,
+    "max": 4400,
+    "lh": 100,
+    "bw": 900,
+    "rows": [
+     {
+      "label": "Chile, end to end",
+      "value": 4271,
+      "txt": "4,271 km",
+      "col": "#e8c170"
+     },
+     {
+      "label": "Los Angeles to New York",
+      "value": 3936,
+      "txt": "3,936 km",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Lisbon to Moscow",
+      "value": 3906,
+      "txt": "3,906 km",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Vancouver to Montréal",
+      "value": 3685,
+      "txt": "3,685 km",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "London to Cairo",
+      "value": 3511,
+      "txt": "3,511 km",
+      "col": "#a9b3c7"
+     }
+    ]
+   },
+   "text": "Here they are side by side, all measured the same way, between city points in the same map data. Vancouver to Montréal is 3,685 kilometres. London to Cairo, 3,511. Chile, end to end, 4,271.",
+   "visual": "bars: Chile's length against familiar distances"
+  },
+  {
+   "id": "b10",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "cn05_profile",
+   "p": {
+    "head": "Chile's east–west width on every parallel, coast or outer island to border · Natural Earth, computed",
+    "median": [
+     183.7,
+     "median slice 184 km"
+    ],
+    "medianAt": 0.62,
+    "marks": [
+     {
+      "lat": -23.1,
+      "km": 360.4,
+      "txt": "360 km",
+      "dy": -22
+     },
+     {
+      "lat": -31.55,
+      "km": 93.4,
+      "txt": "93 km",
+      "dy": 46
+     },
+     {
+      "lat": -52.25,
+      "km": 416.9,
+      "txt": "417 km",
+      "dy": -22
+     }
+    ],
+    "foot": "first and last degree of latitude (the tapering tips) left out of the median"
+   },
+   "text": "Now the width. This is every one of those slices, from the north on the left to the south on the right. For most of its length the line stays between about one hundred and two hundred and fifty kilometres, and the median slice is 184 kilometres wide. There are three places worth a closer look.",
+   "visual": "width profile, swept north to south"
+  },
+  {
+   "id": "b11",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "cn05_panels",
+   "p": {
+    "widths": [
+     {
+      "lat": -31.55,
+      "at": 0.15
+     },
+     {
+      "lat": -23.1,
+      "at": 0.4
+     },
+     {
+      "lat": -52.25,
+      "at": 0.62
+     }
+    ],
+    "cities": true,
+    "minPop": 100000,
+    "rk": 0.014,
+    "labels": [
+     [
+      "Illapel",
+      70,
+      60,
+      "Illapel",
+      0.15
+     ],
+     [
+      "Calama",
+      90,
+      -45,
+      "Calama",
+      0.4
+     ],
+     [
+      "Punta Arenas",
+      90,
+      50,
+      "Punta Arenas",
+      0.62
+     ]
+    ],
+    "tags": [
+     {
+      "ll": [
+       0,
+       -31.55
+      ],
+      "eastOf": 0.25,
+      "dy": 10,
+      "txt": "93 km",
+      "at": 0.2,
+      "col": "#e8775a",
+      "align": "left"
+     },
+     {
+      "ll": [
+       0,
+       -23.1
+      ],
+      "eastOf": 0.25,
+      "dy": 10,
+      "txt": "360 km",
+      "at": 0.45,
+      "col": "#e8775a",
+      "align": "left"
+     },
+     {
+      "ll": [
+       0,
+       -52.25
+      ],
+      "eastOf": 0.25,
+      "dy": 10,
+      "txt": "417 km",
+      "at": 0.66,
+      "col": "#e8775a",
+      "align": "left"
+     }
+    ],
+    "scaleKm": 200,
+    "head": "Chile in three north-up panels at the same scale · the narrowest and widest slices in red"
+   },
+   "text": "Where the mainland is unbroken, north of the island of Chiloé, the narrowest slice is 93 kilometres, at 31.6 degrees south, near the town of Illapel. The widest is 360 kilometres, at 23.1 degrees south in the Atacama, where the border swings east into the high plateau. And at the Strait of Magellan the slice reaches 417 kilometres, though some of that is water between the islands.",
+   "visual": "three north-up panels with the narrowest and widest slices",
+   "say": "Where the mainland is unbroken, north of the island of Chee-lo-eh, the narrowest slice is 93 kilometres, at 31.6 degrees south, near the town of Ee-ya-pel. The widest is 360 kilometres, at 23.1 degrees south in the Atacama, where the border swings east into the high plateau. And at the Strait of Magellan the slice reaches 417 kilometres, though some of that is water between the islands."
+  },
+  {
+   "id": "b12",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "cn05_rects",
+   "p": {
+    "names": [
+     "Chile",
+     "Cuba",
+     "Norway",
+     "Italy",
+     "India"
+    ],
+    "head": "each state as a rectangle: as long as its longest straight line, as wide as its area divided by that length · one scale",
+    "foot": "Natural Earth outlines; islands within 300 km of the main land counted; 164 states over 10,000 km² measured the same way"
+   },
+   "text": "Is that unusual? To compare countries fairly, I measured every state in the map data the same way: its longest straight line, and its area divided by that line, which gives an average width. Turn each country into a rectangle of that size, all at one scale, and here is the result. Chile is about 25 to 1. Cuba is 12 to 1, Norway 10, Italy 5, and India just 3. Of 155 states that are mostly one piece of land, Chile is the most stretched, by more than double. Only scattered island chains, like the Bahamas, score higher, because the sea between their islands stretches the line out.",
+   "visual": "rectangles at one scale"
+  },
+  {
+   "id": "b13",
+   "chapter": "1 · Measuring a ribbon",
+   "scene": "cn05_side",
+   "p": {
+    "to": {
+     "c": [
+      -70.4,
+      -36.7
+     ],
+     "s": 0.392,
+     "rot": 90
+    },
+    "coastKm": 50,
+    "coastAt": 0.1,
+    "ticks": [
+     -20,
+     -25,
+     -30,
+     -35,
+     -40,
+     -45,
+     -50,
+     -55
+    ],
+    "scaleKm": 500,
+    "tags": [
+     {
+      "ll": [
+       -65.43,
+       -23.05
+      ],
+      "txt": "farthest from the sea: 336 km",
+      "at": 0.6,
+      "col": "#e8c170",
+      "align": "left",
+      "px": 28
+     }
+    ],
+    "note": [
+     "48% of Chile",
+     "is within 50 km of the sea,",
+     "and 97% of the city population",
+     "within 100 km"
+    ],
+    "noteAt": 0.35,
+    "noteX": 1150,
+    "noteY": 170,
+    "noteW": 620,
+    "legend": [
+     {
+      "col": "#6fb7d6",
+      "txt": "within 50 km of the sea"
+     }
+    ]
+   },
+   "text": "Being this thin has a simple consequence. Shade everything within fifty kilometres of the sea, and you cover 48 percent of the country. Half of Chile's land is within 47 kilometres of salt water, and no point is more than 336 kilometres from it. The farthest spot is up on the border in the far north-east. And 97 percent of the city-list population lives within a hundred kilometres of the coast, Santiago included, about 92 kilometres inland.",
+   "visual": "side-on map with the 50 km coastal strip"
+  },
+  {
+   "id": "b14",
+   "chapter": "2 · A wall in the east",
+   "scene": "cn05_side",
+   "p": {
+    "to": {
+     "c": [
+      -70.4,
+      -36.7
+     ],
+     "s": 0.392,
+     "rot": 90
+    },
+    "border": true,
+    "borderAt": 0.1,
+    "borderTo": 0.55,
+    "ticks": [
+     -20,
+     -25,
+     -30,
+     -35,
+     -40,
+     -45,
+     -50,
+     -55
+    ],
+    "scaleKm": 500,
+    "legend": [
+     {
+      "col": "#e8c170",
+      "txt": "border with Argentina, 4,609 km"
+     },
+     {
+      "col": "#e8775a",
+      "txt": "Bolivia and Peru, 946 km"
+     }
+    ],
+    "tags": [
+     {
+      "ll": [
+       -64.5,
+       -30.0
+      ],
+      "txt": "Argentina",
+      "at": 0.3,
+      "col": "#a9b3c7"
+     },
+     {
+      "ll": [
+       -66.0,
+       -19.0
+      ],
+      "txt": "Bolivia",
+      "at": 0.3,
+      "col": "#a9b3c7"
+     }
+    ]
+   },
+   "text": "So why is the country this shape? Start with its eastern edge. In this map data, Chile's land border with Argentina runs for 4,609 kilometres, almost the whole length of the country. The borders with Bolivia and Peru, in the far north, add only 787 and 159.",
+   "visual": "the border drawn in along the side-on map"
+  },
+  {
+   "id": "b15",
+   "chapter": "2 · A wall in the east",
+   "scene": "cn05_panels",
+   "p": {
+    "segs": [
+     [
+      -30.0,
+      -40.0
+     ],
+     [
+      -40.6,
+      -50.6
+     ]
+    ],
+    "pw": 760,
+    "x0": 160,
+    "border": true,
+    "borderAt": 0.0,
+    "borderTo": 0.05,
+    "rivers": true,
+    "riversAt": 0.15,
+    "tags": [
+     {
+      "ll": [
+       -69.2,
+       -38.6
+      ],
+      "txt": "Neuquén",
+      "at": 0.35,
+      "col": "#6fb7d6",
+      "px": 26
+     },
+     {
+      "ll": [
+       -67.8,
+       -43.5
+      ],
+      "txt": "Chubut",
+      "at": 0.45,
+      "col": "#6fb7d6",
+      "px": 26
+     },
+     {
+      "ll": [
+       -70.6,
+       -49.85
+      ],
+      "txt": "Santa Cruz",
+      "at": 0.5,
+      "col": "#6fb7d6",
+      "px": 26
+     },
+     {
+      "ll": [
+       -73.6,
+       -37.0
+      ],
+      "txt": "Biobío",
+      "at": 0.6,
+      "col": "#6fb7d6",
+      "px": 26,
+      "align": "right"
+     }
+    ],
+    "head": "rivers in Natural Earth's 1:50m map, with the border in gold"
+   },
+   "text": "That border follows the Andes, the mountain range that runs down the whole western side of South America, and you can see what the mountains do to water. Rivers like the Neuquén, the Chubut and the Santa Cruz begin in the Andes, close to the border, and run east across Argentina to the Atlantic. Chile's rivers, like the Biobío, run west to the Pacific.",
+   "visual": "two north-up panels with rivers and the border",
+   "say": "That border follows the Andes, the mountain range that runs down the whole western side of South America, and you can see what the mountains do to water. Rivers like the Neh-oo-ken, the Chu-boot and the Santa Cruz begin in the Andes, close to the border, and run east across Argentina to the Atlantic. Chile's rivers, like the Bee-oh-bee-oh, run west to the Pacific."
+  },
+  {
+   "id": "b16",
+   "chapter": "2 · A wall in the east",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "“The boundary between the Argentine Republic and Chili",
+     "from North to South as far as the parallel of latitude 52° S.,",
+     "is the Cordillera of the Andes. The frontier line shall run",
+     "…along the most elevated crests of said Cordilleras",
+     "that may divide the waters…”"
+    ],
+    "hl": [
+     2,
+     3
+    ],
+    "src": "Boundary Treaty of 23 July 1881, Article 1 · English text in UN Reports of International Arbitral Awards, vol. IX",
+    "src_short": "the 1881 treaty"
+   },
+   "text": "That line was written into a treaty in 1881. The Boundary Treaty between Chile and Argentina says, in its first article, that from north to south, as far as fifty-two degrees south, the boundary is the Cordillera of the Andes, running along the highest crests that divide the waters.",
+   "visual": "quote card: Article 1 of the 1881 treaty"
+  },
+  {
+   "id": "b17",
+   "chapter": "2 · A wall in the east",
+   "scene": "cn05_side",
+   "p": {
+    "to": {
+     "c": [
+      -70.2,
+      -53.0
+     ],
+     "s": 1.15,
+     "rot": 0
+    },
+    "box": [
+     60,
+     120,
+     1800,
+     840
+    ],
+    "border": true,
+    "borderAt": 0.0,
+    "borderTo": 0.05,
+    "scaleKm": 100,
+    "tags": [
+     {
+      "ll": [
+       -68.35,
+       -52.4
+      ],
+      "txt": "Point Dungeness",
+      "at": 0.15,
+      "align": "left",
+      "dx": 14,
+      "px": 26
+     },
+     {
+      "ll": [
+       -71.6,
+       -53.55
+      ],
+      "txt": "Strait of Magellan",
+      "at": 0.3,
+      "col": "#6fb7d6",
+      "px": 28
+     },
+     {
+      "ll": [
+       -68.9,
+       -53.9
+      ],
+      "txt": "Tierra del Fuego",
+      "at": 0.45,
+      "px": 28
+     },
+     {
+      "ll": [
+       -68.0,
+       -56.0
+      ],
+      "txt": "Cape Horn islands",
+      "at": 0.6,
+      "px": 26
+     },
+     {
+      "ll": [
+       -66.5,
+       -50.5
+      ],
+      "txt": "Argentina",
+      "at": 0.1,
+      "col": "#a9b3c7",
+      "px": 30
+     },
+     {
+      "ll": [
+       -73.5,
+       -51.0
+      ],
+      "txt": "Chile",
+      "at": 0.1,
+      "col": "#e8c170",
+      "px": 30
+     }
+    ]
+   },
+   "text": "The same treaty settled the far south. North of the Strait of Magellan, the line runs west from Point Dungeness to the Andes. Chile kept the land south of it and the strait itself, Tierra del Fuego was cut in two along a meridian, and the islands south of the Beagle Channel, down to Cape Horn, went to Chile. Chile's National Library sums up the price: Chile gave up its historical claim to eastern Patagonia, the wide plains east of the mountains.",
+   "visual": "zoom on the far south with the treaty lines",
+   "say": "The same treaty settled the far south. North of the Strait of Magellan, the line runs west from Point Dunj-ness to the Andes. Chile kept the land south of it and the strait itself, Tee-erra del Fway-go was cut in two along a meridian, and the islands south of the Beagle Channel, down to Cape Horn, went to Chile. Chile's National Library sums up the price: Chile gave up its historical claim to eastern Patagonia, the wide plains east of the mountains."
+  },
+  {
+   "id": "b18",
+   "chapter": "2 · A wall in the east",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "“…Chili cannot lay claim to any point",
+     "toward the Atlantic, just as the Argentine",
+     "Republic can lay no claim to any toward",
+     "the Pacific.”"
+    ],
+    "hl": [
+     0,
+     1
+    ],
+    "src": "Additional and Explanatory Protocol, Santiago, 1 May 1893 · UN Reports of International Arbitral Awards, vol. IX",
+    "src_short": "the 1893 protocol"
+   },
+   "text": "A protocol in 1893 spelled out the principle behind the shape. Chile could lay claim to no point towards the Atlantic, and Argentina to none towards the Pacific. One country faces one ocean, the other faces the other, and the mountains sit in between.",
+   "visual": "quote card: the 1893 protocol"
+  },
+  {
+   "id": "b19",
+   "chapter": "2 · A wall in the east",
+   "scene": "bullets",
+   "p": {
+    "head": "When the mountains were not a clean line",
+    "items": [
+     "Chile argued for the water divide",
+     "Argentina argued for the highest peaks",
+     "1902: an award by Edward VII fixed it",
+     "valley by valley, basin by basin"
+    ]
+   },
+   "text": "Even so, the mountains did not draw a clean line everywhere. In the south, the highest peaks and the line where the waters divide are not always the same. Chile argued for the water divide, Argentina for the highest peaks. In 1902 an award by the British king, Edward the Seventh, fixed the disputed stretches valley by valley, giving the upper parts of some river basins to Argentina and the lower parts to Chile.",
+   "visual": "bullets on the 1902 award"
+  },
+  {
+   "id": "b20",
+   "chapter": "3 · Where the length came from",
+   "scene": "cn05_side",
+   "p": {
+    "to": {
+     "c": [
+      -70.4,
+      -36.7
+     ],
+     "s": 0.392,
+     "rot": 90
+    },
+    "bands": [
+     [
+      -17.0,
+      -24.0,
+      "rgba(232,119,90,0.85)"
+     ]
+    ],
+    "bandsAt": 0.2,
+    "ticks": [
+     -20,
+     -25,
+     -30,
+     -35,
+     -40,
+     -45,
+     -50,
+     -55
+    ],
+    "scaleKm": 500,
+    "cities": true,
+    "minPop": 100000,
+    "rk": 0.012,
+    "citiesAt": 0.5,
+    "labels": [
+     [
+      "Arica",
+      0,
+      -55,
+      "Arica",
+      0.55
+     ],
+     [
+      "Iquique",
+      0,
+      125,
+      "Iquique",
+      0.6
+     ],
+     [
+      "Antofagasta",
+      0,
+      125,
+      "Antofagasta",
+      0.65
+     ],
+     [
+      "Calama",
+      0,
+      -60,
+      "Calama",
+      0.7
+     ]
+    ],
+    "note": [
+     "722 km of the length",
+     "19% of the land, north of 24°S"
+    ],
+    "noteAt": 0.75,
+    "noteX": 1150,
+    "noteY": 170,
+    "noteW": 620
+   },
+   "text": "The Andes explain why Chile is thin. They do not explain why it is so long. In 1866, and again in 1874, Chile and Bolivia set their border at the 24th parallel. North of that line the coast belonged to Bolivia and, beyond it, to Peru. Today that northern stretch is 722 kilometres of Chile's length and 19 percent of its land, with Antofagasta, Iquique, Calama and Arica.",
+   "visual": "side-on map: north of 24 degrees south in red",
+   "say": "The Andes explain why Chile is thin. They do not explain why it is so long. In 1866, and again in 1874, Chile and Bolivia set their border at the 24th parallel. North of that line the coast belonged to Bolivia and, beyond it, to Peru. Today that northern stretch is 722 kilometres of Chile's length and 19 percent of its land, with Anto-fa-gasta, Ee-kee-keh, Ka-lama and A-ree-ka."
+  },
+  {
+   "id": "b21",
+   "chapter": "3 · Where the length came from",
+   "scene": "bullets",
+   "p": {
+    "head": "How the north became Chilean",
+    "items": [
+     "1879: war with Bolivia and Peru",
+     "1883: Peru cedes Tarapacá (Treaty of Ancón)",
+     "1904: Bolivia's coast, Antofagasta, to Chile",
+     "1929: Tacna to Peru, Arica stays in Chile"
+    ]
+   },
+   "text": "The change came with the War of the Pacific, which Chile declared on Bolivia and Peru in 1879. By the Treaty of Ancón in 1883, Peru ceded the province of Tarapacá. In 1904 a peace treaty gave Chile the Antofagasta coast for good, leaving Bolivia without a coastline. And in 1929 Tacna went back to Peru, while Arica stayed Chilean. That is where the northern end of the ribbon was fixed.",
+   "visual": "timeline bullets",
+   "say": "The change came with the War of the Pacific, which Chile declared on Bolivia and Peru in 1879. By the Treaty of An-kon in 1883, Peru ceded the province of Tara-pa-ka. In 1904 a peace treaty gave Chile the Anto-fa-gasta coast for good, leaving Bolivia without a coastline. And in 1929 Tacna went back to Peru, while A-ree-ka stayed Chilean. That is where the northern end of the ribbon was fixed."
+  },
+  {
+   "id": "b22",
+   "chapter": "3 · Where the length came from",
+   "scene": "hbars",
+   "p": {
+    "head": "average rain in a whole year, 1981–2010, north to south · WMO, from Chile's Dirección Meteorológica",
+    "x0": 560,
+    "max": 1700,
+    "lh": 88,
+    "bw": 980,
+    "y0": 250,
+    "step": 0.08,
+    "rows": [
+     {
+      "label": "Iquique, 20°S",
+      "value": 0.9,
+      "txt": "under 1 mm",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "La Serena, 30°S",
+      "value": 86.2,
+      "txt": "86 mm",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Santiago, 33°S",
+      "value": 341.9,
+      "txt": "342 mm",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Concepción, 37°S",
+      "value": 1090.2,
+      "txt": "1,090 mm",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Puerto Montt, 41°S",
+      "value": 1613.1,
+      "txt": "1,613 mm",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Coihaique, 46°S",
+      "value": 991.9,
+      "txt": "992 mm",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Punta Arenas, 53°S",
+      "value": 406.9,
+      "txt": "407 mm",
+      "col": "#6fb7d6"
+     }
+    ]
+   },
+   "text": "That northern land is the Atacama Desert, and the length shows up in the weather. These are average yearly rainfall totals from Chile's weather service, published by the World Meteorological Organization, from north to south. Iquique: under one millimetre. La Serena: 86. Santiago: 342. Concepción: 1,090. Puerto Montt: 1,613. Further south, Coyhaique gets 992, and Punta Arenas, on the Strait of Magellan, 407.",
+   "visual": "bars: yearly rain by city, north to south",
+   "say": "That northern land is the Atacama Desert, and the length shows up in the weather. These are average yearly rainfall totals from Chile's weather service, published by the World Meteorological Organization, from north to south. Ee-kee-keh: under one millimetre. La Seh-reh-na: 86. Santiago: 342. Con-sep-see-own: 1,090. Pwerto Mont: 1,613. Further south, Koy-eye-keh gets 992, and Poonta A-reh-nas, on the Strait of Magellan, 407."
+  },
+  {
+   "id": "b23",
+   "chapter": "3 · Where the length came from",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "Lowest average yearly rainfall in South America:",
+     "0.76 mm at Arica, over 59 years.",
+     "Longest dry period on record anywhere:",
+     "172 months at Arica, October 1903 to January 1918."
+    ],
+    "hl": [
+     1,
+     3
+    ],
+    "src": "WMO, Records of Weather and Climate Extremes table, as of 31 July 2025, read 16 November 2026",
+    "src_short": "WMO"
+   },
+   "text": "And at Arica, the northernmost city, the World Meteorological Organization lists the lowest average yearly rainfall in South America: 0.76 millimetres, over 59 years. Arica also holds the WMO's world record for the longest dry period: 172 months without rain, from October 1903 to January 1918. So one country runs from the longest dry spell ever recorded to more than a metre and a half of rain a year.",
+   "visual": "quote card: WMO records",
+   "say": "And at A-ree-ka, the northernmost city, the World Meteorological Organization lists the lowest average yearly rainfall in South America: 0.76 millimetres, over 59 years. A-ree-ka also holds the WMO's world record for the longest dry period: 172 months without rain, from October 1903 to January 1918. So one country runs from the longest dry spell ever recorded to more than a metre and a half of rain a year."
+  },
+  {
+   "id": "b24",
+   "chapter": "4 · Living on a ribbon",
+   "scene": "cn05_panels",
+   "p": {
+    "bands": [
+     [
+      0.0,
+      -32.0,
+      "rgba(201,168,106,0.45)"
+     ],
+     [
+      -32.0,
+      -38.0,
+      "rgba(143,209,158,0.55)"
+     ],
+     [
+      -38.0,
+      -44.0,
+      "rgba(111,183,214,0.45)"
+     ],
+     [
+      -44.0,
+      -57.0,
+      "rgba(169,179,199,0.35)"
+     ]
+    ],
+    "bandsAt": 0.05,
+    "bandStep": 0.0,
+    "cities": true,
+    "dotCol": "rgba(244,234,210,0.92)",
+    "rk": 0.016,
+    "citiesAt": 0.2,
+    "labels": [
+     [
+      "Antofagasta",
+      120,
+      0,
+      "Antofagasta",
+      0.4
+     ],
+     [
+      "Santiago",
+      150,
+      0,
+      "Santiago",
+      0.45
+     ],
+     [
+      "Concepción",
+      160,
+      20,
+      "Concepción",
+      0.5
+     ],
+     [
+      "Valparaíso",
+      -10,
+      -50,
+      "Valparaíso",
+      0.5
+     ],
+     [
+      "Puerto Montt",
+      140,
+      10,
+      "Puerto Montt",
+      0.55
+     ],
+     [
+      "Punta Arenas",
+      100,
+      -40,
+      "Punta Arenas",
+      0.6
+     ]
+    ],
+    "scaleKm": 200,
+    "head": "all 84 places in Natural Earth's list for Chile, sized by population, coloured by latitude band"
+   },
+   "text": "So where do Chileans live along all this? Here are the 84 towns and cities in Natural Earth's list for Chile, sized by population and coloured by latitude: the north down to 32 degrees south, the centre from 32 to 38, then 38 to 44, and the far south.",
+   "visual": "three panels, cities coloured by band"
+  },
+  {
+   "id": "b25",
+   "chapter": "4 · Living on a ribbon",
+   "scene": "splitbar",
+   "p": {
+    "head": "Chile: share of the land against share of the population in Natural Earth's city list, by latitude",
+    "bars": [
+     {
+      "label": "land",
+      "parts": [
+       {
+        "share": 0.4032,
+        "col": "#c9a86a",
+        "txt": "40%"
+       },
+       {
+        "share": 0.1584,
+        "col": "#8fd19e",
+        "txt": "16%"
+       },
+       {
+        "share": 0.1353,
+        "col": "#6fb7d6",
+        "txt": "14%"
+       },
+       {
+        "share": 0.3031,
+        "col": "#a9b3c7",
+        "txt": "30%"
+       }
+      ]
+     },
+     {
+      "label": "people in the city list",
+      "parts": [
+       {
+        "share": 0.1237,
+        "col": "#c9a86a",
+        "txt": "12%",
+        "out": true
+       },
+       {
+        "share": 0.782,
+        "col": "#8fd19e",
+        "txt": "78%",
+        "out": true
+       },
+       {
+        "share": 0.079,
+        "col": "#6fb7d6",
+        "txt": "8%",
+        "out": true
+       },
+       {
+        "share": 0.0153,
+        "col": "#a9b3c7",
+        "txt": "1.5%",
+        "out": true
+       }
+      ]
+     }
+    ],
+    "legend": [
+     {
+      "col": "#c9a86a",
+      "txt": "north of 32°S"
+     },
+     {
+      "col": "#8fd19e",
+      "txt": "32–38°S"
+     },
+     {
+      "col": "#6fb7d6",
+      "txt": "38–44°S"
+     },
+     {
+      "col": "#a9b3c7",
+      "txt": "south of 44°S"
+     }
+    ]
+   },
+   "text": "The pattern is stark. Between 32 and 38 degrees south, around Santiago, Valparaíso and Concepción, is 16 percent of the land and 78 percent of the people in the city list. The whole north, 40 percent of the land, holds 12. And everything south of 44 degrees, almost a third of Chile, holds just 1.5 percent.",
+   "visual": "two 100% bars: land and people by band",
+   "say": "The pattern is stark. Between 32 and 38 degrees south, around Santiago, Valpa-ra-eeso and Con-sep-see-own, is 16 percent of the land and 78 percent of the people in the city list. The whole north, 40 percent of the land, holds 12. And everything south of 44 degrees, almost a third of Chile, holds just 1.5 percent."
+  },
+  {
+   "id": "b26",
+   "chapter": "4 · Living on a ribbon",
+   "scene": "stepcurve",
+   "p": {
+    "head": "Chile: share of the city-list population passed, walking south from the northern tip",
+    "points": [
+     [
+      111,
+      0.0143
+     ],
+     [
+      179,
+      0.0143
+     ],
+     [
+      305,
+      0.0318
+     ],
+     [
+      307,
+      0.0327
+     ],
+     [
+      387,
+      0.0327
+     ],
+     [
+      510,
+      0.0346
+     ],
+     [
+      535,
+      0.0346
+     ],
+     [
+      539,
+      0.0347
+     ],
+     [
+      550,
+      0.0457
+     ],
+     [
+      622,
+      0.0459
+     ],
+     [
+      631,
+      0.0459
+     ],
+     [
+      683,
+      0.0698
+     ],
+     [
+      878,
+      0.0706
+     ],
+     [
+      983,
+      0.0716
+     ],
+     [
+      986,
+      0.073
+     ],
+     [
+      1063,
+      0.0738
+     ],
+     [
+      1097,
+      0.0837
+     ],
+     [
+      1109,
+      0.0847
+     ],
+     [
+      1219,
+      0.0849
+     ],
+     [
+      1230,
+      0.0884
+     ],
+     [
+      1378,
+      0.1003
+     ],
+     [
+      1384,
+      0.1127
+     ],
+     [
+      1392,
+      0.1137
+     ],
+     [
+      1457,
+      0.1197
+     ],
+     [
+      1520,
+      0.1201
+     ],
+     [
+      1571,
+      0.1221
+     ],
+     [
+      1587,
+      0.1237
+     ],
+     [
+      1663,
+      0.1257
+     ],
+     [
+      1695,
+      0.1303
+     ],
+     [
+      1704,
+      0.1346
+     ],
+     [
+      1710,
+      0.1408
+     ],
+     [
+      1726,
+      0.1795
+     ],
+     [
+      1728,
+      0.2453
+     ],
+     [
+      1772,
+      0.6856
+     ],
+     [
+      1789,
+      0.6936
+     ],
+     [
+      1790,
+      0.7126
+     ],
+     [
+      1853,
+      0.7306
+     ],
+     [
+      1876,
+      0.7315
+     ],
+     [
+      1899,
+      0.7362
+     ],
+     [
+      1943,
+      0.7449
+     ],
+     [
+      1982,
+      0.7478
+     ],
+     [
+      1993,
+      0.763
+     ],
+     [
+      2040,
+      0.7693
+     ],
+     [
+      2054,
+      0.7717
+     ],
+     [
+      2088,
+      0.7722
+     ],
+     [
+      2124,
+      0.7838
+     ],
+     [
+      2136,
+      0.8059
+     ],
+     [
+      2149,
+      0.8744
+     ],
+     [
+      2171,
+      0.8816
+     ],
+     [
+      2178,
+      0.8854
+     ],
+     [
+      2221,
+      0.8966
+     ],
+     [
+      2221,
+      0.899
+     ],
+     [
+      2235,
+      0.9007
+     ],
+     [
+      2242,
+      0.901
+     ],
+     [
+      2257,
+      0.9044
+     ],
+     [
+      2274,
+      0.9057
+     ],
+     [
+      2305,
+      0.9076
+     ],
+     [
+      2327,
+      0.9083
+     ],
+     [
+      2358,
+      0.9093
+     ],
+     [
+      2360,
+      0.9297
+     ],
+     [
+      2361,
+      0.9312
+     ],
+     [
+      2414,
+      0.9314
+     ],
+     [
+      2421,
+      0.9338
+     ],
+     [
+      2431,
+      0.935
+     ],
+     [
+      2481,
+      0.9473
+     ],
+     [
+      2484,
+      0.9483
+     ],
+     [
+      2533,
+      0.9503
+     ],
+     [
+      2539,
+      0.9515
+     ],
+     [
+      2566,
+      0.9633
+     ],
+     [
+      2649,
+      0.9653
+     ],
+     [
+      2665,
+      0.9787
+     ],
+     [
+      2697,
+      0.9797
+     ],
+     [
+      2709,
+      0.9818
+     ],
+     [
+      2777,
+      0.9841
+     ],
+     [
+      2794,
+      0.9842
+     ],
+     [
+      2846,
+      0.9847
+     ],
+     [
+      3102,
+      0.9853
+     ],
+     [
+      3121,
+      0.9888
+     ],
+     [
+      3309,
+      0.9892
+     ],
+     [
+      3443,
+      0.9892
+     ],
+     [
+      3804,
+      0.9907
+     ],
+     [
+      3908,
+      0.9908
+     ],
+     [
+      3965,
+      0.9998
+     ],
+     [
+      4162,
+      1.0
+     ]
+    ],
+    "xmax": 4300,
+    "xstep": 500,
+    "marks": [
+     [
+      683,
+      "Antofagasta"
+     ],
+     [
+      1772,
+      "Santiago"
+     ],
+     [
+      2665,
+      "Puerto Montt"
+     ],
+     [
+      3965,
+      "Punta Arenas"
+     ]
+    ],
+    "foot": "distance measured north to south along the meridian · Natural Earth populated places, pop_max"
+   },
+   "text": "Here is the same thing as a walk. Start at the northern tip and head south, adding people up as you pass their city. For the first 1,700 kilometres, through the whole desert, you collect only 13 percent. Then Valparaíso and Santiago, about 1,800 kilometres south, take it past 68 percent. By Puerto Montt, 2,700 kilometres in, you have counted 98 percent, and the last 1,600 kilometres add only 2.1.",
+   "visual": "step curve of the city population against distance south",
+   "say": "Here is the same thing as a walk. Start at the northern tip and head south, adding people up as you pass their city. For the first 1,700 kilometres, through the whole desert, you collect only 13 percent. Then Valpa-ra-eeso and Santiago, about 1,800 kilometres south, take it past 68 percent. By Pwerto Mont, 2,700 kilometres in, you have counted 98 percent, and the last 1,600 kilometres add only 2.1."
+  },
+  {
+   "id": "b27",
+   "chapter": "4 · Living on a ribbon",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "18,480,432 people counted.",
+     "Región Metropolitana: 7,400,741,",
+     "40% of the residents counted."
+    ],
+    "hl": [
+     1,
+     2
+    ],
+    "src": "INE (Instituto Nacional de Estadísticas), first results of Censo 2024, 27 March 2025 (translated)",
+    "src_short": "INE Chile",
+    "foot": "with Valparaíso (1,896,053) and Biobío (1,613,059): 59% in three central regions"
+   },
+   "text": "The official census tells the same story in its own way. Chile's 2024 census counted 18.5 million people, and 40 percent of them live in the Santiago Metropolitan Region alone. Add the Valparaíso and Biobío regions, and three regions in the middle of the country hold 59 percent.",
+   "visual": "quote card: INE census",
+   "say": "The official census tells the same story in its own way. Chile's 2024 census counted 18.5 million people, and 40 percent of them live in the Santiago Metropolitan Region alone. Add the Valpa-ra-eeso and Bee-oh-bee-oh regions, and three regions in the middle of the country hold 59 percent."
+  },
+  {
+   "id": "b28",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "numbered": true,
+    "items": [
+     "Natural Earth's 1:50m outline drops many small southern islands",
+     "Widths are measured along parallels, not across the axis",
+     "Straight-line length favours straight countries over curved ones",
+     "84 places with estimated populations, not a census"
+    ]
+   },
+   "text": "Now the limits. This is a world map at one to fifty million, so it leaves out many of the small islands of the far south, and borders and coasts would come out longer on a more detailed map. The widths are measured along lines of latitude, not across the country's own axis, which matters most in the far south where Chile bends east. Measuring length as one straight line favours straight countries: a curved one like Norway would score higher if you followed its curve. And Natural Earth lists 84 places with estimated populations, so the shares are of that list, not of every Chilean; that is why I checked them against the census.",
+   "visual": "numbered limits"
+  },
+  {
+   "id": "b29",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "numbered": true,
+    "items": [
+     "4,271 km long, about 173 km wide on average",
+     "Width set by the Andes (1881); length by war (1879–1904)",
+     "16% of the land holds 78% of the city population"
+    ]
+   },
+   "text": "Three things. Chile is 4,271 kilometres long and, on average, about 173 kilometres wide, the most stretched single landmass of any state. Its width was set by the Andes and the treaty of 1881; much of its length was added by the war that began in 1879. And 16 percent of the land, in the middle, holds 78 percent of the people in the city list.",
+   "visual": "numbered summary"
+  },
+  {
+   "id": "b30",
+   "chapter": "",
+   "scene": "cn05_endcard",
+   "p": {
+    "next_label": "Next on Contour Notes",
+    "next": [
+     "India's languages,",
+     "mapped"
+    ]
+   },
+   "text": "This is Contour Notes: why places are the way they are, drawn from the data. The sources, and how this was made, are in the description. Next time: India's languages, mapped.",
+   "visual": "end card with space for YouTube end-screen elements"
+  }
+ ]
+}
