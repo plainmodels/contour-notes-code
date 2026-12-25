@@ -1,0 +1,2304 @@
+{
+ "episode": "cn06",
+ "title": "India's languages, mapped",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "key": "lang",
+    "labels": [
+     [
+      "01",
+      "Kashmiri",
+      0,
+      0
+     ],
+     [
+      "03",
+      "Punjabi",
+      -34,
+      14
+     ],
+     [
+      "08",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "09",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "23",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "10",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "19",
+      "Bengali",
+      34,
+      46
+     ],
+     [
+      "21",
+      "Odia",
+      24,
+      0
+     ],
+     [
+      "24",
+      "Gujarati",
+      0,
+      0
+     ],
+     [
+      "27",
+      "Marathi",
+      0,
+      0
+     ],
+     [
+      "28",
+      "Telugu",
+      0,
+      0
+     ],
+     [
+      "29",
+      "Kannada",
+      0,
+      0
+     ],
+     [
+      "32",
+      "Malayalam",
+      -90,
+      20,
+      22,
+      true
+     ],
+     [
+      "33",
+      "Tamil",
+      6,
+      0
+     ],
+     [
+      "18",
+      "Assamese",
+      0,
+      0
+     ],
+     [
+      "22",
+      "Hindi",
+      -20,
+      40
+     ],
+     [
+      "20",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "02",
+      "Hindi",
+      34,
+      -14,
+      20
+     ]
+    ],
+    "labelsAt": 0.12,
+    "labelStep": 0.03,
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "panel": {
+     "at": 0.3,
+     "lines": [
+      {
+       "t": "largest language in each",
+       "px": 30,
+       "col": "#a9b3c7"
+      },
+      {
+       "t": "State and Union Territory",
+       "px": 30,
+       "col": "#a9b3c7"
+      },
+      {
+       "gap": 20
+      },
+      {
+       "t": "Hindi: 43.6% of India",
+       "px": 52,
+       "serif": true,
+       "col": "#e8c170",
+       "at": 0.5
+      },
+      {
+       "t": "largest in 11 of 35",
+       "px": 36,
+       "at": 0.6
+      },
+      {
+       "t": "20 languages lead somewhere",
+       "px": 36,
+       "at": 0.7
+      }
+     ]
+    }
+   },
+   "text": "This is India in 2011, each state and union territory coloured by the language that most people there gave as their mother tongue in the census. 20 different languages come first somewhere. The biggest colour is Hindi, the largest language in 11 of the 35 states and union territories. Across the whole country, 43.6 percent of people gave a mother tongue that the census counts as Hindi.",
+   "visual": "India by largest language per state"
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "key": "lang",
+    "key2": "mt",
+    "swap": [
+     0.3,
+     0.55
+    ],
+    "labels": [
+     [
+      "01",
+      "Kashmiri",
+      0,
+      0
+     ],
+     [
+      "03",
+      "Punjabi",
+      -34,
+      14
+     ],
+     [
+      "08",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "09",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "23",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "10",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "19",
+      "Bengali",
+      34,
+      46
+     ],
+     [
+      "21",
+      "Odia",
+      24,
+      0
+     ],
+     [
+      "24",
+      "Gujarati",
+      0,
+      0
+     ],
+     [
+      "27",
+      "Marathi",
+      0,
+      0
+     ],
+     [
+      "28",
+      "Telugu",
+      0,
+      0
+     ],
+     [
+      "29",
+      "Kannada",
+      0,
+      0
+     ],
+     [
+      "32",
+      "Malayalam",
+      -90,
+      20,
+      22,
+      true
+     ],
+     [
+      "33",
+      "Tamil",
+      6,
+      0
+     ],
+     [
+      "18",
+      "Assamese",
+      0,
+      0
+     ],
+     [
+      "22",
+      "Hindi",
+      -20,
+      40
+     ],
+     [
+      "20",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "02",
+      "Hindi",
+      34,
+      -14,
+      20
+     ]
+    ],
+    "labels2": [
+     [
+      "01",
+      "Kashmiri",
+      0,
+      0
+     ],
+     [
+      "03",
+      "Punjabi",
+      -34,
+      14
+     ],
+     [
+      "08",
+      "Rajasthani",
+      0,
+      0
+     ],
+     [
+      "09",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "23",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "10",
+      "Hindi",
+      0,
+      0
+     ],
+     [
+      "19",
+      "Bengali",
+      34,
+      46
+     ],
+     [
+      "21",
+      "Odia",
+      24,
+      0
+     ],
+     [
+      "24",
+      "Gujarati",
+      0,
+      0
+     ],
+     [
+      "27",
+      "Marathi",
+      0,
+      0
+     ],
+     [
+      "28",
+      "Telugu",
+      0,
+      0
+     ],
+     [
+      "29",
+      "Kannada",
+      0,
+      0
+     ],
+     [
+      "32",
+      "Malayalam",
+      -90,
+      20,
+      22,
+      true
+     ],
+     [
+      "33",
+      "Tamil",
+      6,
+      0
+     ],
+     [
+      "18",
+      "Assamese",
+      0,
+      0
+     ],
+     [
+      "22",
+      "Chhattisgarhi",
+      -30,
+      66,
+      22
+     ],
+     [
+      "20",
+      "Khortha",
+      0,
+      0
+     ],
+     [
+      "02",
+      "Pahari",
+      34,
+      -14,
+      20
+     ]
+    ],
+    "fillAt": -1,
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "hl": {
+     "units": [
+      "08",
+      "22",
+      "20",
+      "02"
+     ],
+     "col": "#f4ead2",
+     "at": 0.5,
+     "lw": 3.5
+    },
+    "panel": {
+     "at": 0.05,
+     "lines": [
+      {
+       "t": "the same table, one step earlier:",
+       "px": 30,
+       "col": "#a9b3c7"
+      },
+      {
+       "t": "the names people gave",
+       "px": 30,
+       "col": "#a9b3c7"
+      },
+      {
+       "gap": 20
+      },
+      {
+       "t": "“Hindi”: 26.6% of India",
+       "px": 52,
+       "serif": true,
+       "col": "#e8c170",
+       "at": 0.6
+      },
+      {
+       "t": "largest in 7 of 35",
+       "px": 36,
+       "at": 0.65
+      }
+     ]
+    },
+    "legend": [
+     {
+      "col": "#e8c170",
+      "txt": "Hindi"
+     },
+     {
+      "col": "#f5e2b0",
+      "txt": "other golds: grouped under Hindi by the census"
+     }
+    ],
+    "legendAt": 0.6
+   },
+   "text": "Now the same census, the same people, one step earlier. Alongside its 121 languages, the census also publishes the names people actually gave. Map those instead, and Rajasthan turns to Rajasthani, Chhattisgarh to Chhattisgarhi, Jharkhand to Khortha, and Himachal Pradesh to Pahari. The name Hindi itself comes first in 7 of the 35, and accounts for 26.6 percent of India. Both maps come from one table. The difference is how the census groups the names.",
+   "visual": "the same map crossfading to the largest mother tongue",
+   "say": "Now the same census, the same people, one step earlier. Alongside its 121 languages, the census also publishes the names people actually gave. Map those instead, and Raja-staan turns to Raja-staa-nee, Chhattees-garh to Chhattees-garhee, Jaar-khand to Kor-ta, and Hi-maa-chal Pradesh to Pa-haa-ree. The name Hindi itself comes first in 7 of the 35, and accounts for 26.6 percent of India. Both maps come from one table. The difference is how the census groups the names."
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "title": [
+     "India's languages,",
+     "mapped"
+    ],
+    "sub": "from the Census of India 2011, Table C-16: population by mother tongue"
+   },
+   "text": "So how many languages does India speak, and where? It depends on how you count, and the census counts in more than one way.",
+   "visual": "title card"
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "We will find out",
+    "items": [
+     "How the census counts a mother tongue",
+     "How many languages each state needs",
+     "What the census groups under Hindi",
+     "Where languages and state lines meet"
+    ]
+   },
+   "text": "We will look at how the census counts a mother tongue, how many languages each state needs to cover its people, what the census groups under Hindi, and where languages and state lines meet.",
+   "visual": "four bullets"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · Counting tongues",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "“Mother tongue is the language",
+     "spoken in childhood by the person’s",
+     "mother to the person.”"
+    ],
+    "hl": [
+     0
+    ],
+    "src_short": "Question 10",
+    "src": "Census of India 2011, household schedule, question 10 · instructions quoted in ORGI, Paper 1 of 2018, “Language”",
+    "foot": "asked of every person, in every household"
+   },
+   "text": "The 2011 census asked every person in India the same question, number ten on the household form: mother tongue. The instructions define it as the language spoken in childhood by the person's mother to the person. If the mother died in infancy, it is the language mainly spoken at home in childhood.",
+   "visual": "quote card: the definition"
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · Counting tongues",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "“You are not expected to determine if the",
+     "language returned by a person is a dialect",
+     "of another language.”",
+     "“You should not try to establish any",
+     "relationship between religion and mother tongue.”"
+    ],
+    "hl": [
+     0,
+     1
+    ],
+    "src": "Instructions to enumerators, Census of India 2011 · quoted in ORGI, Paper 1 of 2018, “Language”",
+    "src_short": "the enumerators' rules"
+   },
+   "text": "Enumerators were told to write the answer down in full, exactly as given. They were not to decide whether it was a dialect of another language, not to connect it with religion, and not to argue with anyone about it.",
+   "visual": "quote card: the enumerators' rules"
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · Counting tongues",
+   "scene": "cn06_funnel",
+   "p": {
+    "head": "from the answers to the tables · ORGI, Paper 1 of 2018, General Note",
+    "rows": [
+     {
+      "n": "19,569",
+      "txt": "different names written down",
+      "sub": "the raw returns",
+      "frac": 1.0
+     },
+     {
+      "n": "1,369",
+      "txt": "mother tongues after linguistic scrutiny",
+      "sub": "plus 1,474 names left unclassified",
+      "frac": 0.06995758597782206
+     },
+     {
+      "n": "270",
+      "txt": "mother tongues listed by name",
+      "sub": "each with 10,000 or more speakers across India",
+      "frac": 0.013797332515713629
+     },
+     {
+      "n": "121",
+      "txt": "languages, each grouping mother tongues",
+      "sub": "22 in the Eighth Schedule of the Constitution, 99 others",
+      "frac": 0.006183249016301293
+     }
+    ],
+    "foot": "bar lengths to scale"
+   },
+   "text": "That produced 19,569 different names. The census office put them through linguistic scrutiny and rationalised them into 1,369 mother tongues, leaving 1,474 names unclassified. Mother tongues with at least ten thousand speakers across the country, 270 of them, are listed by name. And those are grouped into 121 languages: 22 listed in the Eighth Schedule of the Constitution, known as the scheduled languages, and 99 others.",
+   "visual": "funnel from names to languages"
+  },
+  {
+   "id": "b08",
+   "chapter": "1 · Counting tongues",
+   "scene": "cn06_bars",
+   "p": {
+    "head": "share of India's 1,210,854,977 people, by language of mother tongue · Census of India 2011, Table C-16, ORGI",
+    "max": 0.45,
+    "x0": 560,
+    "bw": 1000,
+    "lh": 66,
+    "bh": 46,
+    "y0": 230,
+    "step": 0.04,
+    "rows": [
+     {
+      "label": "Hindi",
+      "value": 0.4363422565343265,
+      "txt": "43.6%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "Bengali",
+      "value": 0.0803049670249652,
+      "txt": "8.0%",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Marathi",
+      "value": 0.06856864081750394,
+      "txt": "6.9%",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Telugu",
+      "value": 0.06700037704019778,
+      "txt": "6.7%",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Tamil",
+      "value": 0.057006728560525216,
+      "txt": "5.7%",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Gujarati",
+      "value": 0.045829232281381624,
+      "txt": "4.6%",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Urdu",
+      "value": 0.041931223775281225,
+      "txt": "4.2%",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Kannada",
+      "value": 0.03609557942957524,
+      "txt": "3.6%",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Odia",
+      "value": 0.030987463166697624,
+      "txt": "3.1%",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Malayalam",
+      "value": 0.028772082257378373,
+      "txt": "2.9%",
+      "col": "#a9b3c7"
+     }
+    ],
+    "foot": "from the largest down: 2 languages cover half of India, 11 cover 90%, 34 cover 99% · the 22 scheduled languages: 96.7%"
+   },
+   "text": "Here are the ten largest. Hindi, 43.6 percent. Then Bengali at 8.0, Marathi 6.9, Telugu 6.7, Tamil 5.7, Gujarati 4.6, Urdu 4.2, and Kannada, Odia and Malayalam each between two and four percent. Add them up from the largest down, and two languages cover half of India. It takes 11 to reach ninety percent, and 34 to reach ninety-nine. The 22 scheduled languages together are the mother tongue of 96.7 percent of people.",
+   "visual": "bars: ten largest languages, with the coverage counts",
+   "say": "Here are the ten largest. Hindi, 43.6 percent. Then Bengali at 8.0, Marathi 6.9, Telugu 6.7, Tamil 5.7, Gooja-raatee 4.6, Urdu 4.2, and Kan-na-da, Or-ree-ya and Mala-yaa-lam each between two and four percent. Add them up from the largest down, and two languages cover half of India. It takes 11 to reach ninety percent, and 34 to reach ninety-nine. The 22 scheduled languages together are the mother tongue of 96.7 percent of people."
+  },
+  {
+   "id": "b10",
+   "chapter": "2 · One colour per state",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "key": "seq",
+    "seq": {
+     "key": "lang_share",
+     "min": 0.1,
+     "max": 1.0,
+     "col": "#e8c170",
+     "gamma": 1.2
+    },
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "labels": [
+     [
+      "32",
+      "97%",
+      -14,
+      0,
+      22
+     ],
+     [
+      "09",
+      "94%",
+      0,
+      0
+     ],
+     [
+      "13",
+      "12%",
+      60,
+      40,
+      22,
+      true
+     ],
+     [
+      "12",
+      "29%",
+      0,
+      -6,
+      22
+     ],
+     [
+      "18",
+      "48%",
+      0,
+      0,
+      22
+     ],
+     [
+      "29",
+      "67%",
+      0,
+      0
+     ],
+     [
+      "27",
+      "69%",
+      0,
+      0
+     ],
+     [
+      "03",
+      "90%",
+      0,
+      0
+     ],
+     [
+      "19",
+      "86%",
+      -10,
+      30
+     ]
+    ],
+    "labelsAt": 0.15,
+    "labelCol": "#f4ead2",
+    "ramp": {
+     "title": "share of the largest language",
+     "lo": "10%",
+     "hi": "100%",
+     "y": 330,
+     "col": "#e8c170",
+     "gamma": 1.2,
+     "at": 0.05
+    },
+    "panel": {
+     "y": 500,
+     "at": 0.35,
+     "lines": [
+      {
+       "t": "Kerala: 97.0% Malayalam",
+       "px": 34
+      },
+      {
+       "t": "Uttar Pradesh: 94.1% Hindi",
+       "px": 34
+      },
+      {
+       "gap": 14
+      },
+      {
+       "t": "Nagaland: 12.3% Konyak,",
+       "px": 34,
+       "at": 0.6
+      },
+      {
+       "t": "the largest of all its languages",
+       "px": 28,
+       "col": "#a9b3c7",
+       "at": 0.6
+      }
+     ]
+    }
+   },
+   "text": "How strongly does the first language lead? Shade each state by its share. Kerala is the deepest: 97.0 percent of its people gave Malayalam. Uttar Pradesh is 94.1 percent Hindi. At the other end is Nagaland, where the largest language, Konyak, is the mother tongue of just 12.3 percent.",
+   "visual": "map shaded by the largest language's share",
+   "say": "How strongly does the first language lead? Shade each state by its share. Kerala is the deepest: 97.0 percent of its people gave Mala-yaa-lam. Uttar Pra-desh is 94.1 percent Hindi. At the other end is Naga-land, where the largest language, Kon-yak, is the mother tongue of just 12.3 percent."
+  },
+  {
+   "id": "b11",
+   "chapter": "2 · One colour per state",
+   "scene": "cn06_bars",
+   "p": {
+    "head": "how many languages it takes to cover 90% of the people · Census of India 2011, Table C-16, ORGI",
+    "max": 17,
+    "x0": 560,
+    "bw": 900,
+    "lh": 66,
+    "bh": 44,
+    "y0": 230,
+    "step": 0.04,
+    "rows": [
+     {
+      "label": "Kerala",
+      "value": 1,
+      "txt": "1",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Uttar Pradesh",
+      "value": 1,
+      "txt": "1",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Tamil Nadu",
+      "value": 2,
+      "txt": "2",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "West Bengal",
+      "value": 2,
+      "txt": "2",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Maharashtra",
+      "value": 4,
+      "txt": "4",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Karnataka",
+      "value": 5,
+      "txt": "5",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Assam",
+      "value": 5,
+      "txt": "5",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Meghalaya",
+      "value": 6,
+      "txt": "6",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Manipur",
+      "value": 12,
+      "txt": "12",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Arunachal Pradesh",
+      "value": 15,
+      "txt": "15",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Nagaland",
+      "value": 17,
+      "txt": "never*",
+      "col": "#e8775a",
+      "hatch": true
+     }
+    ],
+    "foot": "*12% of Nagaland gave mother tongues the census puts under “other languages”, not listed by name"
+   },
+   "text": "Another way to see it: how many languages does it take to cover ninety percent of a state's people? In Kerala and Uttar Pradesh, one. In Tamil Nadu and West Bengal, two. Maharashtra needs 4, Karnataka and Assam 5. Manipur needs 12 and Arunachal Pradesh 15. In Nagaland you never get there with named languages: 12 percent of its people gave mother tongues that the census puts under other languages.",
+   "visual": "bars: languages needed for 90 percent",
+   "say": "Another way to see it: how many languages does it take to cover ninety percent of a state's people? In Kerala and Uttar Pra-desh, one. In Tamil Nadu and West Bengal, two. Maharashtra needs 4, Karnataka and Assam 5. Mani-poor needs 12 and Aroo-naa-chal Pradesh 15. In Naga-land you never get there with named languages: 12 percent of its people gave mother tongues that the census puts under other languages."
+  },
+  {
+   "id": "b12",
+   "chapter": "2 · One colour per state",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "key": "seq",
+    "seq": {
+     "key": "gi",
+     "min": 0.0,
+     "max": 0.95,
+     "col": "#6fb7d6",
+     "gamma": 1.0
+    },
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "labels": [
+     [
+      "32",
+      "6%",
+      -14,
+      0,
+      22
+     ],
+     [
+      "13",
+      "93%",
+      60,
+      40,
+      22,
+      true
+     ],
+     [
+      "12",
+      "86%",
+      0,
+      -6,
+      22
+     ],
+     [
+      "09",
+      "11%",
+      0,
+      0
+     ],
+     [
+      "29",
+      "54%",
+      0,
+      0
+     ],
+     [
+      "27",
+      "50%",
+      0,
+      0
+     ],
+     [
+      "20",
+      "59%",
+      0,
+      0
+     ]
+    ],
+    "labelsAt": 0.25,
+    "ramp": {
+     "title": "chance two people differ in language",
+     "lo": "0%",
+     "hi": "95%",
+     "y": 330,
+     "col": "#6fb7d6",
+     "at": 0.05
+    },
+    "panel": {
+     "y": 500,
+     "at": 0.45,
+     "lines": [
+      {
+       "t": "India as a whole: 78%",
+       "px": 40,
+       "serif": true,
+       "col": "#6fb7d6"
+      },
+      {
+       "t": "Greenberg's diversity index,",
+       "px": 28,
+       "col": "#a9b3c7"
+      },
+      {
+       "t": "on the 121 languages",
+       "px": 28,
+       "col": "#a9b3c7"
+      }
+     ]
+    }
+   },
+   "text": "One number sums this up. Pick two people at random in a state: what is the chance their languages differ? This is Greenberg's diversity index. In Kerala it is 6 percent. In Uttar Pradesh, 11. In Arunachal Pradesh, 86, and in Nagaland, 93. For India as a whole it is 78 percent: two Indians picked at random will usually have different mother-tongue languages.",
+   "visual": "map shaded by diversity",
+   "say": "One number sums this up. Pick two people at random in a state: what is the chance their languages differ? This is Greenberg's diversity index. In Kerala it is 6 percent. In Uttar Pra-desh, 11. In Aroo-naa-chal Pradesh, 86, and in Naga-land, 93. For India as a whole it is 78 percent: two Indians picked at random will usually have different mother-tongue languages."
+  },
+  {
+   "id": "b13",
+   "chapter": "2 · One colour per state",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "18% of Indians",
+     "have a language other than",
+     "the largest one of their state"
+    ],
+    "accent": [
+     0
+    ],
+    "sub": "counted by mother tongue instead of language: 32% · computed from Table C-16"
+   },
+   "text": "And across the country, 17.8 percent of Indians, about one in six, have a mother tongue whose language is not the largest of the state they were counted in. Count by mother tongue instead of language, and it is 32 percent, about one in three.",
+   "visual": "statement: people outside their state's largest language"
+  },
+  {
+   "id": "b14",
+   "chapter": "3 · What the census groups under Hindi",
+   "scene": "cn06_bars",
+   "p": {
+    "head": "the 528,347,193 people the census counts as Hindi, by the mother tongue they gave · Census of India 2011, Table C-16, ORGI",
+    "max": 0.65,
+    "x0": 600,
+    "bw": 960,
+    "lh": 66,
+    "bh": 44,
+    "y0": 230,
+    "step": 0.04,
+    "rows": [
+     {
+      "label": "“Hindi”",
+      "value": 0.6098832382743443,
+      "txt": "61.0%",
+      "col": "#e8c170"
+     },
+     {
+      "label": "Bhojpuri",
+      "value": 0.09573145778026307,
+      "txt": "9.6%",
+      "col": "#f5e2b0"
+     },
+     {
+      "label": "Rajasthani",
+      "value": 0.04884353383893155,
+      "txt": "4.9%",
+      "col": "#f5e2b0"
+     },
+     {
+      "label": "Chhattisgarhi",
+      "value": 0.03074718710580904,
+      "txt": "3.1%",
+      "col": "#f5e2b0"
+     },
+     {
+      "label": "Magadhi/Magahi",
+      "value": 0.02405014196791616,
+      "txt": "2.4%",
+      "col": "#f5e2b0"
+     },
+     {
+      "label": "Haryanvi",
+      "value": 0.018560747799790053,
+      "txt": "1.9%",
+      "col": "#f5e2b0"
+     },
+     {
+      "label": "Khortha/Khotta",
+      "value": 0.015214872164561685,
+      "txt": "1.5%",
+      "col": "#f5e2b0"
+     },
+     {
+      "label": "Marwari",
+      "value": 0.014823110832728508,
+      "txt": "1.5%",
+      "col": "#f5e2b0"
+     },
+     {
+      "label": "48 more by name",
+      "value": 0.11051656519352418,
+      "txt": "11.1%",
+      "col": "#f5e2b0"
+     },
+     {
+      "label": "others",
+      "value": 0.031629145042131414,
+      "txt": "3.2%",
+      "col": "#a9b3c7"
+     }
+    ]
+   },
+   "text": "So what is inside Hindi? In 2011, 528 million people gave a mother tongue that the census groups under Hindi. 61 percent of them gave the name Hindi itself. The rest gave 55 other names listed by the census: Bhojpuri, 9.6 percent, Rajasthani 4.9, Chhattisgarhi 3.1, Magahi, Haryanvi, Khortha, Marwari, and more, plus smaller ones grouped as others.",
+   "visual": "bars: the mother tongues inside Hindi",
+   "say": "So what is inside Hindi? In 2011, 528 million people gave a mother tongue that the census groups under Hindi. 61 percent of them gave the name Hindi itself. The rest gave 55 other names listed by the census: Bhoj-poori, 9.6 percent, Raja-staa-nee 4.9, Chhattees-garhee 3.1, Ma-ga-hee, Har-yaan-vee, Kor-ta, Marwari, and more, plus smaller ones grouped as others."
+  },
+  {
+   "id": "b15",
+   "chapter": "3 · What the census groups under Hindi",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "“Maithili figure has been extracted",
+     "from Hindi language from 1971 census",
+     "to 1991 census since it was one of the",
+     "mother tongues grouped under Hindi",
+     "during the period.”"
+    ],
+    "hl": [
+     3
+    ],
+    "src": "ORGI, Paper 1 of 2018, “Language”, note to Statement 7 (growth of scheduled languages)",
+    "src_short": "the census on Maithili",
+    "foot": "Maithili in 2011: 13.6 million people, 12.5% of Bihar, a scheduled language of its own"
+   },
+   "text": "Groupings can change. Maithili used to be one of the mother tongues grouped under Hindi; the census now counts it as a scheduled language of its own, and when it compares old censuses it takes Maithili out of Hindi's past totals. In 2011, 13.6 million people gave Maithili, 12.5 percent of Bihar.",
+   "visual": "quote card: the Maithili note",
+   "say": "Groupings can change. My-tilly used to be one of the mother tongues grouped under Hindi; the census now counts it as a scheduled language of its own, and when it compares old censuses it takes My-tilly out of Hindi's past totals. In 2011, 13.6 million people gave My-tilly, 12.5 percent of Bi-haar."
+  },
+  {
+   "id": "b16",
+   "chapter": "3 · What the census groups under Hindi",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "key": "seq",
+    "seq": {
+     "key": "hindi",
+     "min": 0.0,
+     "max": 1.0,
+     "col": "#e8c170"
+    },
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "labels": [
+     [
+      "09",
+      "94%",
+      0,
+      0
+     ],
+     [
+      "08",
+      "89%",
+      0,
+      0
+     ],
+     [
+      "23",
+      "89%",
+      0,
+      0
+     ],
+     [
+      "10",
+      "78%",
+      0,
+      0
+     ],
+     [
+      "03",
+      "9%",
+      0,
+      0
+     ],
+     [
+      "19",
+      "7%",
+      -10,
+      30
+     ],
+     [
+      "24",
+      "7%",
+      0,
+      0
+     ],
+     [
+      "27",
+      "13%",
+      0,
+      0
+     ],
+     [
+      "21",
+      "3%",
+      0,
+      0
+     ],
+     [
+      "20",
+      "62%",
+      0,
+      0
+     ],
+     [
+      "22",
+      "84%",
+      0,
+      0
+     ],
+     [
+      "28",
+      "4%",
+      0,
+      0
+     ]
+    ],
+    "labelsAt": 0.3,
+    "labelStep": 0.04,
+    "hl": {
+     "units": [
+      "05",
+      "08",
+      "02",
+      "10",
+      "09",
+      "20",
+      "07",
+      "04",
+      "23",
+      "22",
+      "06"
+     ],
+     "col": "#f4ead2",
+     "at": 0.15,
+     "lw": 2.5
+    },
+    "ramp": {
+     "title": "share counted as Hindi",
+     "lo": "0%",
+     "hi": "100%",
+     "y": 330,
+     "col": "#e8c170",
+     "at": 0.05
+    },
+    "legend": [
+     {
+      "line": true,
+      "col": "#f4ead2",
+      "txt": "over half counted as Hindi"
+     }
+    ],
+    "panel": {
+     "y": 500,
+     "at": 0.5,
+     "lines": [
+      {
+       "t": "Punjab 9% · Gujarat 7%",
+       "px": 32
+      },
+      {
+       "t": "West Bengal 7% · Odisha 3%",
+       "px": 32
+      },
+      {
+       "t": "Maharashtra 13%",
+       "px": 32
+      }
+     ]
+    }
+   },
+   "text": "Now map Hindi as the census groups it. Over half of people in eleven states and union territories, a single block across the north and centre, from Himachal Pradesh and Rajasthan to Bihar, Jharkhand and Chhattisgarh. And its edge follows state lines closely. Across the border it falls to 9 percent in Punjab, 7 in Gujarat, 13 in Maharashtra, 3 in Odisha and 7 in West Bengal.",
+   "visual": "map: Hindi share by state, the over-half block outlined",
+   "say": "Now map Hindi as the census groups it. Over half of people in eleven states and union territories, a single block across the north and centre, from Hi-maa-chal Pradesh and Raja-staan to Bi-haar, Jaar-khand and Chhattees-garh. And its edge follows state lines closely. Across the border it falls to 9 percent in Punjab, 7 in Gujarat, 13 in Maharashtra, 3 in Or-ree-sha and 7 in West Bengal."
+  },
+  {
+   "id": "b17",
+   "chapter": "3 · What the census groups under Hindi",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "key": "seq",
+    "seq": {
+     "key": "hindi",
+     "min": 0.0,
+     "max": 1.0,
+     "col": "#e8c170"
+    },
+    "key2": "seq",
+    "seq2": {
+     "key": "written",
+     "min": 0.0,
+     "max": 1.0,
+     "col": "#e8c170"
+    },
+    "swap": [
+     0.08,
+     0.35
+    ],
+    "fillAt": -1,
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "labels": [
+     [
+      "09",
+      "94%",
+      0,
+      0
+     ],
+     [
+      "08",
+      "89%",
+      0,
+      0
+     ],
+     [
+      "23",
+      "89%",
+      0,
+      0
+     ],
+     [
+      "10",
+      "78%",
+      0,
+      0
+     ],
+     [
+      "02",
+      "86%",
+      0,
+      0
+     ],
+     [
+      "22",
+      "84%",
+      0,
+      0
+     ],
+     [
+      "20",
+      "62%",
+      0,
+      0
+     ]
+    ],
+    "labels2": [
+     [
+      "09",
+      "80%",
+      0,
+      0
+     ],
+     [
+      "08",
+      "27%",
+      0,
+      0
+     ],
+     [
+      "23",
+      "68%",
+      0,
+      0
+     ],
+     [
+      "10",
+      "26%",
+      0,
+      0
+     ],
+     [
+      "02",
+      "16%",
+      0,
+      0
+     ],
+     [
+      "22",
+      "11%",
+      0,
+      0
+     ],
+     [
+      "20",
+      "21%",
+      0,
+      0
+     ]
+    ],
+    "ramp": {
+     "title": "share who gave the name “Hindi”",
+     "lo": "0%",
+     "hi": "100%",
+     "y": 330,
+     "col": "#e8c170",
+     "at": 0.0
+    },
+    "panel": {
+     "y": 500,
+     "at": 0.4,
+     "lines": [
+      {
+       "t": "Uttar Pradesh 94% → 80%",
+       "px": 32
+      },
+      {
+       "t": "Rajasthan 89% → 27%",
+       "px": 32
+      },
+      {
+       "t": "Bihar 78% → 26%",
+       "px": 32
+      },
+      {
+       "t": "Chhattisgarh 84% → 11%",
+       "px": 32
+      }
+     ]
+    }
+   },
+   "text": "Switch to the name Hindi as people wrote it, and the block thins out. Uttar Pradesh goes from 94 to 80 percent, and Madhya Pradesh from 89 to 68. Rajasthan falls from 89 to 27, Bihar from 78 to 26, and Chhattisgarh from 84 to 11.",
+   "visual": "map crossfading from grouped Hindi to Hindi as written",
+   "say": "Switch to the name Hindi as people wrote it, and the block thins out. Uttar Pra-desh goes from 94 to 80 percent, and Madh-ya Pra-desh from 89 to 68. Raja-staan falls from 89 to 27, Bi-haar from 78 to 26, and Chhattees-garh from 84 to 11."
+  },
+  {
+   "id": "b18",
+   "chapter": "3 · What the census groups under Hindi",
+   "scene": "table",
+   "p": {
+    "head": "states where Hindi is the largest language, but another name comes first · Census of India 2011, Table C-16, ORGI",
+    "x0": 200,
+    "y0": 270,
+    "lh": 84,
+    "cols": [
+     0,
+     880,
+     1160,
+     1500
+    ],
+    "hdr": [
+     "State",
+     "largest mother tongue",
+     "Hindi, grouped",
+     "“Hindi” as written"
+    ],
+    "rows": [
+     [
+      "Rajasthan",
+      "Rajasthani 36.9%",
+      "89.4%",
+      "27.3%"
+     ],
+     [
+      "Chhattisgarh",
+      "Chhattisgarhi 61.9%",
+      "83.6%",
+      "10.6%"
+     ],
+     [
+      "Himachal Pradesh",
+      "Pahari 31.9%",
+      "85.9%",
+      "15.7%"
+     ],
+     [
+      "Jharkhand",
+      "Khortha 23.5%",
+      "61.9%",
+      "21.4%"
+     ],
+     [
+      "Bihar",
+      "“Hindi” 25.5%, Bhojpuri 24.9%",
+      "77.5%",
+      "25.5%"
+     ]
+    ],
+    "hl": [
+     4
+    ],
+    "foot": "Bihar: “Hindi” as written still comes first, by less than one point"
+   },
+   "text": "Here are the states where it matters most. In Rajasthan, Rajasthani comes first at 36.9 percent. In Chhattisgarh, Chhattisgarhi, 61.9. In Himachal Pradesh, Pahari, and in Jharkhand, Khortha. And in Bihar it is almost a tie: 25.5 percent gave Hindi and 24.9 percent Bhojpuri.",
+   "visual": "table: Hindi grouped vs as written",
+   "say": "Here are the states where it matters most. In Raja-staan, Raja-staa-nee comes first at 36.9 percent. In Chhattees-garh, Chhattees-garhee, 61.9. In Hi-maa-chal Pradesh, Pa-haa-ree, and in Jaar-khand, Kor-ta. And in Bi-haar it is almost a tie: 25.5 percent gave Hindi and 24.9 percent Bhoj-poori."
+  },
+  {
+   "id": "b18b",
+   "chapter": "3 · What the census groups under Hindi",
+   "scene": "table",
+   "p": {
+    "head": "diversity index (chance two people differ), on languages and on mother tongues · computed from Table C-16",
+    "x0": 260,
+    "y0": 270,
+    "lh": 80,
+    "cols": [
+     0,
+     900,
+     1340
+    ],
+    "hdr": [
+     "",
+     "by the 121 languages",
+     "by mother tongue"
+    ],
+    "rows": [
+     [
+      "India",
+      "78%",
+      "90%"
+     ],
+     [
+      "Himachal Pradesh",
+      "25%",
+      "83%"
+     ],
+     [
+      "Bihar",
+      "38%",
+      "82%"
+     ],
+     [
+      "Rajasthan",
+      "20%",
+      "77%"
+     ],
+     [
+      "Uttarakhand",
+      "20%",
+      "72%"
+     ],
+     [
+      "Kerala",
+      "6%",
+      "6%"
+     ],
+     [
+      "Tamil Nadu",
+      "21%",
+      "22%"
+     ]
+    ],
+    "hl": [
+     1,
+     2,
+     3
+    ],
+    "foot": "each language's unnamed “others” counted as one mother tongue, so the right-hand column is a lower bound"
+   },
+   "text": "The grouping changes the diversity index too. Measured on mother tongues instead of languages, India rises from 78 to 90 percent. Himachal Pradesh jumps from 25 to 83, Bihar from 38 to 82, and Rajasthan from 20 to 77. Kerala and Tamil Nadu barely move: there, almost everyone gave the name of the language itself.",
+   "visual": "table: diversity by language and by mother tongue",
+   "say": "The grouping changes the diversity index too. Measured on mother tongues instead of languages, India rises from 78 to 90 percent. Hi-maa-chal Pradesh jumps from 25 to 83, Bi-haar from 38 to 82, and Raja-staan from 20 to 77. Kerala and Tamil Nadu barely move: there, almost everyone gave the name of the language itself."
+  },
+  {
+   "id": "b19",
+   "chapter": "3 · What the census groups under Hindi",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "grouped: Hindi 43.6% of India",
+     "as written: “Hindi” 26.6%",
+     "same people, same table"
+    ],
+    "accent": [
+     2
+    ],
+    "sub": "the census reports both; this video does not choose between them"
+   },
+   "text": "Neither number is the wrong one. The names are what people said; the grouping is the census's own linguistic classification, and the census publishes both side by side. Which one you quote changes the map of India.",
+   "visual": "statement: both numbers"
+  },
+  {
+   "id": "b20",
+   "chapter": "4 · Languages and state lines",
+   "scene": "cn06_bars",
+   "p": {
+    "head": "share of each language's speakers counted in the State/UT where most of them live · Census of India 2011, Table C-16, ORGI",
+    "max": 1.0,
+    "x0": 420,
+    "bw": 820,
+    "lh": 62,
+    "bh": 42,
+    "y0": 220,
+    "step": 0.035,
+    "tpx": 30,
+    "track": true,
+    "rows": [
+     {
+      "label": "Assamese",
+      "value": 0.985921947710558,
+      "txt": "99% in Assam",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Kashmiri",
+      "value": 0.9828247876783335,
+      "txt": "98% in Jammu & Kashmir",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Gujarati",
+      "value": 0.9363189519083948,
+      "txt": "94% in Gujarat",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Marathi",
+      "value": 0.9329672341469032,
+      "txt": "93% in Maharashtra",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Malayalam",
+      "value": 0.9303763425505325,
+      "txt": "93% in Kerala",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Kannada",
+      "value": 0.9300922937982331,
+      "txt": "93% in Karnataka",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Odia",
+      "value": 0.9251317997200739,
+      "txt": "93% in Odisha",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Tamil",
+      "value": 0.923611150850058,
+      "txt": "92% in Tamil Nadu",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Telugu",
+      "value": 0.8710680218628055,
+      "txt": "87% in Andhra Pradesh",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Bengali",
+      "value": 0.8093453165768505,
+      "txt": "81% in West Bengal",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Punjabi",
+      "value": 0.7522442600732758,
+      "txt": "75% in Punjab",
+      "col": "#8fd19e"
+     },
+     {
+      "label": "Hindi",
+      "value": 0.3557869853204652,
+      "txt": "36% in Uttar Pradesh",
+      "col": "#e8c170"
+     }
+    ]
+   },
+   "text": "Most of India's big languages are concentrated in one state. 99 percent of Assamese speakers were counted in Assam, and 98 percent of Kashmiri speakers in Jammu and Kashmir. Gujarati, Marathi, Kannada, Malayalam, Odia and Tamil are all above ninety percent in their own state, and Telugu is 87 percent in Andhra Pradesh as it was in 2011. Hindi is the exception: its largest state, Uttar Pradesh, holds 36 percent of its speakers.",
+   "visual": "bars: share in the main state",
+   "say": "Most of India's big languages are concentrated in one state. 99 percent of Assamese speakers were counted in Assam, and 98 percent of Kash-meeri speakers in Jammu and Kashmir. Gooja-raatee, Marathi, Kan-na-da, Mala-yaa-lam, Or-ree-ya and Tamil are all above ninety percent in their own state, and Telugu is 87 percent in Aandhra Pra-desh as it was in 2011. Hindi is the exception: its largest state, Uttar Pra-desh, holds 36 percent of its speakers."
+  },
+  {
+   "id": "b21",
+   "chapter": "4 · Languages and state lines",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "key": "lang",
+    "only": [
+     "12",
+     "18",
+     "13",
+     "17",
+     "25+26",
+     "35"
+    ],
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "fillAt": 0.05,
+    "labels": [
+     [
+      "18",
+      "Assamese 48%",
+      0,
+      0,
+      22
+     ],
+     [
+      "17",
+      "Khasi 47%",
+      -30,
+      38,
+      20,
+      true
+     ],
+     [
+      "12",
+      "Nissi/Dafla 29%",
+      0,
+      -10,
+      20
+     ],
+     [
+      "13",
+      "Konyak 12%",
+      70,
+      46,
+      20,
+      true
+     ],
+     [
+      "35",
+      "Bengali 28%",
+      -70,
+      0,
+      20,
+      true
+     ],
+     [
+      "25+26",
+      "Dadra & N. H.: Bhili 37%",
+      -120,
+      20,
+      20,
+      true
+     ]
+    ],
+    "labelsAt": 0.2,
+    "labelStep": 0.08,
+    "panel": {
+     "y": 300,
+     "at": 0.1,
+     "lines": [
+      {
+       "t": "29 of 35 have a language",
+       "px": 40,
+       "serif": true
+      },
+      {
+       "t": "spoken by more than half",
+       "px": 40,
+       "serif": true
+      },
+      {
+       "gap": 24
+      },
+      {
+       "t": "coloured: the places where",
+       "px": 30,
+       "col": "#a9b3c7"
+      },
+      {
+       "t": "no language has a majority",
+       "px": 30,
+       "col": "#a9b3c7"
+      },
+      {
+       "gap": 24
+      },
+      {
+       "t": "Dadra & Nagar Haveli and Daman & Diu",
+       "px": 22,
+       "col": "#a9b3c7"
+      },
+      {
+       "t": "share one outline in this map data",
+       "px": 22,
+       "col": "#a9b3c7"
+      }
+     ]
+    }
+   },
+   "text": "In 29 of the 35 states and union territories, one language is the mother tongue of more than half the people. The others are here: Assam, where Assamese is 48.4 percent, Meghalaya, Arunachal Pradesh, Nagaland, the Andaman and Nicobar Islands, and Dadra and Nagar Haveli.",
+   "visual": "map: units without a majority language",
+   "say": "In 29 of the 35 states and union territories, one language is the mother tongue of more than half the people. The others are here: Assam, where Assamese is 48.4 percent, Meg-ha-laya, Aroo-naa-chal Pradesh, Naga-land, the Andaman and Nicobar Islands, and Dadra and Nagar Haveli."
+  },
+  {
+   "id": "b22",
+   "chapter": "4 · Languages and state lines",
+   "scene": "cn06_bars",
+   "p": {
+    "head": "the largest languages that are not the largest in any State/UT · Census of India 2011, Table C-16, ORGI",
+    "max": 52000000.0,
+    "x0": 420,
+    "bw": 820,
+    "lh": 76,
+    "bh": 50,
+    "y0": 240,
+    "step": 0.05,
+    "tpx": 30,
+    "rows": [
+     {
+      "label": "Urdu",
+      "value": 50772631,
+      "txt": "50.8 m · highest: 11% of Karnataka",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Maithili",
+      "value": 13583464,
+      "txt": "13.6 m · highest: 13% of Bihar",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Santali",
+      "value": 7368192,
+      "txt": "7.4 m · highest: 10% of Jharkhand",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Gondi",
+      "value": 2984453,
+      "txt": "3.0 m · highest: 4% of Chhattisgarh",
+      "col": "#a9b3c7"
+     },
+     {
+      "label": "Sindhi",
+      "value": 2772264,
+      "txt": "2.8 m · highest: 2% of Gujarat",
+      "col": "#6fb7d6"
+     },
+     {
+      "label": "Dogri",
+      "value": 2596767,
+      "txt": "2.6 m · highest: 20% of Jammu & Kashmir",
+      "col": "#6fb7d6"
+     }
+    ],
+    "foot": "blue: scheduled languages"
+   },
+   "text": "Some languages lead nowhere. Urdu, the seventh largest language in India, with 50.8 million speakers, is spread across many states and is the first language in none; its highest share is 11 percent, in Karnataka. Maithili, Santali, Gondi, Sindhi and Dogri are the same: Dogri is 20 percent of Jammu and Kashmir, and Santali 10 percent of Jharkhand.",
+   "visual": "bars: languages that lead in no state",
+   "say": "Some languages lead nowhere. Urdu, the seventh largest language in India, with 50.8 million speakers, is spread across many states and is the first language in none; its highest share is 11 percent, in Karnataka. My-tilly, Saan-taalee, Gon-dee, Sin-dee and Dog-ree are the same: Dog-ree is 20 percent of Jammu and Kashmir, and Saan-taalee 10 percent of Jaar-khand."
+  },
+  {
+   "id": "b23",
+   "chapter": "5 · The most varied corner",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "view2": [
+     88.0,
+     21.5,
+     97.6,
+     29.8
+    ],
+    "zfrom": 0.02,
+    "zto": 0.3,
+    "key": "lang",
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "scaleKm": 200,
+    "labelsAt": 0.35,
+    "labelStep": 0.05,
+    "labelPx": 24,
+    "labels": [
+     [
+      "12",
+      "Arunachal Pradesh\nNissi/Dafla 29%",
+      0,
+      0,
+      22
+     ],
+     [
+      "13",
+      "Nagaland\nKonyak 12%",
+      0,
+      0,
+      22
+     ],
+     [
+      "14",
+      "Manipur\nManipuri 53%",
+      0,
+      0,
+      22
+     ],
+     [
+      "15",
+      "Mizoram\nLushai/Mizo 73%",
+      0,
+      0,
+      22
+     ],
+     [
+      "16",
+      "Tripura\nBengali 66%",
+      0,
+      0,
+      22
+     ],
+     [
+      "17",
+      "Meghalaya\nKhasi 47%",
+      0,
+      0,
+      22
+     ],
+     [
+      "18",
+      "Assam\nAssamese 48%",
+      0,
+      0,
+      22
+     ],
+     [
+      "11",
+      "Sikkim\nNepali 63%",
+      0,
+      0,
+      22
+     ]
+    ],
+    "panel": {
+     "y": 300,
+     "at": 0.4,
+     "lines": [
+      {
+       "t": "north-east India",
+       "px": 40,
+       "serif": true,
+       "col": "#e8c170"
+      },
+      {
+       "t": "state, and its largest language",
+       "px": 28,
+       "col": "#a9b3c7"
+      },
+      {
+       "gap": 20
+      },
+      {
+       "t": "Nagaland: 17 languages",
+       "px": 32
+      },
+      {
+       "t": "of 1% or more",
+       "px": 28,
+       "col": "#a9b3c7"
+      },
+      {
+       "t": "Arunachal: 11",
+       "px": 32
+      },
+      {
+       "t": "Kerala: 2",
+       "px": 32
+      }
+     ]
+    }
+   },
+   "text": "The most varied corner of the country is the north-east. Zoom in, and every state has a different first language: Nepali in Sikkim, Assamese in Assam, Khasi in Meghalaya, Nissi in Arunachal Pradesh, Konyak in Nagaland, Manipuri in Manipur, Mizo in Mizoram, and Bengali in Tripura. Nagaland has 17 languages that each reach one percent of its people; Kerala has 2.",
+   "visual": "zoom on the north-east",
+   "say": "The most varied corner of the country is the north-east. Zoom in, and every state has a different first language: Nepali in Sikkim, Assamese in Assam, Kaa-see in Meg-ha-laya, Nee-see in Aroo-naa-chal Pradesh, Kon-yak in Naga-land, Mani-poori in Mani-poor, Mizo in Mee-zo-ram, and Bengali in Tripura. Naga-land has 17 languages that each reach one percent of its people; Kerala has 2."
+  },
+  {
+   "id": "b24",
+   "chapter": "5 · The most varied corner",
+   "scene": "cn06_bars",
+   "p": {
+    "head": "Nagaland, 1,978,502 people: the largest languages · Census of India 2011, Table C-16, ORGI",
+    "max": 0.14,
+    "x0": 600,
+    "bw": 900,
+    "lh": 66,
+    "bh": 44,
+    "y0": 230,
+    "step": 0.04,
+    "tpx": 32,
+    "rows": [
+     {
+      "label": "Konyak",
+      "value": 0.12339386060767187,
+      "txt": "12.3%",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "other languages*",
+      "value": 0.12193922472658607,
+      "txt": "12.2%",
+      "col": "#a9b3c7",
+      "hatch": true
+     },
+     {
+      "label": "Ao",
+      "value": 0.1167974558529635,
+      "txt": "11.7%",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Lotha",
+      "value": 0.08970827423980365,
+      "txt": "9.0%",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Angami",
+      "value": 0.07676666488080376,
+      "txt": "7.7%",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Chakru/Chokri",
+      "value": 0.04599944806727514,
+      "txt": "4.6%",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Sangtam",
+      "value": 0.03833253643413047,
+      "txt": "3.8%",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Bengali",
+      "value": 0.037782625440863846,
+      "txt": "3.8%",
+      "col": "#6fb7d6",
+      "hatch": false
+     },
+     {
+      "label": "Yimchungre",
+      "value": 0.037480882000624716,
+      "txt": "3.7%",
+      "col": "#6fb7d6",
+      "hatch": false
+     }
+    ],
+    "foot": "*mother tongues with fewer than 10,000 speakers across India, or not identified"
+   },
+   "text": "Here is Nagaland on its own. Konyak 12.3 percent, then a block of mother tongues the census does not list by name, 12.2 percent, then Ao 11.7, Lotha 9.0, Angami 7.7, and many more. No single language comes close to half.",
+   "visual": "bars: Nagaland's languages",
+   "say": "Here is Naga-land on its own. Kon-yak 12.3 percent, then a block of mother tongues the census does not list by name, 12.2 percent, then Ow 11.7, Lo-ta 9.0, Ang-gaa-mee 7.7, and many more. No single language comes close to half."
+  },
+  {
+   "id": "b24b",
+   "chapter": "5 · The most varied corner",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     80.0,
+     19.5,
+     98.5,
+     30.5
+    ],
+    "key": "seq",
+    "seq": {
+     "key": "sched",
+     "min": 0.0,
+     "max": 1.0,
+     "col": "#8fd19e"
+    },
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "scaleKm": 200,
+    "labels": [
+     [
+      "13",
+      "Nagaland 12%",
+      70,
+      46,
+      22,
+      true
+     ],
+     [
+      "15",
+      "Mizoram 12%",
+      40,
+      40,
+      22,
+      true
+     ],
+     [
+      "17",
+      "Meghalaya 15%",
+      -30,
+      38,
+      22,
+      true
+     ],
+     [
+      "12",
+      "Arunachal Pradesh 28%",
+      0,
+      -10,
+      22,
+      false
+     ],
+     [
+      "14",
+      "Manipur 58%",
+      60,
+      10,
+      22,
+      true
+     ]
+    ],
+    "labelsAt": 0.3,
+    "labelStep": 0.08,
+    "ramp": {
+     "title": "share with a scheduled language",
+     "lo": "0%",
+     "hi": "100%",
+     "y": 330,
+     "col": "#8fd19e",
+     "at": 0.05
+    },
+    "panel": {
+     "y": 500,
+     "at": 0.5,
+     "lines": [
+      {
+       "t": "India: 96.7%",
+       "px": 40,
+       "serif": true,
+       "col": "#8fd19e"
+      },
+      {
+       "t": "of people have one of the 22",
+       "px": 28,
+       "col": "#a9b3c7"
+      },
+      {
+       "t": "scheduled languages",
+       "px": 28,
+       "col": "#a9b3c7"
+      }
+     ]
+    }
+   },
+   "text": "That shows in another way too. Across India, 96.7 percent of people have one of the 22 scheduled languages as their mother tongue. But in Nagaland it is 12 percent, in Mizoram 12, in Meghalaya 15, and in Arunachal Pradesh 28. In those four states, most people's mother tongue is a language outside the Eighth Schedule.",
+   "visual": "map: scheduled-language share in the east",
+   "say": "That shows in another way too. Across India, 96.7 percent of people have one of the 22 scheduled languages as their mother tongue. But in Naga-land it is 12 percent, in Mee-zo-ram 12, in Meg-ha-laya 15, and in Aroo-naa-chal Pradesh 28. In those four states, most people's mother tongue is a language outside the Eighth Schedule."
+  },
+  {
+   "id": "b25",
+   "chapter": "5 · The most varied corner",
+   "scene": "table",
+   "p": {
+    "head": "language families of the 121 languages · ORGI, Paper 1 of 2018, Statement 9, and Table C-16",
+    "x0": 260,
+    "y0": 300,
+    "lh": 92,
+    "cols": [
+     0,
+     820,
+     1300
+    ],
+    "hdr": [
+     "family",
+     "languages",
+     "share of people"
+    ],
+    "rows": [
+     [
+      "Indo-Aryan",
+      "21",
+      "78.05%"
+     ],
+     [
+      "Dravidian",
+      "17",
+      "19.64%"
+     ],
+     [
+      "Austro-Asiatic",
+      "14",
+      "1.11%"
+     ],
+     [
+      "Tibeto-Burman",
+      "66",
+      "1.01%"
+     ]
+    ],
+    "hl": [
+     3
+    ],
+    "foot": "also: English, Afghani/Kabuli/Pashto and Arabic/Arbi, one language each, 0.03% together"
+   },
+   "text": "Part of the reason is family. The census sorts its 121 languages into families. Indo-Aryan languages, Hindi, Bengali, Marathi and the rest, are 78 percent of people. Dravidian languages, the four big southern ones among them, are 20 percent. But the Tibeto-Burman family has 66 of the 121 languages, more than half, and just 1.0 percent of people, most of them in the north-east.",
+   "visual": "table: language families",
+   "say": "Part of the reason is family. The census sorts its 121 languages into families. Indo-Aryan languages, Hindi, Bengali, Marathi and the rest, are 78 percent of people. Dra-vidian languages, the four big southern ones among them, are 20 percent. But the Tibbeto-Burman family has 66 of the 121 languages, more than half, and just 1.0 percent of people, most of them in the north-east."
+  },
+  {
+   "id": "b26",
+   "chapter": "5 · The most varied corner",
+   "scene": "cn06_map",
+   "p": {
+    "view": [
+     66.0,
+     6.0,
+     99.0,
+     37.6
+    ],
+    "key": "fam",
+    "head": "Census of India 2011, Table C-16 · Office of the Registrar General & Census Commissioner, India",
+    "fillAt": 0.02,
+    "legend": [
+     {
+      "col": "#e8c170",
+      "txt": "Indo-Aryan"
+     },
+     {
+      "col": "#e8775a",
+      "txt": "Dravidian"
+     },
+     {
+      "col": "#8fd19e",
+      "txt": "Austro-Asiatic"
+     },
+     {
+      "col": "#6fb7d6",
+      "txt": "Tibeto-Burman"
+     }
+    ],
+    "legendAt": 0.1,
+    "panel": {
+     "y": 300,
+     "at": 0.2,
+     "lines": [
+      {
+       "t": "largest language family",
+       "px": 36,
+       "serif": true
+      },
+      {
+       "t": "in each State/UT",
+       "px": 30,
+       "col": "#a9b3c7"
+      }
+     ]
+    }
+   },
+   "text": "Colour each state by its largest family, and the country falls into four. Dravidian in the south, Indo-Aryan across the north, west and east, Tibeto-Burman in Arunachal Pradesh, Nagaland, Manipur and Mizoram, and Austro-Asiatic in Meghalaya, where Khasi is the largest language.",
+   "visual": "map: largest family by state",
+   "say": "Colour each state by its largest family, and the country falls into four. Dra-vidian in the south, Indo-Aryan across the north, west and east, Tibbeto-Burman in Aroo-naa-chal Pradesh, Naga-land, Mani-poor and Mee-zo-ram, and Austro-Asiatic in Meg-ha-laya, where Kaa-see is the largest language."
+  },
+  {
+   "id": "b27",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "numbered": true,
+    "items": [
+     "Mother tongue: not what people speak now, or know",
+     "Names as given, then grouped by the census",
+     "Under 10,000 speakers nationally: “others”",
+     "2011 counts, on the 2011 state lines"
+    ]
+   },
+   "text": "Now the limits. A mother tongue is the language of childhood, not the language people use at work or understand; the census asks that in a separate question, which is not used here. The names are as people gave them, and the languages are the census's grouping of those names, which, as we saw, can change. Mother tongues with fewer than ten thousand speakers across India are not listed by name. And these are 2011 counts, on the states of 2011: Telangana is inside Andhra Pradesh, and Ladakh inside Jammu and Kashmir. The hatched area on the maps, inside India's official boundary, was not enumerated in the 2011 census.",
+   "visual": "numbered limits",
+   "say": "Now the limits. A mother tongue is the language of childhood, not the language people use at work or understand; the census asks that in a separate question, which is not used here. The names are as people gave them, and the languages are the census's grouping of those names, which, as we saw, can change. Mother tongues with fewer than ten thousand speakers across India are not listed by name. And these are 2011 counts, on the states of 2011: Tel-ang-ana is inside Aandhra Pra-desh, and La-daak inside Jammu and Kashmir. The hatched area on the maps, inside India's official boundary, was not enumerated in the 2011 census."
+  },
+  {
+   "id": "b28",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "numbered": true,
+    "items": [
+     "121 languages; 11 cover 90% of India",
+     "Hindi: 43.6% grouped, 26.6% as written",
+     "Kerala 6% diverse, Nagaland 93%"
+    ]
+   },
+   "text": "Three things. The census groups India's mother tongues into 121 languages, and 11 of them cover ninety percent of the people. Hindi is 43.6 percent of India as the census groups it, and 26.6 percent as people wrote it. And the chance that two people differ in language runs from 6 percent in Kerala to 93 percent in Nagaland.",
+   "visual": "numbered summary",
+   "say": "Three things. The census groups India's mother tongues into 121 languages, and 11 of them cover ninety percent of the people. Hindi is 43.6 percent of India as the census groups it, and 26.6 percent as people wrote it. And the chance that two people differ in language runs from 6 percent in Kerala to 93 percent in Naga-land."
+  },
+  {
+   "id": "b29",
+   "chapter": "",
+   "scene": "cn06_endcard",
+   "p": {
+    "next_label": "Next on Contour Notes",
+    "next": [
+     "The circle where",
+     "most of the world lives"
+    ]
+   },
+   "text": "This is Contour Notes: why places are the way they are, drawn from the data. The census data comes from the Office of the Registrar General and Census Commissioner, India. The sources, and how this was made, are in the description. Next time: the circle where most of the world lives.",
+   "visual": "end card with space for YouTube end-screen elements"
+  }
+ ]
+}
